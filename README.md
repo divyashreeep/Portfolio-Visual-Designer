@@ -2,6 +2,14 @@
 
 An eight-second React/R3F introduction followed by an interactive thread-driven hero. The hero uses local Clash Display fonts and the original GLB. Loading-screen hand choreography is unchanged by the hero work. The deployment source is the GitHub repository connected to Vercel.
 
+## Current rigged-hand introduction
+
+The loading scene now uses the supplied skeletal hands in `public/assets/star-hands.glb`, with the corrected wrist pose and original colours/nails. `src/RiggedLoading.jsx` consumes the existing master GSAP playhead; skeletal poses, finger-surface contacts, axle winding, sequential release and the homepage handoff share one render loop. The original yo-yo stays mounted throughout.
+
+`public/assets/star-contacts.json` and `.bin` contain the calibrated 60 FPS contact route. `src/loadingFraming.js` fits all authored forearm-end bounds, keeping the cuffs outside the viewport. Draco decoders are hosted locally in `public/draco/`. Hand textures use lossless WebP; the deployed experience requires a modern WebGL/WebP-capable browser.
+
+Run `node scripts/star-loading/check-framing.mjs` to verify the ten viewport framing audit. Browser results and limitations are recorded in `qa/star-loading/browser-qa.json`. The source tutorial's hidden routing and outgoing release are authored interpretations. Physical mobile hardware testing remains outstanding. Blender checkpoints and private reference recordings remain local. The legacy SVG authoring notes below describe the superseded intro, retained as source history.
+
 ## Interactive hero
 
 Open `http://127.0.0.1:4173/?hero=1` after starting the built preview to go directly to the hero. The normal root URL plays the existing intro first.

@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-30",
+  "scope": "Rigged-hand loading animation and uninterrupted homepage handoff",
+  "source": {
+    "frames": 367,
+    "fps": 60,
+    "audit": "final-motion-audit.json",
+    "failures": 0
+  },
+  "framing": {
+    "viewports": 10,
+    "handSamples": 7340,
+    "visibleForearmEndSamples": 0,
+    "workingContactClips": 0,
+    "audit": "forearm-framing-audit.json"
+  },
+  "browser": {
+    "normalSpeed": true,
+    "halfSpeed": true,
+    "sameModelInstanceAcross480Frames": true,
+    "minimumObservedCordReserveMetres": 0.09665745477838604,
+    "frameIntervals": {
+      "sampleCount": 135,
+      "medianMs": 16.7,
+      "p95Ms": 17.1,
+      "meanMs": 16.6
+    },
+    "device": "NVIDIA GeForce RTX 4060 Ti / ANGLE D3D11 / DPR 1",
+    "checks": [
+      "Source/browser nail comparison; disabled stale skinned-mesh frustum culling",
+      "Index catch and final loop release inspected",
+      "Star hold at desktop, laptop and mobile CSS viewports",
+      "Release connects to continuous model arrival",
+      "Keyboard thread grab, pull, release and return to idle",
+      "Reduced-motion arrival and skip intro",
+      "Clean verification tab reported no console errors"
+    ]
+  },
+  "limitations": [
+    "Physical mobile GPU and touch hardware not tested",
+    "Occluded contact routing and dismount are authored interpretations; primary tutorial ends at held star",
+    "Portrait composition is deliberately lower in the viewport to keep original forearm ends outside the frame"
+  ],
+  "published": false
+}

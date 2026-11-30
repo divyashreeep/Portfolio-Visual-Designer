@@ -1,5 +1,7 @@
 node_modules/
 dist/
+__pycache__/
+*.pyc
 *.log
 
 # Local reference recordings and supplied QA reference images

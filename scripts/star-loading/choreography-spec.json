@@ -1,0 +1,256 @@
+{
+  "status": "367 source poses validated; integrated browser playback reviewed at normal and half speed",
+  "coordinateSystem": "Blender metres, Z up; performer right hand is screen-left",
+  "durationSeconds": 8,
+  "reference": {
+    "primary": "Learn-Two-Handed-Star-SnapYT.App.mp4",
+    "width": 360,
+    "height": 640,
+    "fps": 29.97,
+    "duration": 32.277333,
+    "review": "normal browser playback and sampled hand crops",
+    "secondary": "1M-VIEWS-No154Todays-SnapYT.App.mp4",
+    "secondaryScope": "finger surface and release evidence only; Star to Tower is a different configuration",
+    "uncertainty": "Hidden back-of-finger routing is not fully resolved by this camera. The ordered insertion choices below are a mechanically motivated interpretation, not a claim of exact hidden topology. The outgoing dismount is authored: the primary tutorial ends at the star hold."
+  },
+  "contacts": {
+    "P": {
+      "hand": "R",
+      "bone": "Middle_Middle.R",
+      "fraction": 0.95,
+      "role": "retained throwing-finger loop"
+    },
+    "C": {
+      "hand": "L",
+      "bone": "Thumb_Distal.L",
+      "fraction": 0.64,
+      "role": "first thumb catch and pull"
+    },
+    "E": {
+      "hand": "R",
+      "bone": "Ring_Distal.R",
+      "fraction": 0.64,
+      "role": "ring-finger redirect"
+    },
+    "B": {
+      "hand": "L",
+      "bone": "Index_Distal.L",
+      "fraction": 0.64,
+      "role": "index engagement and lift"
+    },
+    "A": {
+      "hand": "R",
+      "bone": "Thumb_Distal.R",
+      "fraction": 0.64,
+      "role": "thumb insertion and pullback"
+    },
+    "D": {
+      "hand": "R",
+      "bone": "Middle_Distal.R",
+      "fraction": 0.55,
+      "role": "final distal lift, separate from throwing loop"
+    }
+  },
+  "events": [
+    {
+      "time": 0,
+      "event": "arrival",
+      "route": [
+        "P",
+        "axle"
+      ]
+    },
+    {
+      "time": 0.7,
+      "event": "throw and unwind",
+      "sourceRange": [
+        5,
+        7
+      ],
+      "route": [
+        "P",
+        "axle"
+      ]
+    },
+    {
+      "time": 1.4,
+      "event": "C touch",
+      "sourceRange": [
+        7,
+        10
+      ],
+      "insertBetween": [
+        "P",
+        "axle"
+      ],
+      "route": [
+        "P",
+        "C",
+        "axle"
+      ]
+    },
+    {
+      "time": 2,
+      "event": "E catch",
+      "sourceRange": [
+        10,
+        13
+      ],
+      "insertBetween": [
+        "P",
+        "C"
+      ],
+      "route": [
+        "P",
+        "E",
+        "C",
+        "axle"
+      ]
+    },
+    {
+      "time": 2.65,
+      "event": "B catch",
+      "sourceRange": [
+        13,
+        16
+      ],
+      "insertBetween": [
+        "P",
+        "E"
+      ],
+      "route": [
+        "P",
+        "B",
+        "E",
+        "C",
+        "axle"
+      ]
+    },
+    {
+      "time": 2.85,
+      "event": "B lift",
+      "sourceRange": [
+        16,
+        19
+      ],
+      "route": [
+        "P",
+        "B",
+        "E",
+        "C",
+        "axle"
+      ]
+    },
+    {
+      "time": 3.3,
+      "event": "A insertion and pullback",
+      "sourceRange": [
+        19,
+        24
+      ],
+      "insertBetween": [
+        "C",
+        "axle"
+      ],
+      "route": [
+        "P",
+        "B",
+        "E",
+        "C",
+        "A",
+        "axle"
+      ]
+    },
+    {
+      "time": 3.75,
+      "event": "D final lift",
+      "sourceRange": [
+        24,
+        30
+      ],
+      "insertBetween": [
+        "A",
+        "axle"
+      ],
+      "route": [
+        "P",
+        "B",
+        "E",
+        "C",
+        "A",
+        "D",
+        "axle"
+      ]
+    },
+    {
+      "time": 4.1,
+      "event": "readable moving hold",
+      "sourceRange": [
+        30,
+        32
+      ],
+      "route": [
+        "P",
+        "B",
+        "E",
+        "C",
+        "A",
+        "D",
+        "axle"
+      ]
+    },
+    {
+      "time": 4.65,
+      "event": "D surface release",
+      "slip": 4.75,
+      "finish": 4.84
+    },
+    {
+      "time": 4.84,
+      "event": "A surface release",
+      "slip": 4.94,
+      "finish": 5.02
+    },
+    {
+      "time": 5.02,
+      "event": "B surface release",
+      "slip": 5.12,
+      "finish": 5.2
+    },
+    {
+      "time": 5.2,
+      "event": "E surface release",
+      "slip": 5.3,
+      "finish": 5.38
+    },
+    {
+      "time": 5.38,
+      "event": "C surface release",
+      "slip": 5.48,
+      "finish": 5.56
+    },
+    {
+      "time": 5.64,
+      "event": "P surface release",
+      "slip": 5.84,
+      "finish": 6
+    },
+    {
+      "time": 6.3,
+      "event": "existing colour-transition window"
+    },
+    {
+      "time": 8,
+      "event": "existing homepage handoff"
+    }
+  ],
+  "lengthCalibration": {
+    "yoyoDiameterMetres": 0.06,
+    "handSourceWidthMetres": 0.0893,
+    "currentStaticVisibleLengthMetres": 0.913286,
+    "totalCordLengthMetres": 1,
+    "note": "Validated source-route maximum across 367 frames. Runtime framing draws from the same reserve and adjusts axle winding using a 0.0039 m effective axle radius.",
+    "maximumValidatedVisibleMetres": 0.93158471,
+    "minimumWoundReserveMetres": 0.06841529
+  }
+}
