@@ -17,7 +17,9 @@ function Playhead({score,timeline}){
   useEffect(()=>{score.current.invalidate=invalidate;return()=>{score.current.invalidate=null;};},[score,invalidate]);
   useFrame((_,delta)=>{
     if(score.current.playing&&timeline.current){
-      timeline.current.time(Math.min(CONFIG.duration,timeline.current.time()+Math.min(delta,.05)*(score.current.rate??1)),false);
+      const end=score.current.stage1Review?4.4:CONFIG.duration;
+      timeline.current.time(Math.min(end,timeline.current.time()+Math.min(delta,.05)*(score.current.rate??1)),false);
+      if(score.current.stage1Review&&timeline.current.time()>=end)score.current.playing=false;
     }
   },-3);
   return null;
@@ -34,7 +36,7 @@ function RigFrame({meter,score}){
 export default function PortfolioIntro(){
   const hero=useRef(null);if(!hero.current)hero.current=createHeroController();
   const stage=useRef(),meter=useRef();
-  const score=useRef({time:0,playing:false,riggedLoading:true,frames:[],capture:new URLSearchParams(location.search).has('capture')}),skipped=useRef(false),completed=useRef(false),timeline=useRef(),[ready,setReady]=useState(false),[finished,setFinished]=useState(false);
+  const score=useRef({time:0,playing:false,riggedLoading:true,stage1Review:import.meta.env.DEV&&new URLSearchParams(location.search).has('stage1')&&!new URLSearchParams(location.search).has('v2'),frames:[],capture:new URLSearchParams(location.search).has('capture')}),skipped=useRef(false),completed=useRef(false),timeline=useRef(),[ready,setReady]=useState(false),[finished,setFinished]=useState(false);
   const [reduced,setReduced]=useState(()=>matchMedia('(prefers-reduced-motion: reduce)').matches||new URLSearchParams(location.search).get('motion')==='reduced');
   const [handsReady,setHandsReady]=useState(false),[assetError,setAssetError]=useState('');
   const onReady=useCallback(()=>setReady(true),[]);
@@ -49,6 +51,7 @@ export default function PortfolioIntro(){
     const ctx=gsap.context(()=>{
       score.current.time=0;score.current.playing=false;
       stage.current.style.backgroundColor=CONFIG.paper;stage.current.style.setProperty('--home','0');
+      stage.current.style.setProperty('--intro-reveal','0');
       setFinished(false);
       const tl=gsap.timeline({paused:true,defaults:{ease:'none'},onComplete:()=>{completed.current=true;score.current.playing=false;setFinished(true);}});
       timeline.current=tl;
@@ -63,12 +66,14 @@ export default function PortfolioIntro(){
     return()=>{score.current.playing=false;ctx.revert();delete window.yoyoIntro;};
   },[ready,handsReady,reduced]);
   const skip=()=>{skipped.current=true;score.current.playing=false;timeline.current?.progress(1);score.current.time=CONFIG.duration;setFinished(true);score.current.invalidate?.();};
-  const replay=()=>{if(reduced)return;skipped.current=false;completed.current=false;score.current.frames=[];score.current.projection=null;timeline.current?.pause().time(0);score.current.time=0;stage.current.style.backgroundColor=CONFIG.paper;stage.current.style.setProperty('--home','0');setFinished(false);score.current.playing=true;score.current.invalidate?.();};
+  const replay=()=>{if(reduced)return;skipped.current=false;completed.current=false;score.current.frames=[];score.current.projection=null;delete score.current.introThreadState;delete score.current.riggedPose;timeline.current?.pause().time(0);score.current.time=0;stage.current.style.backgroundColor=CONFIG.paper;stage.current.style.setProperty('--home','0');stage.current.style.setProperty('--intro-reveal','0');setFinished(false);score.current.playing=true;score.current.invalidate?.();};
   return <main ref={stage} className={`stage ${finished?'arrived':''} ${new URLSearchParams(location.search).has('prototype')?'toy-prototype':''}`}>
+    <div aria-hidden="true" style={{position:'absolute',inset:0,zIndex:0,pointerEvents:'none',background:CONFIG.blue,transform:'scaleX(var(--intro-reveal, 0))',transformOrigin:'left center'}}/>
     <RenderBoundary onSkip={skip}><Canvas style={{zIndex:2,pointerEvents:'none',touchAction:'auto'}} frameloop={finished?'demand':'always'} camera={CONFIG.camera} dpr={[1,CONFIG.dpr]} gl={{alpha:true,antialias:true,powerPreference:'high-performance'}} onCreated={({gl})=>{gl.setClearAlpha(0);}}>
       <Playhead score={score} timeline={timeline}/><Suspense fallback={null}><YoyoModel score={score} onReady={onReady} hero={hero}/></Suspense><Suspense fallback={null}>{!bypassIntro&&<RiggedLoading score={score} stage={stage} onReady={onHandsReady} onError={onHandsError} active={finished}/>}</Suspense><RigFrame meter={meter} score={score}/><HeroThread controller={hero} score={score} reduced={reduced} active={finished}/>
     </Canvas></RenderBoundary>
     <HomeHero controller={hero} active={finished} reduced={reduced}/>
+    {score.current.stage1Review&&!finished&&<p style={{position:'absolute',top:62,left:20,right:20,zIndex:20,color:CONFIG.blue,fontSize:12,pointerEvents:'none'}}>Local Stage 1 review: plays to the corrected star hold, then pauses for approval. Earlier throw remains V1. Skip intro opens the approved hero. Nothing deployed.</p>}
     {finished&&new URLSearchParams(location.search).has('displayLab')&&<DisplayLab/>}
     {finished&&new URLSearchParams(location.search).has('prototype')&&<ToyLab controller={hero}/>}
     {!finished&&<div className="intro-controls"><span role="status">{assetError||((ready&&handsReady)?'A little play, before the work.':'Preparing a little play…')}</span><button onClick={skip}>Skip intro</button><i/></div>}

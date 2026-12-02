@@ -37,7 +37,7 @@ export function YoyoModel({score,onReady,hero}) {
     root.current.visible=true;
     if(toy?.active&&toy.initialized&&toy.frame){toy.frame({root:root.current,spin,camera,size,viewport,delta});display.current?.frame({delta,camera,size,hero:toy,active:true});return;}
     const p=pose(score.current.time,size.width<650,size.width/size.height),v=viewport;
-    const intro=score.current.time<8?score.current.riggedPose:null;
+    const intro=score.current.riggedLoading?score.current.riggedPose:null;
     if(intro){
       root.current.scale.setScalar(intro.scale);root.current.quaternion.copy(intro.quaternion);spin.rotation.z=intro.spin;
       root.current.position.set(0,0,0);root.current.updateWorldMatrix(true,true);axle.getWorldPosition(worldAnchor);

@@ -13,7 +13,7 @@ export function HeroThread({controller,score,reduced,active}){
  const debugging=useMemo(()=>new URLSearchParams(location.search).has('heroDebug'),[]);
  const geometry=useMemo(()=>{const g=new BufferGeometry(),vertices=new Float32Array((SAMPLES+1)*SIDES*3),normals=new Float32Array(vertices.length),indices=[];for(let i=0;i<SAMPLES;i++)for(let j=0;j<SIDES;j++){const a=i*SIDES+j,b=i*SIDES+(j+1)%SIDES,c=a+SIDES,d=b+SIDES;indices.push(a,b,c,b,d,c)}g.setAttribute('position',new BufferAttribute(vertices,3).setUsage(DynamicDrawUsage));g.setAttribute('normal',new BufferAttribute(normals,3).setUsage(DynamicDrawUsage));g.setIndex(indices);return g;},[]);
  const runtime=useMemo(()=>({centres:Array.from({length:SAMPLES+1},()=>new Vector3()),smooth:new Float64Array((TOY.segments+1)*2),scratch:new Float64Array((TOY.segments+1)*2),axis:new Vector3(),centre:new Vector3(),anchor:new Vector3(),localAnchor:AXLE.clone(),direction:new Vector3(),normal:new Vector3(),binormal:new Vector3(),tangent:new Vector3(),temp:new Vector3(),project:new Vector3(),inverse:new Quaternion(),q:new Quaternion(),euler:new Euler(),diameter:.55,renderCount:0,frameTimes:[]}),[]);
- useEffect(()=>{const c=controller.current;c.active=active;if(!active){mesh.current.visible=false;c.initialized=false;c.sim=null;c.idle=false;c.onIdleChange?.(false);c.cancel?.();}invalidate();},[active,controller,invalidate]);
+ useEffect(()=>{const c=controller.current;c.active=active;if(!active){mesh.current.visible=false;c.initialized=false;c.sim=null;c.idle=false;c.hover=false;c.onIdleChange?.(false);c.cancel?.();}invalidate();},[active,controller,invalidate]);
  useEffect(()=>{
   const control=controller.current;control.invalidate=invalidate;
   control.frame=({root,spin,camera,size,viewport,delta})=>{
@@ -23,9 +23,12 @@ export function HeroThread({controller,score,reduced,active}){
    if(!control.initialized){
     const actual=runtime.anchor.copy(AXLE);root.localToWorld(actual);
     const sim=new HeroPhysics(layout,restAxle,reducedRef.current),legacy=stringState(8,w,h,score.current.projection);
-    sim.p.set(resampleScreen(legacy.samples,w,h,sim.n));sim.p[sim.n*2]=actual.x/worldH;sim.p[sim.n*2+1]=actual.y/worldH;sim.old.set(sim.p);sim.mode='return';sim.releaseAge=1.2;
+    const handoff=score.current.introThreadState;
+    if(handoff?.time===8)runtime.localAnchor.copy(AXLE);
+    sim.p.set(handoff?.points??resampleScreen(legacy.samples,w,h,sim.n));sim.p[sim.n*2]=actual.x/worldH;sim.p[sim.n*2+1]=actual.y/worldH;sim.old.set(sim.p);sim.mode='return';sim.releaseAge=1.2;
     runtime.arrivalFrom=sim.p.slice();runtime.arrivalLength=0;for(let i=1;i<=sim.n;i++)runtime.arrivalLength+=Math.hypot(sim.p[i*2]-sim.p[i*2-2],sim.p[i*2+1]-sim.p[i*2-1]);
-    runtime.arrivalProgress=0;runtime.arrival?.kill();runtime.arrival=gsap.timeline({paused:true}).to(runtime,{arrivalProgress:1,duration:reducedRef.current?.01:.7,ease:'power2.inOut'});
+    runtime.arrivalProgress=handoff?1:0;runtime.arrival?.kill();runtime.arrival=handoff?null:gsap.timeline({paused:true}).to(runtime,{arrivalProgress:1,duration:reducedRef.current?.01:.7,ease:'power2.inOut'});
+    if(handoff){sim.length=handoff.time===8?sim.baseLength:runtime.arrivalLength;sim.mode=handoff.time===8?'rest':'return';}
     control.sim=sim;runtime.diameter=root.scale.x*.06/worldH;control.initialized=true;control.width=w;control.height=h;control.trace=[];
    }
    const sim=control.sim;

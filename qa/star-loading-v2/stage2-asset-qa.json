@@ -1,0 +1,442 @@
+{
+  "ok": true,
+  "pass": true,
+  "errors": [],
+  "warnings": [
+    "hidden back-to-back faces: INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Pinky (71 pairs) - delete to save tris",
+    "hidden back-to-back faces: INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Pinky (68 pairs) - delete to save tris",
+    "hidden back-to-back faces: INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Middle (9 pairs) - delete to save tris",
+    "hidden back-to-back faces: INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Middle (8 pairs) - delete to save tris",
+    "hidden back-to-back faces: INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Thumb (6 pairs) - delete to save tris",
+    "hidden back-to-back faces: INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Thumb (6 pairs) - delete to save tris",
+    "hidden back-to-back faces: INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Index (3 pairs) - delete to save tris",
+    "hidden back-to-back faces: INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Ring (2 pairs) - delete to save tris",
+    "hidden back-to-back faces: INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Index (2 pairs) - delete to save tris",
+    "hidden back-to-back faces: INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Ring (1 pairs) - delete to save tris",
+    "asset lowest point z=-0.2589 (not resting on ground plane z=0)"
+  ],
+  "ground_z": -0.2589,
+  "zfighting": [],
+  "floating": [],
+  "back_to_back": [
+    {
+      "where": "INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Pinky",
+      "tri_pairs": 71
+    },
+    {
+      "where": "INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Pinky",
+      "tri_pairs": 68
+    },
+    {
+      "where": "INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Middle",
+      "tri_pairs": 9
+    },
+    {
+      "where": "INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Middle",
+      "tri_pairs": 8
+    },
+    {
+      "where": "INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Thumb",
+      "tri_pairs": 6
+    },
+    {
+      "where": "INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Thumb",
+      "tri_pairs": 6
+    },
+    {
+      "where": "INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Index",
+      "tri_pairs": 3
+    },
+    {
+      "where": "INSPECT_Right_Hand_Skin<->INSPECT_Right_Nail_Ring",
+      "tri_pairs": 2
+    },
+    {
+      "where": "INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Index",
+      "tri_pairs": 2
+    },
+    {
+      "where": "INSPECT_Left_Hand_Skin<->INSPECT_Left_Nail_Ring",
+      "tri_pairs": 1
+    }
+  ],
+  "enclosed": [],
+  "objects": {
+    "INSPECT_Left_Hand_Skin": {
+      "verts": 33354,
+      "faces": 66704,
+      "tris": 66704,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 17.8
+    },
+    "INSPECT_Left_Nail_Index": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    },
+    "INSPECT_Left_Nail_Middle": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    },
+    "INSPECT_Left_Nail_Pinky": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    },
+    "INSPECT_Left_Nail_Ring": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    },
+    "INSPECT_Left_Nail_Thumb": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    },
+    "INSPECT_Right_Hand_Skin": {
+      "verts": 33354,
+      "faces": 66704,
+      "tris": 66704,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 17.9
+    },
+    "INSPECT_Right_Nail_Index": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    },
+    "INSPECT_Right_Nail_Middle": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    },
+    "INSPECT_Right_Nail_Pinky": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    },
+    "INSPECT_Right_Nail_Ring": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    },
+    "INSPECT_Right_Nail_Thumb": {
+      "verts": 3554,
+      "faces": 7104,
+      "tris": 7104,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "uv_maps": 1,
+      "uv_oob_pct": 0.0,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 0.0,
+      "uv_coverage_pct": 64.4
+    }
+  },
+  "inspectionOnlyWeldMetres": 1e-07,
+  "explanation": "Temporary evaluated inspection copies weld coincident glTF UV-seam vertices so geometric neighbours are not misidentified as overlapping triangles. Delivered meshes and weights are unchanged.",
+  "weld": {
+    "Left_Hand_Skin": {
+      "originalVertices": 39697,
+      "inspectionVertices": 33354
+    },
+    "Left_Nail_Index": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    },
+    "Left_Nail_Middle": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    },
+    "Left_Nail_Pinky": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    },
+    "Left_Nail_Ring": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    },
+    "Left_Nail_Thumb": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    },
+    "Right_Hand_Skin": {
+      "originalVertices": 39653,
+      "inspectionVertices": 33354
+    },
+    "Right_Nail_Index": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    },
+    "Right_Nail_Middle": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    },
+    "Right_Nail_Pinky": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    },
+    "Right_Nail_Ring": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    },
+    "Right_Nail_Thumb": {
+      "originalVertices": 4446,
+      "inspectionVertices": 3554
+    }
+  }
+}

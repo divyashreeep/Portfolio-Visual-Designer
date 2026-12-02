@@ -1,8 +1,10 @@
+import {createV2LoadingFraming} from './loadingFramingV2.js';
 // Fit the complete authored performance, not just its final pose. Measurements
 // enclose the actual last 4 mm of each forearm, evaluated from the saved rig.
 const ease=(a,b,t)=>{const u=Math.max(0,Math.min(1,(t-a)/(b-a)));return u*u*(3-2*u);};
 const RELEASE_STARTS=[5.64,5.02,5.20,5.38,4.84,4.65];
 export function createLoadingFraming(packet,width,height,worldWidth,worldHeight,cameraZ=60){
+ if(packet.meta.choreographyVersion===2)return createV2LoadingFraming(packet,width,height,worldWidth,worldHeight,cameraZ);
  const {meta,data}=packet,portrait=1-ease(.75,1.45,width/height),pitch=Math.atan2(.075,1.1),c=Math.cos(pitch),s=Math.sin(pitch);
  const baseFit=Math.min(worldHeight/.272,worldWidth/(.36-.06*portrait)),guard=Math.max(16,Math.min(24,height*.02));
  let best=null;
@@ -60,7 +62,7 @@ export function auditForearmFraming(packet,framing,width,height,worldHeight,came
  for(let frame=0;frame<meta.frames;frame++)for(let hand=0;hand<2;hand++){
   let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity;
   for(let k=0;k<8;k++){
-   const p=frame*meta.stride+meta.caps.offset+(hand*8+k)*3,x=data[p]*fit+offsetX,y=(c*data[p+1]-s*data[p+2])*fit+offsetY-framing.downTrack[frame]-worldHeight*portrait*.25*ease(5.56,6.1,frame/meta.fps),z=(s*data[p+1]+c*data[p+2])*fit+offsetZ;
+   const p=frame*meta.stride+meta.caps.offset+(hand*8+k)*3,x=data[p]*fit+(framing.xTrack?.[frame]??offsetX),y=(c*data[p+1]-s*data[p+2])*fit+offsetY-framing.downTrack[frame]-(framing.fullTrajectory?0:worldHeight*portrait*.25*ease(5.56,6.1,frame/meta.fps)),z=(s*data[p+1]+c*data[p+2])*fit+offsetZ;
    const ppw=height/worldHeight*cameraZ/(cameraZ-z),sx=width/2+x*ppw,sy=height/2-y*ppw;left=Math.min(left,sx);right=Math.max(right,sx);top=Math.min(top,sy);bottom=Math.max(bottom,sy);
   }
   if(right>=0&&left<=width&&bottom>=0&&top<=height){visible++;worst={frame,hand,bounds:[left,top,right,bottom]};}

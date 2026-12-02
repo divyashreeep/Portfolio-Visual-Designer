@@ -1,11 +1,11 @@
 """Measure the existing forearm ends; never edit the mesh or animation."""
-import bpy,json,os
+import bpy,json,os,sys
 ROOT=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 scene=bpy.context.scene
 objects=[bpy.data.objects[s+'_Hand_Skin'] for s in ['Right','Left']]
 for side in ['Right','Left']:
     rig=bpy.data.objects['ARM_'+side+'_Hand']
-    assert rig.name in scene.objects and rig.animation_data.action.name.startswith('Star_Loading_')
+    assert rig.name in scene.objects and rig.animation_data.action.name.startswith(('Star_Loading_','V2_Star_Loading_'))
 indices=[]
 for ob in objects:
     base=min(v.co.z for v in ob.data.vertices)
@@ -33,6 +33,6 @@ for frame in range(367):
             tip=max(upper,key=lambda p:p.z+.075/1.1*p.y)
         tips.append(list(tip))
     tip_rows.append(tips)
-target=ROOT+'/qa/star-loading/forearm-caps.json'
+target=ROOT+('/qa/star-loading-v2/forearm-caps.json' if '--v2' in sys.argv else '/qa/star-loading/forearm-caps.json')
 with open(target,'w') as f:json.dump({'source':bpy.data.filepath,'fps':60,'frames':rows,'tips':tip_rows,'endBandMetres':.004,'vertexCounts':[len(i) for i in indices],'hands':['Right','Left']},f,separators=(',',':'))
 print('CAP_BAKE',json.dumps({'frames':len(rows),'vertices':[len(i) for i in indices],'output':target}))

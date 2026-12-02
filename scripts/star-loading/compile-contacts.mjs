@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {Object3D,Vector3,Quaternion,Matrix4,PropertyBinding} from 'three';
-const root=process.cwd(),b=fs.readFileSync(path.join(root,'public/assets/star-hands.glb'));
+const root=process.cwd(),v2=process.argv.includes('--v2'),qaRoot=v2?'qa/star-loading-v2':'qa/star-loading',assetRoot=v2?'qa/star-loading-v2/exports':'public/assets',b=fs.readFileSync(path.join(root,assetRoot,v2?'star-hands-v2.glb':'star-hands.glb'));
 const j=JSON.parse(b.subarray(20,20+b.readUInt32LE(12))),offset=20+b.readUInt32LE(12)+8,bin=b.subarray(offset);
 function accessor(i){const a=j.accessors[i],v=j.bufferViews[a.bufferView];if(a.componentType!==5126)throw Error('Expected float animation');return new Float32Array(bin.buffer,bin.byteOffset+(v.byteOffset||0)+(a.byteOffset||0),a.count*({SCALAR:1,VEC3:3,VEC4:4,MAT4:16}[a.type]));}
 const objects=j.nodes.map(n=>{const o=new Object3D();o.name=n.name;if(n.matrix){o.matrix.fromArray(n.matrix);o.matrix.decompose(o.position,o.quaternion,o.scale);}else{o.position.fromArray(n.translation??[0,0,0]);o.quaternion.fromArray(n.rotation??[0,0,0,1]);o.scale.fromArray(n.scale??[1,1,1]);}return o;});
@@ -15,10 +15,10 @@ function evaluate(t){for(const c of channels){const n=objects[c.target.node],cou
  if(c.target.path==='rotation'){q1.fromArray(c.values,a);q2.fromArray(c.values,z);n.quaternion.copy(q1).slerp(q2,u);}else{const v=c.target.path==='translation'?n.position:n.scale;v.set(...[0,1,2].map(i=>c.values[a+i]+(c.values[z+i]-c.values[a+i])*u));}}
  scene.updateMatrixWorld(true);}
 const definitions=[['P','Middle_Middle.R',41],['B','Index_Distal.L',13],['E','Ring_Distal.R',13],['C','Thumb_Distal.L',13],['A','Thumb_Distal.R',13],['D','Middle_Distal.R',13]];
-const contacts=definitions.map(([id,name,count])=>{const node=j.nodes.findIndex(n=>n.name===name);if(node<0)throw Error('Missing '+name);return {id,bone:PropertyBinding.sanitizeNodeName(name),node,count};});
-const rows=fs.readdirSync(path.join(root,'qa/star-loading/contact-bake')).filter(f=>f.endsWith('.json')).sort().flatMap(f=>JSON.parse(fs.readFileSync(path.join(root,'qa/star-loading/contact-bake',f))));
+const contacts=definitions.map(([id,name,originalCount])=>{const node=j.nodes.findIndex(n=>n.name===name);if(node<0)throw Error('Missing '+name);const collarCount=v2&&id!=='P'?25:originalCount;return {id,bone:PropertyBinding.sanitizeNodeName(name),node,count:collarCount+(v2?64:0),collarCount};});
+const rows=fs.readdirSync(path.join(root,qaRoot,'contact-bake')).filter(f=>f.endsWith('.json')).sort().flatMap(f=>JSON.parse(fs.readFileSync(path.join(root,qaRoot,'contact-bake',f))));
 if(rows.length!==367)throw Error('Expected 367 frames, got '+rows.length);
-const capBake=JSON.parse(fs.readFileSync(path.join(root,'qa/star-loading/forearm-caps.json')));
+const capBake=JSON.parse(fs.readFileSync(path.join(root,qaRoot,'forearm-caps.json')));
 if(capBake.frames.length!==rows.length)throw Error('Forearm measurements do not match the clip');
 const capOffset=8+contacts.reduce((n,c)=>n+c.count*3,0),landmarkOffset=capOffset+48,stride=landmarkOffset+36,data=new Float32Array(rows.length*stride),point=new Vector3(),inverse=new Matrix4();
 const convert=p=>[p[0],p[2],-p[1]];
@@ -30,7 +30,7 @@ for(let frame=0;frame<rows.length;frame++){const r=rows[frame],base=frame*stride
  }offset+=c.count*3;}
  data.set([active,owned,...convert(r.axle),r.spin,r.visibleLength,r.woundReserve],base);minReserve=Math.min(minReserve,r.woundReserve);
  data.set(capBake.frames[frame].flatMap(convert),base+capOffset);
- contacts.forEach((c,index)=>{const points=r.sections[c.id];data.set(points?convert(points[Math.floor(points.length/2)]):[0,0,0],base+landmarkOffset+index*3);});
+ contacts.forEach((c,index)=>{const points=r.sections[c.id];data.set(points?convert(points[Math.floor(c.collarCount/2)]):[0,0,0],base+landmarkOffset+index*3);});
  data.set(capBake.tips[frame].flatMap(convert),base+landmarkOffset+18);
 }
 // An absent collar is represented by its collapsed point on the new routed span.
@@ -39,6 +39,8 @@ for(let frame=1;frame<rows.length;frame++)for(let i=0,off=8;i<contacts.length;of
  const r=rows[frame],before=contacts.slice(0,i).reverse().find(c=>r.sections[c.id]),after=contacts.slice(i+1).find(c=>r.sections[c.id]);const a=new Vector3(...convert(r.sections[before.id].at(-1))),z=new Vector3(...convert(after?r.sections[after.id][0]:r.axle)),v=z.clone().sub(a);point.fromArray(data,prev+off);if(data[prev+1]&bit)point.applyMatrix4(objects[contacts[i].node].matrixWorld);const u=Math.max(0,Math.min(1,point.sub(a).dot(v)/(v.lengthSq()||1)));point.copy(a).addScaledVector(v,u);for(let k=0;k<contacts[i].count;k++)point.toArray(data,cur+off+k*3);
 }}
 const maxLocalSteps=contacts.map((c,index)=>{let maximum=0,time=0,offset=8;for(let k=0;k<index;k++)offset+=contacts[k].count*3;for(let frame=1;frame<rows.length;frame++){const a=(frame-1)*stride,z=frame*stride,bit=1<<index;if(!(data[a+1]&bit)||!(data[z+1]&bit))continue;for(let k=0;k<c.count;k++){const step=new Vector3().fromArray(data,a+offset+k*3).distanceTo(new Vector3().fromArray(data,z+offset+k*3));if(step>maximum){maximum=step;time=frame/60;}}}return {contact:c.id,metres:maximum,time};});
-const meta={version:2,fps:60,frames:rows.length,duration:6.1,stride,header:['activeMask','boneOwnedMask','axleX','axleY','axleZ','spin','visibleLength','woundReserve'],contacts,caps:{offset:capOffset,points:16,perHand:8,handOrder:capBake.hands,endBandMetres:capBake.endBandMetres},landmarks:{offset:landmarkOffset,count:12,description:'Six surface contacts followed by their six finger tips; owners repeat modulo six.'},maxBoneError,minReserve,totalCordLength:1,maxVisibleLength:1-minReserve,maxLocalSteps,interpretation:'Hidden string routing is an authored approximation of the primary tutorial; contact order and visible poses were reconstructed from it. The throwing loop release into the hero is an intentional artistic adaptation.'};
+const totalCordLength=v2?JSON.parse(fs.readFileSync(path.join(root,qaRoot,'full-motion-audit.json'))).totalCordLength:1;
+const meta={version:2,fps:60,frames:rows.length,duration:6.1,stride,header:['activeMask','boneOwnedMask','axleX','axleY','axleZ','spin','visibleLength','woundReserve'],contacts,caps:{offset:capOffset,points:16,perHand:8,handOrder:capBake.hands,endBandMetres:capBake.endBandMetres},landmarks:{offset:landmarkOffset,count:12,description:'Six surface contacts followed by their six finger tips; owners repeat modulo six.'},maxBoneError,minReserve,totalCordLength,maxVisibleLength:totalCordLength-minReserve,maxLocalSteps,interpretation:'Hidden string routing is an authored approximation of the primary tutorial; contact order and visible poses were reconstructed from it. The throwing loop release into the hero is an intentional artistic adaptation.'};
+if(v2){meta.choreographyVersion=2;meta.spanPoints=64;meta.contactClearanceMetres=.00070;}
 if(maxBoneError>.00002)throw Error('Exported skeleton round-trip error '+maxBoneError);
-fs.writeFileSync(path.join(root,'public/assets/star-contacts.bin'),Buffer.from(data.buffer));fs.writeFileSync(path.join(root,'public/assets/star-contacts.json'),JSON.stringify(meta));console.log(meta);
+fs.writeFileSync(path.join(root,assetRoot,'star-contacts.bin'),Buffer.from(data.buffer));fs.writeFileSync(path.join(root,assetRoot,'star-contacts.json'),JSON.stringify(meta));console.log(meta);

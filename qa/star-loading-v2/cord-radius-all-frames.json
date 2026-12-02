@@ -1,0 +1,3266 @@
+{
+  "poses": 367,
+  "desktopCordRadius": 0.00042,
+  "minimumCentrelineClearance": 0.0004646932065952569,
+  "belowDesktopRadius": [],
+  "rows": [
+    {
+      "frame": 0,
+      "time": 0,
+      "clearance": 0.0006546482327394187,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 178
+      }
+    },
+    {
+      "frame": 1,
+      "time": 0.016666666666666666,
+      "clearance": 0.0006547519005835056,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 177
+      }
+    },
+    {
+      "frame": 2,
+      "time": 0.03333333333333333,
+      "clearance": 0.0006551825790666044,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 177
+      }
+    },
+    {
+      "frame": 3,
+      "time": 0.05,
+      "clearance": 0.000656543648801744,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 176
+      }
+    },
+    {
+      "frame": 4,
+      "time": 0.06666666666666667,
+      "clearance": 0.000657291617244482,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 176
+      }
+    },
+    {
+      "frame": 5,
+      "time": 0.08333333333333333,
+      "clearance": 0.0006582537316717207,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 183
+      }
+    },
+    {
+      "frame": 6,
+      "time": 0.1,
+      "clearance": 0.0006586751551367342,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 182
+      }
+    },
+    {
+      "frame": 7,
+      "time": 0.11666666666666667,
+      "clearance": 0.0006602024077437818,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 181
+      }
+    },
+    {
+      "frame": 8,
+      "time": 0.13333333333333333,
+      "clearance": 0.0006604958907701075,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 187
+      }
+    },
+    {
+      "frame": 9,
+      "time": 0.15,
+      "clearance": 0.000660525809507817,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 185
+      }
+    },
+    {
+      "frame": 10,
+      "time": 0.16666666666666666,
+      "clearance": 0.0006607127143070102,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 184
+      }
+    },
+    {
+      "frame": 11,
+      "time": 0.18333333333333332,
+      "clearance": 0.0006612701690755785,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 182
+      }
+    },
+    {
+      "frame": 12,
+      "time": 0.2,
+      "clearance": 0.0006623116787523031,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 181
+      }
+    },
+    {
+      "frame": 13,
+      "time": 0.21666666666666667,
+      "clearance": 0.0006638603517785668,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 179
+      }
+    },
+    {
+      "frame": 14,
+      "time": 0.23333333333333334,
+      "clearance": 0.0006636221660301089,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 266
+      }
+    },
+    {
+      "frame": 15,
+      "time": 0.25,
+      "clearance": 0.0006631861324422061,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 263
+      }
+    },
+    {
+      "frame": 16,
+      "time": 0.26666666666666666,
+      "clearance": 0.0006620695348829031,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 261
+      }
+    },
+    {
+      "frame": 17,
+      "time": 0.2833333333333333,
+      "clearance": 0.0006615672609768808,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 259
+      }
+    },
+    {
+      "frame": 18,
+      "time": 0.3,
+      "clearance": 0.0006615010206587613,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 257
+      }
+    },
+    {
+      "frame": 19,
+      "time": 0.31666666666666665,
+      "clearance": 0.0006609762785956264,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 256
+      }
+    },
+    {
+      "frame": 20,
+      "time": 0.3333333333333333,
+      "clearance": 0.000661107653286308,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 254
+      }
+    },
+    {
+      "frame": 21,
+      "time": 0.35,
+      "clearance": 0.0006607425166293979,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 253
+      }
+    },
+    {
+      "frame": 22,
+      "time": 0.36666666666666664,
+      "clearance": 0.0006611263961531222,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 252
+      }
+    },
+    {
+      "frame": 23,
+      "time": 0.38333333333333336,
+      "clearance": 0.0006609763950109482,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 252
+      }
+    },
+    {
+      "frame": 24,
+      "time": 0.4,
+      "clearance": 0.0006606279639527202,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 252
+      }
+    },
+    {
+      "frame": 25,
+      "time": 0.4166666666666667,
+      "clearance": 0.0006610217969864607,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 252
+      }
+    },
+    {
+      "frame": 26,
+      "time": 0.43333333333333335,
+      "clearance": 0.000661454105284065,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 253
+      }
+    },
+    {
+      "frame": 27,
+      "time": 0.45,
+      "clearance": 0.0006613038131035864,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 254
+      }
+    },
+    {
+      "frame": 28,
+      "time": 0.4666666666666667,
+      "clearance": 0.0006613426958210766,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 255
+      }
+    },
+    {
+      "frame": 29,
+      "time": 0.48333333333333334,
+      "clearance": 0.0006614276790060103,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 257
+      }
+    },
+    {
+      "frame": 30,
+      "time": 0.5,
+      "clearance": 0.0006616816390305758,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 260
+      }
+    },
+    {
+      "frame": 31,
+      "time": 0.5166666666666667,
+      "clearance": 0.0006633067387156188,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 263
+      }
+    },
+    {
+      "frame": 32,
+      "time": 0.5333333333333333,
+      "clearance": 0.000663677288684994,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 178
+      }
+    },
+    {
+      "frame": 33,
+      "time": 0.55,
+      "clearance": 0.0006617004983127117,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 181
+      }
+    },
+    {
+      "frame": 34,
+      "time": 0.5666666666666667,
+      "clearance": 0.0006606998504139483,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 185
+      }
+    },
+    {
+      "frame": 35,
+      "time": 0.5833333333333334,
+      "clearance": 0.0006590796983800828,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 181
+      }
+    },
+    {
+      "frame": 36,
+      "time": 0.6,
+      "clearance": 0.0006546496879309416,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 178
+      }
+    },
+    {
+      "frame": 37,
+      "time": 0.6166666666666667,
+      "clearance": 0.0006508983788080513,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 181
+      }
+    },
+    {
+      "frame": 38,
+      "time": 0.6333333333333333,
+      "clearance": 0.0006528181256726384,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 173
+      }
+    },
+    {
+      "frame": 39,
+      "time": 0.65,
+      "clearance": 0.0006554212304763496,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 172
+      }
+    },
+    {
+      "frame": 40,
+      "time": 0.6666666666666666,
+      "clearance": 0.0006633539451286197,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 296
+      }
+    },
+    {
+      "frame": 41,
+      "time": 0.6833333333333333,
+      "clearance": 0.0006612564320676029,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 292
+      }
+    },
+    {
+      "frame": 42,
+      "time": 0.7,
+      "clearance": 0.0006610046839341521,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 288
+      }
+    },
+    {
+      "frame": 43,
+      "time": 0.7166666666666667,
+      "clearance": 0.0006619775667786598,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 286
+      }
+    },
+    {
+      "frame": 44,
+      "time": 0.7333333333333333,
+      "clearance": 0.0006621598149649799,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 186
+      }
+    },
+    {
+      "frame": 45,
+      "time": 0.75,
+      "clearance": 0.000660327379591763,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 186
+      }
+    },
+    {
+      "frame": 46,
+      "time": 0.7666666666666667,
+      "clearance": 0.0006558148306794465,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 169
+      }
+    },
+    {
+      "frame": 47,
+      "time": 0.7833333333333333,
+      "clearance": 0.0006535397260449827,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 168
+      }
+    },
+    {
+      "frame": 48,
+      "time": 0.8,
+      "clearance": 0.0006536305882036686,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 157
+      }
+    },
+    {
+      "frame": 49,
+      "time": 0.8166666666666667,
+      "clearance": 0.0006569944089278579,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 155
+      }
+    },
+    {
+      "frame": 50,
+      "time": 0.8333333333333334,
+      "clearance": 0.0006646199035458267,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 151
+      }
+    },
+    {
+      "frame": 51,
+      "time": 0.85,
+      "clearance": 0.0006609499105252326,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 265
+      }
+    },
+    {
+      "frame": 52,
+      "time": 0.8666666666666667,
+      "clearance": 0.0006601149216294289,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 258
+      }
+    },
+    {
+      "frame": 53,
+      "time": 0.8833333333333333,
+      "clearance": 0.0006616426398977637,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 251
+      }
+    },
+    {
+      "frame": 54,
+      "time": 0.9,
+      "clearance": 0.0006632154691033065,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 157
+      }
+    },
+    {
+      "frame": 55,
+      "time": 0.9166666666666666,
+      "clearance": 0.000661041063722223,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 152
+      }
+    },
+    {
+      "frame": 56,
+      "time": 0.9333333333333333,
+      "clearance": 0.0006603351794183254,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 147
+      }
+    },
+    {
+      "frame": 57,
+      "time": 0.95,
+      "clearance": 0.0006592473364435136,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 135
+      }
+    },
+    {
+      "frame": 58,
+      "time": 0.9666666666666667,
+      "clearance": 0.0006569323595613241,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 124
+      }
+    },
+    {
+      "frame": 59,
+      "time": 0.9833333333333333,
+      "clearance": 0.0006551494589075446,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 119
+      }
+    },
+    {
+      "frame": 60,
+      "time": 1,
+      "clearance": 0.0006537561421282589,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 115
+      }
+    },
+    {
+      "frame": 61,
+      "time": 1.0166666666666666,
+      "clearance": 0.0006537348963320255,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 111
+      }
+    },
+    {
+      "frame": 62,
+      "time": 1.0333333333333334,
+      "clearance": 0.0006536238943226635,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 107
+      }
+    },
+    {
+      "frame": 63,
+      "time": 1.05,
+      "clearance": 0.0006528822705149651,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 103
+      }
+    },
+    {
+      "frame": 64,
+      "time": 1.0666666666666667,
+      "clearance": 0.0006535472930409014,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 99
+      }
+    },
+    {
+      "frame": 65,
+      "time": 1.0833333333333333,
+      "clearance": 0.000653505208902061,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 96
+      }
+    },
+    {
+      "frame": 66,
+      "time": 1.1,
+      "clearance": 0.000653618888463825,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 87
+      }
+    },
+    {
+      "frame": 67,
+      "time": 1.1166666666666667,
+      "clearance": 0.0006545260548591614,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 84
+      }
+    },
+    {
+      "frame": 68,
+      "time": 1.1333333333333333,
+      "clearance": 0.000652977149002254,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 82
+      }
+    },
+    {
+      "frame": 69,
+      "time": 1.15,
+      "clearance": 0.0006536634755320847,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 79
+      }
+    },
+    {
+      "frame": 70,
+      "time": 1.1666666666666667,
+      "clearance": 0.0006551111000590026,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 76
+      }
+    },
+    {
+      "frame": 71,
+      "time": 1.1833333333333333,
+      "clearance": 0.0006543411291204393,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 73
+      }
+    },
+    {
+      "frame": 72,
+      "time": 1.2,
+      "clearance": 0.0006556290318258107,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 70
+      }
+    },
+    {
+      "frame": 73,
+      "time": 1.2166666666666666,
+      "clearance": 0.0006570272380486131,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 67
+      }
+    },
+    {
+      "frame": 74,
+      "time": 1.2333333333333334,
+      "clearance": 0.0006544916541315615,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 63
+      }
+    },
+    {
+      "frame": 75,
+      "time": 1.25,
+      "clearance": 0.0006557200103998184,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 60
+      }
+    },
+    {
+      "frame": 76,
+      "time": 1.2666666666666666,
+      "clearance": 0.0006552511476911604,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 57
+      }
+    },
+    {
+      "frame": 77,
+      "time": 1.2833333333333334,
+      "clearance": 0.0006569308461621404,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 55
+      }
+    },
+    {
+      "frame": 78,
+      "time": 1.3,
+      "clearance": 0.0006580800982192159,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 52
+      }
+    },
+    {
+      "frame": 79,
+      "time": 1.3166666666666667,
+      "clearance": 0.0006598444888368249,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 50
+      }
+    },
+    {
+      "frame": 80,
+      "time": 1.3333333333333333,
+      "clearance": 0.0006635793251916766,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 46
+      }
+    },
+    {
+      "frame": 81,
+      "time": 1.35,
+      "clearance": 0.0006664945976808667,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 33
+      }
+    },
+    {
+      "frame": 82,
+      "time": 1.3666666666666667,
+      "clearance": 0.000665530504193157,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 85
+      }
+    },
+    {
+      "frame": 83,
+      "time": 1.3833333333333333,
+      "clearance": 0.0006643832311965525,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 83
+      }
+    },
+    {
+      "frame": 84,
+      "time": 1.4,
+      "clearance": 0.000660726276692003,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 82
+      }
+    },
+    {
+      "frame": 85,
+      "time": 1.4166666666666667,
+      "clearance": 0.0006604570662602782,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 82
+      }
+    },
+    {
+      "frame": 86,
+      "time": 1.4333333333333333,
+      "clearance": 0.0006626014946959913,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 81
+      }
+    },
+    {
+      "frame": 87,
+      "time": 1.45,
+      "clearance": 0.0006622207001782954,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 81
+      }
+    },
+    {
+      "frame": 88,
+      "time": 1.4666666666666666,
+      "clearance": 0.0006651642033830285,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 80
+      }
+    },
+    {
+      "frame": 89,
+      "time": 1.4833333333333334,
+      "clearance": 0.0006634476012550294,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 50
+      }
+    },
+    {
+      "frame": 90,
+      "time": 1.5,
+      "clearance": 0.0006611496210098267,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 44
+      }
+    },
+    {
+      "frame": 91,
+      "time": 1.5166666666666666,
+      "clearance": 0.0006554822903126478,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 43
+      }
+    },
+    {
+      "frame": 92,
+      "time": 1.5333333333333334,
+      "clearance": 0.0006572366110049188,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 40
+      }
+    },
+    {
+      "frame": 93,
+      "time": 1.55,
+      "clearance": 0.0006623575463891029,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 74
+      }
+    },
+    {
+      "frame": 94,
+      "time": 1.5666666666666667,
+      "clearance": 0.0006654137396253645,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 73
+      }
+    },
+    {
+      "frame": 95,
+      "time": 1.5833333333333333,
+      "clearance": 0.0006627920083701611,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 42
+      }
+    },
+    {
+      "frame": 96,
+      "time": 1.6,
+      "clearance": 0.0006579585606232285,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 41
+      }
+    },
+    {
+      "frame": 97,
+      "time": 1.6166666666666667,
+      "clearance": 0.0006529943202622235,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 36
+      }
+    },
+    {
+      "frame": 98,
+      "time": 1.6333333333333333,
+      "clearance": 0.0006654890021309257,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 33
+      }
+    },
+    {
+      "frame": 99,
+      "time": 1.65,
+      "clearance": 0.0006605856469832361,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 67
+      }
+    },
+    {
+      "frame": 100,
+      "time": 1.6666666666666667,
+      "clearance": 0.0006618791958317161,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 66
+      }
+    },
+    {
+      "frame": 101,
+      "time": 1.6833333333333333,
+      "clearance": 0.0006625618552789092,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 39
+      }
+    },
+    {
+      "frame": 102,
+      "time": 1.7,
+      "clearance": 0.0006602347129955888,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 37
+      }
+    },
+    {
+      "frame": 103,
+      "time": 1.7166666666666666,
+      "clearance": 0.0006584125803783536,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 34
+      }
+    },
+    {
+      "frame": 104,
+      "time": 1.7333333333333334,
+      "clearance": 0.0006578645552508533,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 36
+      }
+    },
+    {
+      "frame": 105,
+      "time": 1.75,
+      "clearance": 0.0006597788888029754,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 34
+      }
+    },
+    {
+      "frame": 106,
+      "time": 1.7666666666666666,
+      "clearance": 0.0006607105024158955,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 36
+      }
+    },
+    {
+      "frame": 107,
+      "time": 1.7833333333333334,
+      "clearance": 0.000658668577671051,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 36
+      }
+    },
+    {
+      "frame": 108,
+      "time": 1.8,
+      "clearance": 0.0006639457424171269,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 36
+      }
+    },
+    {
+      "frame": 109,
+      "time": 1.8166666666666667,
+      "clearance": 0.0006636793841607869,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 39
+      }
+    },
+    {
+      "frame": 110,
+      "time": 1.8333333333333333,
+      "clearance": 0.0006669893045909703,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 64
+      }
+    },
+    {
+      "frame": 111,
+      "time": 1.85,
+      "clearance": 0.0006615430465899408,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 64
+      }
+    },
+    {
+      "frame": 112,
+      "time": 1.8666666666666667,
+      "clearance": 0.0006633090088143945,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 62
+      }
+    },
+    {
+      "frame": 113,
+      "time": 1.8833333333333333,
+      "clearance": 0.0006630369462072849,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 29
+      }
+    },
+    {
+      "frame": 114,
+      "time": 1.9,
+      "clearance": 0.0006545916548930109,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 31
+      }
+    },
+    {
+      "frame": 115,
+      "time": 1.9166666666666667,
+      "clearance": 0.0006535217398777604,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 34
+      }
+    },
+    {
+      "frame": 116,
+      "time": 1.9333333333333333,
+      "clearance": 0.0006576112937182188,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 36
+      }
+    },
+    {
+      "frame": 117,
+      "time": 1.95,
+      "clearance": 0.0006610217387787998,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 64
+      }
+    },
+    {
+      "frame": 118,
+      "time": 1.9666666666666666,
+      "clearance": 0.000655165989883244,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 34
+      }
+    },
+    {
+      "frame": 119,
+      "time": 1.9833333333333334,
+      "clearance": 0.000661824073176831,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 36
+      }
+    },
+    {
+      "frame": 120,
+      "time": 2,
+      "clearance": 0.0006526231882162392,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 38
+      }
+    },
+    {
+      "frame": 121,
+      "time": 2.0166666666666666,
+      "clearance": 0.0006559102330356836,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 37
+      }
+    },
+    {
+      "frame": 122,
+      "time": 2.033333333333333,
+      "clearance": 0.0006662580417469144,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 23
+      }
+    },
+    {
+      "frame": 123,
+      "time": 2.05,
+      "clearance": 0.000663182872813195,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 40
+      }
+    },
+    {
+      "frame": 124,
+      "time": 2.066666666666667,
+      "clearance": 0.0006615091697312891,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 35
+      }
+    },
+    {
+      "frame": 125,
+      "time": 2.0833333333333335,
+      "clearance": 0.0006592671852558851,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 32
+      }
+    },
+    {
+      "frame": 126,
+      "time": 2.1,
+      "clearance": 0.0006623550434596837,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 463
+      }
+    },
+    {
+      "frame": 127,
+      "time": 2.1166666666666667,
+      "clearance": 0.0006612223223783076,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 464
+      }
+    },
+    {
+      "frame": 128,
+      "time": 2.1333333333333333,
+      "clearance": 0.00065956125035882,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 463
+      }
+    },
+    {
+      "frame": 129,
+      "time": 2.15,
+      "clearance": 0.0006600706255994737,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 34
+      }
+    },
+    {
+      "frame": 130,
+      "time": 2.1666666666666665,
+      "clearance": 0.0006593488506041467,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 469
+      }
+    },
+    {
+      "frame": 131,
+      "time": 2.183333333333333,
+      "clearance": 0.0006592839490622282,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 467
+      }
+    },
+    {
+      "frame": 132,
+      "time": 2.2,
+      "clearance": 0.0006574545404873788,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 470
+      }
+    },
+    {
+      "frame": 133,
+      "time": 2.216666666666667,
+      "clearance": 0.0006536947330459952,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 32
+      }
+    },
+    {
+      "frame": 134,
+      "time": 2.2333333333333334,
+      "clearance": 0.0006539999158121645,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 34
+      }
+    },
+    {
+      "frame": 135,
+      "time": 2.25,
+      "clearance": 0.0006557760061696172,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 32
+      }
+    },
+    {
+      "frame": 136,
+      "time": 2.2666666666666666,
+      "clearance": 0.0006583489011973143,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 467
+      }
+    },
+    {
+      "frame": 137,
+      "time": 2.283333333333333,
+      "clearance": 0.0006572567508555949,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 32
+      }
+    },
+    {
+      "frame": 138,
+      "time": 2.3,
+      "clearance": 0.0006519987946376204,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 35
+      }
+    },
+    {
+      "frame": 139,
+      "time": 2.316666666666667,
+      "clearance": 0.0006570498808287084,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 451
+      }
+    },
+    {
+      "frame": 140,
+      "time": 2.3333333333333335,
+      "clearance": 0.00066116958623752,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 12
+      }
+    },
+    {
+      "frame": 141,
+      "time": 2.35,
+      "clearance": 0.0006548584788106382,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      }
+    },
+    {
+      "frame": 142,
+      "time": 2.3666666666666667,
+      "clearance": 0.0006425075116567314,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 123
+      }
+    },
+    {
+      "frame": 143,
+      "time": 2.3833333333333333,
+      "clearance": 0.000647552078589797,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 126
+      }
+    },
+    {
+      "frame": 144,
+      "time": 2.4,
+      "clearance": 0.0006512599065899849,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 131
+      }
+    },
+    {
+      "frame": 145,
+      "time": 2.4166666666666665,
+      "clearance": 0.0006515195709653199,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 139
+      }
+    },
+    {
+      "frame": 146,
+      "time": 2.433333333333333,
+      "clearance": 0.0006593202124349773,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 15
+      }
+    },
+    {
+      "frame": 147,
+      "time": 2.45,
+      "clearance": 0.000649998604785651,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 13
+      }
+    },
+    {
+      "frame": 148,
+      "time": 2.466666666666667,
+      "clearance": 0.000656419841106981,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 383
+      }
+    },
+    {
+      "frame": 149,
+      "time": 2.4833333333333334,
+      "clearance": 0.0006609036936424673,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 384
+      }
+    },
+    {
+      "frame": 150,
+      "time": 2.5,
+      "clearance": 0.0006589904660359025,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 50
+      }
+    },
+    {
+      "frame": 151,
+      "time": 2.5166666666666666,
+      "clearance": 0.0006538372836075723,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 50
+      }
+    },
+    {
+      "frame": 152,
+      "time": 2.533333333333333,
+      "clearance": 0.0006581047200597823,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 11
+      }
+    },
+    {
+      "frame": 153,
+      "time": 2.55,
+      "clearance": 0.0006541677284985781,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 72
+      }
+    },
+    {
+      "frame": 154,
+      "time": 2.566666666666667,
+      "clearance": 0.0006473406683653593,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 72
+      }
+    },
+    {
+      "frame": 155,
+      "time": 2.5833333333333335,
+      "clearance": 0.0006492137908935547,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 71
+      }
+    },
+    {
+      "frame": 156,
+      "time": 2.6,
+      "clearance": 0.0006557075539603829,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 71
+      }
+    },
+    {
+      "frame": 157,
+      "time": 2.6166666666666667,
+      "clearance": 0.0006615053280256689,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 63
+      }
+    },
+    {
+      "frame": 158,
+      "time": 2.6333333333333333,
+      "clearance": 0.0006620435742661357,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 63
+      }
+    },
+    {
+      "frame": 159,
+      "time": 2.65,
+      "clearance": 0.000651465670671314,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 11
+      }
+    },
+    {
+      "frame": 160,
+      "time": 2.6666666666666665,
+      "clearance": 0.0006539874011650681,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      }
+    },
+    {
+      "frame": 161,
+      "time": 2.683333333333333,
+      "clearance": 0.0006427155458368361,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 166
+      }
+    },
+    {
+      "frame": 162,
+      "time": 2.7,
+      "clearance": 0.0006575146107934415,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 8
+      }
+    },
+    {
+      "frame": 163,
+      "time": 2.716666666666667,
+      "clearance": 0.0006488923681899905,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 8
+      }
+    },
+    {
+      "frame": 164,
+      "time": 2.7333333333333334,
+      "clearance": 0.0006514460546895862,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 7
+      }
+    },
+    {
+      "frame": 165,
+      "time": 2.75,
+      "clearance": 0.0006517652072943747,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 188
+      }
+    },
+    {
+      "frame": 166,
+      "time": 2.7666666666666666,
+      "clearance": 0.0006579784094356,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 451
+      }
+    },
+    {
+      "frame": 167,
+      "time": 2.783333333333333,
+      "clearance": 0.0006615997408516705,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 52
+      }
+    },
+    {
+      "frame": 168,
+      "time": 2.8,
+      "clearance": 0.0005906823207624257,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 300
+      }
+    },
+    {
+      "frame": 169,
+      "time": 2.816666666666667,
+      "clearance": 0.0005726414965465665,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 311
+      }
+    },
+    {
+      "frame": 170,
+      "time": 2.8333333333333335,
+      "clearance": 0.0005564920138567686,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 334
+      }
+    },
+    {
+      "frame": 171,
+      "time": 2.85,
+      "clearance": 0.0005501994164660573,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 343
+      }
+    },
+    {
+      "frame": 172,
+      "time": 2.8666666666666667,
+      "clearance": 0.0005262528429739177,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 341
+      }
+    },
+    {
+      "frame": 173,
+      "time": 2.8833333333333333,
+      "clearance": 0.0005311267450451851,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 350
+      }
+    },
+    {
+      "frame": 174,
+      "time": 2.9,
+      "clearance": 0.0005404630210250616,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 356
+      }
+    },
+    {
+      "frame": 175,
+      "time": 2.9166666666666665,
+      "clearance": 0.0005235197022557259,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 361
+      }
+    },
+    {
+      "frame": 176,
+      "time": 2.933333333333333,
+      "clearance": 0.0005293603171594441,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 365
+      }
+    },
+    {
+      "frame": 177,
+      "time": 2.95,
+      "clearance": 0.0005320844356901944,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 365
+      }
+    },
+    {
+      "frame": 178,
+      "time": 2.966666666666667,
+      "clearance": 0.000532692123670131,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 374
+      }
+    },
+    {
+      "frame": 179,
+      "time": 2.9833333333333334,
+      "clearance": 0.0005180175649002194,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 364
+      }
+    },
+    {
+      "frame": 180,
+      "time": 3,
+      "clearance": 0.000543811940588057,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 371
+      }
+    },
+    {
+      "frame": 181,
+      "time": 3.0166666666666666,
+      "clearance": 0.000536389765329659,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 368
+      }
+    },
+    {
+      "frame": 182,
+      "time": 3.033333333333333,
+      "clearance": 0.00061972183175385,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 538
+      }
+    },
+    {
+      "frame": 183,
+      "time": 3.05,
+      "clearance": 0.0006101804319769144,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 528
+      }
+    },
+    {
+      "frame": 184,
+      "time": 3.066666666666667,
+      "clearance": 0.0005990474601276219,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 517
+      }
+    },
+    {
+      "frame": 185,
+      "time": 3.0833333333333335,
+      "clearance": 0.0006011271034367383,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 504
+      }
+    },
+    {
+      "frame": 186,
+      "time": 3.1,
+      "clearance": 0.0006044641486369073,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 492
+      }
+    },
+    {
+      "frame": 187,
+      "time": 3.1166666666666667,
+      "clearance": 0.000581452448386699,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 485
+      }
+    },
+    {
+      "frame": 188,
+      "time": 3.1333333333333333,
+      "clearance": 0.0005951914354227483,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 475
+      }
+    },
+    {
+      "frame": 189,
+      "time": 3.15,
+      "clearance": 0.0005785106914117932,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 470
+      }
+    },
+    {
+      "frame": 190,
+      "time": 3.1666666666666665,
+      "clearance": 0.0005339193739928305,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 320
+      }
+    },
+    {
+      "frame": 191,
+      "time": 3.183333333333333,
+      "clearance": 0.0005709354882128537,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 320
+      }
+    },
+    {
+      "frame": 192,
+      "time": 3.2,
+      "clearance": 0.0005536722601391375,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 468
+      }
+    },
+    {
+      "frame": 193,
+      "time": 3.216666666666667,
+      "clearance": 0.0005823419778607786,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 326
+      }
+    },
+    {
+      "frame": 194,
+      "time": 3.2333333333333334,
+      "clearance": 0.0005884057027287781,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 472
+      }
+    },
+    {
+      "frame": 195,
+      "time": 3.25,
+      "clearance": 0.0005299397744238377,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 327
+      }
+    },
+    {
+      "frame": 196,
+      "time": 3.2666666666666666,
+      "clearance": 0.0005496692610904574,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 467
+      }
+    },
+    {
+      "frame": 197,
+      "time": 3.283333333333333,
+      "clearance": 0.0005476439255289733,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 462
+      }
+    },
+    {
+      "frame": 198,
+      "time": 3.3,
+      "clearance": 0.0005545610911212862,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 461
+      }
+    },
+    {
+      "frame": 199,
+      "time": 3.316666666666667,
+      "clearance": 0.0005455574719235301,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 322
+      }
+    },
+    {
+      "frame": 200,
+      "time": 3.3333333333333335,
+      "clearance": 0.0005489803734235466,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 465
+      }
+    },
+    {
+      "frame": 201,
+      "time": 3.35,
+      "clearance": 0.0005507617606781423,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 317
+      }
+    },
+    {
+      "frame": 202,
+      "time": 3.3666666666666667,
+      "clearance": 0.0005478053935803473,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 444
+      }
+    },
+    {
+      "frame": 203,
+      "time": 3.3833333333333333,
+      "clearance": 0.0005701902555301785,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 429
+      }
+    },
+    {
+      "frame": 204,
+      "time": 3.4,
+      "clearance": 0.0005571187357418239,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 287
+      }
+    },
+    {
+      "frame": 205,
+      "time": 3.4166666666666665,
+      "clearance": 0.0005734378355555236,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 417
+      }
+    },
+    {
+      "frame": 206,
+      "time": 3.433333333333333,
+      "clearance": 0.0005618539871647954,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 417
+      }
+    },
+    {
+      "frame": 207,
+      "time": 3.45,
+      "clearance": 0.0005851606838405132,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 414
+      }
+    },
+    {
+      "frame": 208,
+      "time": 3.466666666666667,
+      "clearance": 0.0005610481020994484,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 414
+      }
+    },
+    {
+      "frame": 209,
+      "time": 3.4833333333333334,
+      "clearance": 0.0005452948971651495,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 271
+      }
+    },
+    {
+      "frame": 210,
+      "time": 3.5,
+      "clearance": 0.0005495460354723036,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 267
+      }
+    },
+    {
+      "frame": 211,
+      "time": 3.5166666666666666,
+      "clearance": 0.0005956357927061617,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 262
+      }
+    },
+    {
+      "frame": 212,
+      "time": 3.533333333333333,
+      "clearance": 0.0006049667717888951,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 397
+      }
+    },
+    {
+      "frame": 213,
+      "time": 3.55,
+      "clearance": 0.0005681371549144387,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 254
+      }
+    },
+    {
+      "frame": 214,
+      "time": 3.566666666666667,
+      "clearance": 0.0005735540762543678,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 250
+      }
+    },
+    {
+      "frame": 215,
+      "time": 3.5833333333333335,
+      "clearance": 0.0005745083326473832,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 387
+      }
+    },
+    {
+      "frame": 216,
+      "time": 3.6,
+      "clearance": 0.000555007834918797,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 244
+      }
+    },
+    {
+      "frame": 217,
+      "time": 3.6166666666666667,
+      "clearance": 0.0005757118342444301,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 379
+      }
+    },
+    {
+      "frame": 218,
+      "time": 3.6333333333333333,
+      "clearance": 0.0005789549904875457,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 374
+      }
+    },
+    {
+      "frame": 219,
+      "time": 3.65,
+      "clearance": 0.0006093326956033707,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 235
+      }
+    },
+    {
+      "frame": 220,
+      "time": 3.6666666666666665,
+      "clearance": 0.0005961194401606917,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 232
+      }
+    },
+    {
+      "frame": 221,
+      "time": 3.683333333333333,
+      "clearance": 0.0006060449522919953,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 360
+      }
+    },
+    {
+      "frame": 222,
+      "time": 3.7,
+      "clearance": 0.0006257407367229462,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 229
+      }
+    },
+    {
+      "frame": 223,
+      "time": 3.716666666666667,
+      "clearance": 0.0005834862240590155,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 353
+      }
+    },
+    {
+      "frame": 224,
+      "time": 3.7333333333333334,
+      "clearance": 0.0005816968041472137,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 353
+      }
+    },
+    {
+      "frame": 225,
+      "time": 3.75,
+      "clearance": 0.0006016891566105187,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 353
+      }
+    },
+    {
+      "frame": 226,
+      "time": 3.7666666666666666,
+      "clearance": 0.0006277044885791838,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 468
+      }
+    },
+    {
+      "frame": 227,
+      "time": 3.783333333333333,
+      "clearance": 0.0006299435044638813,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 353
+      }
+    },
+    {
+      "frame": 228,
+      "time": 3.8,
+      "clearance": 0.0006050103111192584,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 231
+      }
+    },
+    {
+      "frame": 229,
+      "time": 3.816666666666667,
+      "clearance": 0.0005937746027484536,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      }
+    },
+    {
+      "frame": 230,
+      "time": 3.8333333333333335,
+      "clearance": 0.000595433812122792,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 231,
+      "time": 3.85,
+      "clearance": 0.0005845705163665116,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 232,
+      "time": 3.8666666666666667,
+      "clearance": 0.0006183541263453662,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 553
+      }
+    },
+    {
+      "frame": 233,
+      "time": 3.8833333333333333,
+      "clearance": 0.0006056349957361817,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 359
+      }
+    },
+    {
+      "frame": 234,
+      "time": 3.9,
+      "clearance": 0.0005871147150173783,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 359
+      }
+    },
+    {
+      "frame": 235,
+      "time": 3.9166666666666665,
+      "clearance": 0.0005827134009450674,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 359
+      }
+    },
+    {
+      "frame": 236,
+      "time": 3.933333333333333,
+      "clearance": 0.0005826754495501518,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 359
+      }
+    },
+    {
+      "frame": 237,
+      "time": 3.95,
+      "clearance": 0.0005844674305990338,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 359
+      }
+    },
+    {
+      "frame": 238,
+      "time": 3.966666666666667,
+      "clearance": 0.000590632320381701,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 359
+      }
+    },
+    {
+      "frame": 239,
+      "time": 3.9833333333333334,
+      "clearance": 0.0006001025321893394,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 553
+      }
+    },
+    {
+      "frame": 240,
+      "time": 4,
+      "clearance": 0.0006130389519967139,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 553
+      }
+    },
+    {
+      "frame": 241,
+      "time": 4.016666666666667,
+      "clearance": 0.0005913551431149244,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 242,
+      "time": 4.033333333333333,
+      "clearance": 0.0005867901491001248,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 243,
+      "time": 4.05,
+      "clearance": 0.0006059586303308606,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 244,
+      "time": 4.066666666666666,
+      "clearance": 0.0006166681414470077,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 232
+      }
+    },
+    {
+      "frame": 245,
+      "time": 4.083333333333333,
+      "clearance": 0.0006088314112275839,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 232
+      }
+    },
+    {
+      "frame": 246,
+      "time": 4.1,
+      "clearance": 0.0006033373065292835,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 247,
+      "time": 4.116666666666666,
+      "clearance": 0.0006034068064764142,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 248,
+      "time": 4.133333333333334,
+      "clearance": 0.0005942446296103299,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 355
+      }
+    },
+    {
+      "frame": 249,
+      "time": 4.15,
+      "clearance": 0.000603635620791465,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 552
+      }
+    },
+    {
+      "frame": 250,
+      "time": 4.166666666666667,
+      "clearance": 0.0006050387164577842,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 232
+      }
+    },
+    {
+      "frame": 251,
+      "time": 4.183333333333334,
+      "clearance": 0.000590898678638041,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 252,
+      "time": 4.2,
+      "clearance": 0.000582210544962436,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 253,
+      "time": 4.216666666666667,
+      "clearance": 0.0005974241648800671,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 254,
+      "time": 4.233333333333333,
+      "clearance": 0.0005982222501188517,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 255,
+      "time": 4.25,
+      "clearance": 0.0005989272613078356,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 256,
+      "time": 4.266666666666667,
+      "clearance": 0.0005832662573084235,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 257,
+      "time": 4.283333333333333,
+      "clearance": 0.0005864207050763071,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 258,
+      "time": 4.3,
+      "clearance": 0.0005873541813343763,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 259,
+      "time": 4.316666666666666,
+      "clearance": 0.0005855515482835472,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      }
+    },
+    {
+      "frame": 260,
+      "time": 4.333333333333333,
+      "clearance": 0.0005869661108590662,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      }
+    },
+    {
+      "frame": 261,
+      "time": 4.35,
+      "clearance": 0.0005828650901094079,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      }
+    },
+    {
+      "frame": 262,
+      "time": 4.366666666666666,
+      "clearance": 0.0005843396647833288,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      }
+    },
+    {
+      "frame": 263,
+      "time": 4.383333333333334,
+      "clearance": 0.0005841052625328302,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      }
+    },
+    {
+      "frame": 264,
+      "time": 4.4,
+      "clearance": 0.0005858758231624961,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      }
+    },
+    {
+      "frame": 265,
+      "time": 4.416666666666667,
+      "clearance": 0.0005884582060389221,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 266,
+      "time": 4.433333333333334,
+      "clearance": 0.0005883703706786036,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 267,
+      "time": 4.45,
+      "clearance": 0.0005863563274033368,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 268,
+      "time": 4.466666666666667,
+      "clearance": 0.0006021688459441066,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 269,
+      "time": 4.483333333333333,
+      "clearance": 0.0006017214036546648,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 270,
+      "time": 4.5,
+      "clearance": 0.0006017892737872899,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 271,
+      "time": 4.516666666666667,
+      "clearance": 0.0006015400867909193,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 272,
+      "time": 4.533333333333333,
+      "clearance": 0.0005868511507287621,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 273,
+      "time": 4.55,
+      "clearance": 0.0005916795344091952,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 274,
+      "time": 4.566666666666666,
+      "clearance": 0.0006052334792912006,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 358
+      }
+    },
+    {
+      "frame": 275,
+      "time": 4.583333333333333,
+      "clearance": 0.000601362029556185,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      }
+    },
+    {
+      "frame": 276,
+      "time": 4.6,
+      "clearance": 0.0005947453319095075,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 552
+      }
+    },
+    {
+      "frame": 277,
+      "time": 4.616666666666666,
+      "clearance": 0.0005912522901780903,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 355
+      }
+    },
+    {
+      "frame": 278,
+      "time": 4.633333333333334,
+      "clearance": 0.0006062677130103111,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 279,
+      "time": 4.65,
+      "clearance": 0.0006033373065292835,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 551
+      }
+    },
+    {
+      "frame": 280,
+      "time": 4.666666666666667,
+      "clearance": 0.0006033466779626906,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 232
+      }
+    },
+    {
+      "frame": 281,
+      "time": 4.683333333333334,
+      "clearance": 0.000582478882279247,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      }
+    },
+    {
+      "frame": 282,
+      "time": 4.7,
+      "clearance": 0.0005027093575336039,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 557
+      }
+    },
+    {
+      "frame": 283,
+      "time": 4.716666666666667,
+      "clearance": 0.0005374272586777806,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 557
+      }
+    },
+    {
+      "frame": 284,
+      "time": 4.733333333333333,
+      "clearance": 0.0006264427211135626,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 351
+      }
+    },
+    {
+      "frame": 285,
+      "time": 4.75,
+      "clearance": 0.0005935750668868423,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 229
+      }
+    },
+    {
+      "frame": 286,
+      "time": 4.766666666666667,
+      "clearance": 0.0006220245268195868,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 352
+      }
+    },
+    {
+      "frame": 287,
+      "time": 4.783333333333333,
+      "clearance": 0.000603188993409276,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 231
+      }
+    },
+    {
+      "frame": 288,
+      "time": 4.8,
+      "clearance": 0.0005905958823859692,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 359
+      }
+    },
+    {
+      "frame": 289,
+      "time": 4.816666666666666,
+      "clearance": 0.0005842206883244216,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 360
+      }
+    },
+    {
+      "frame": 290,
+      "time": 4.833333333333333,
+      "clearance": 0.0005886646686121821,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 360
+      }
+    },
+    {
+      "frame": 291,
+      "time": 4.85,
+      "clearance": 0.0006119675817899406,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 233
+      }
+    },
+    {
+      "frame": 292,
+      "time": 4.866666666666666,
+      "clearance": 0.0006426263134926558,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 235
+      }
+    },
+    {
+      "frame": 293,
+      "time": 4.883333333333334,
+      "clearance": 0.0006362713756971061,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 468
+      }
+    },
+    {
+      "frame": 294,
+      "time": 4.9,
+      "clearance": 0.0006419034907594323,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 468
+      }
+    },
+    {
+      "frame": 295,
+      "time": 4.916666666666667,
+      "clearance": 0.0006440956494770944,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 235
+      }
+    },
+    {
+      "frame": 296,
+      "time": 4.933333333333334,
+      "clearance": 0.0006243583629839122,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 236
+      }
+    },
+    {
+      "frame": 297,
+      "time": 4.95,
+      "clearance": 0.0006002167356200516,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 239
+      }
+    },
+    {
+      "frame": 298,
+      "time": 4.966666666666667,
+      "clearance": 0.0006156820454634726,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 252
+      }
+    },
+    {
+      "frame": 299,
+      "time": 4.983333333333333,
+      "clearance": 0.0006121530896052718,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 429
+      }
+    },
+    {
+      "frame": 300,
+      "time": 5,
+      "clearance": 0.0006188559927977622,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 300
+      }
+    },
+    {
+      "frame": 301,
+      "time": 5.016666666666667,
+      "clearance": 0.00062642025295645,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 478
+      }
+    },
+    {
+      "frame": 302,
+      "time": 5.033333333333333,
+      "clearance": 0.0006275649648159742,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 479
+      }
+    },
+    {
+      "frame": 303,
+      "time": 5.05,
+      "clearance": 0.0006177799077704549,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 480
+      }
+    },
+    {
+      "frame": 304,
+      "time": 5.066666666666666,
+      "clearance": 0.0006129631074145436,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 480
+      }
+    },
+    {
+      "frame": 305,
+      "time": 5.083333333333333,
+      "clearance": 0.0006256348569877446,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 477
+      }
+    },
+    {
+      "frame": 306,
+      "time": 5.1,
+      "clearance": 0.0006215430912561715,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 477
+      }
+    },
+    {
+      "frame": 307,
+      "time": 5.116666666666666,
+      "clearance": 0.0006151049747131765,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 480
+      }
+    },
+    {
+      "frame": 308,
+      "time": 5.133333333333334,
+      "clearance": 0.0006253742030821741,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 476
+      }
+    },
+    {
+      "frame": 309,
+      "time": 5.15,
+      "clearance": 0.0006313115591183305,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 271
+      }
+    },
+    {
+      "frame": 310,
+      "time": 5.166666666666667,
+      "clearance": 0.0006338041857816279,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 441
+      }
+    },
+    {
+      "frame": 311,
+      "time": 5.183333333333334,
+      "clearance": 0.0006370838964357972,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 421
+      }
+    },
+    {
+      "frame": 312,
+      "time": 5.2,
+      "clearance": 0.0006307933945208788,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 416
+      }
+    },
+    {
+      "frame": 313,
+      "time": 5.216666666666667,
+      "clearance": 0.0006298467051237822,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 423
+      }
+    },
+    {
+      "frame": 314,
+      "time": 5.233333333333333,
+      "clearance": 0.0006283680559135973,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 429
+      }
+    },
+    {
+      "frame": 315,
+      "time": 5.25,
+      "clearance": 0.0006269105360843241,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 436
+      }
+    },
+    {
+      "frame": 316,
+      "time": 5.266666666666667,
+      "clearance": 0.0006281450623646379,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 443
+      }
+    },
+    {
+      "frame": 317,
+      "time": 5.283333333333333,
+      "clearance": 0.0005340116331353784,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 168
+      }
+    },
+    {
+      "frame": 318,
+      "time": 5.3,
+      "clearance": 0.0005243333289399743,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 173
+      }
+    },
+    {
+      "frame": 319,
+      "time": 5.316666666666666,
+      "clearance": 0.0006332279299385846,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 468
+      }
+    },
+    {
+      "frame": 320,
+      "time": 5.333333333333333,
+      "clearance": 0.0006442393641918898,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 476
+      }
+    },
+    {
+      "frame": 321,
+      "time": 5.35,
+      "clearance": 0.0006538914167322218,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 60
+      }
+    },
+    {
+      "frame": 322,
+      "time": 5.366666666666666,
+      "clearance": 0.000661407015286386,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 64
+      }
+    },
+    {
+      "frame": 323,
+      "time": 5.383333333333334,
+      "clearance": 0.0006631328724324703,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 66
+      }
+    },
+    {
+      "frame": 324,
+      "time": 5.4,
+      "clearance": 0.0006628678529523313,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 96
+      }
+    },
+    {
+      "frame": 325,
+      "time": 5.416666666666667,
+      "clearance": 0.0006622332730330527,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 96
+      }
+    },
+    {
+      "frame": 326,
+      "time": 5.433333333333334,
+      "clearance": 0.000661171623505652,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 96
+      }
+    },
+    {
+      "frame": 327,
+      "time": 5.45,
+      "clearance": 0.0006603658548556268,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 95
+      }
+    },
+    {
+      "frame": 328,
+      "time": 5.466666666666667,
+      "clearance": 0.0006670090951956809,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 94
+      }
+    },
+    {
+      "frame": 329,
+      "time": 5.483333333333333,
+      "clearance": 0.0006570719997398555,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 53
+      }
+    },
+    {
+      "frame": 330,
+      "time": 5.5,
+      "clearance": 0.0006636161124333739,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 93
+      }
+    },
+    {
+      "frame": 331,
+      "time": 5.516666666666667,
+      "clearance": 0.000661923608276993,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 57
+      }
+    },
+    {
+      "frame": 332,
+      "time": 5.533333333333333,
+      "clearance": 0.0006604781956411898,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 56
+      }
+    },
+    {
+      "frame": 333,
+      "time": 5.55,
+      "clearance": 0.000654352770652622,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 57
+      }
+    },
+    {
+      "frame": 334,
+      "time": 5.566666666666666,
+      "clearance": 0.0006557733286172152,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 53
+      }
+    },
+    {
+      "frame": 335,
+      "time": 5.583333333333333,
+      "clearance": 0.0006652988959103823,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 97
+      }
+    },
+    {
+      "frame": 336,
+      "time": 5.6,
+      "clearance": 0.0006598166655749083,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 96
+      }
+    },
+    {
+      "frame": 337,
+      "time": 5.616666666666666,
+      "clearance": 0.0006621118518523872,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 94
+      }
+    },
+    {
+      "frame": 338,
+      "time": 5.633333333333334,
+      "clearance": 0.0006611105636693537,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 91
+      }
+    },
+    {
+      "frame": 339,
+      "time": 5.65,
+      "clearance": 0.0006570674013346434,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 51
+      }
+    },
+    {
+      "frame": 340,
+      "time": 5.666666666666667,
+      "clearance": 0.0006614251178689301,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 47
+      }
+    },
+    {
+      "frame": 341,
+      "time": 5.683333333333334,
+      "clearance": 0.000674026960041374,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 46
+      }
+    },
+    {
+      "frame": 342,
+      "time": 5.7,
+      "clearance": 0.0006926060887053609,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 89
+      }
+    },
+    {
+      "frame": 343,
+      "time": 5.716666666666667,
+      "clearance": 0.0007058047922328115,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 30
+      }
+    },
+    {
+      "frame": 344,
+      "time": 5.733333333333333,
+      "clearance": 0.0007200223626568913,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 30
+      }
+    },
+    {
+      "frame": 345,
+      "time": 5.75,
+      "clearance": 0.0007338720024563372,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 34
+      }
+    },
+    {
+      "frame": 346,
+      "time": 5.766666666666667,
+      "clearance": 0.0007367698126472533,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 33
+      }
+    },
+    {
+      "frame": 347,
+      "time": 5.783333333333333,
+      "clearance": 0.0006937445723451674,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 68
+      }
+    },
+    {
+      "frame": 348,
+      "time": 5.8,
+      "clearance": 0.0005994083476252854,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 72
+      }
+    },
+    {
+      "frame": 349,
+      "time": 5.816666666666666,
+      "clearance": 0.0004646932065952569,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 55
+      }
+    },
+    {
+      "frame": 350,
+      "time": 5.833333333333333,
+      "clearance": 0.0005471004988066852,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 44
+      }
+    },
+    {
+      "frame": 351,
+      "time": 5.85,
+      "clearance": 0.0020679417066276073,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 60
+      }
+    },
+    {
+      "frame": 352,
+      "time": 5.866666666666666,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 353,
+      "time": 5.883333333333334,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 354,
+      "time": 5.9,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 355,
+      "time": 5.916666666666667,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 356,
+      "time": 5.933333333333334,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 357,
+      "time": 5.95,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 358,
+      "time": 5.966666666666667,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 359,
+      "time": 5.983333333333333,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 360,
+      "time": 6,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 361,
+      "time": 6.016666666666667,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 362,
+      "time": 6.033333333333333,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 363,
+      "time": 6.05,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 364,
+      "time": 6.066666666666666,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 365,
+      "time": 6.083333333333333,
+      "clearance": null,
+      "worst": null
+    },
+    {
+      "frame": 366,
+      "time": 6.1,
+      "clearance": null,
+      "worst": null
+    }
+  ]
+}

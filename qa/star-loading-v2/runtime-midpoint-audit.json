@@ -1,0 +1,6 @@
+{
+  "samples": 367,
+  "rendererSamplesPerCord": 641,
+  "sampling": "One authored 60 Hz state shared by hands, axle and cord; includes rendered slack and axle-gap correction",
+  "failures": []
+}

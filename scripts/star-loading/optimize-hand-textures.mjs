@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
-const root=process.cwd(),target=path.join(root,'public/assets/star-hands.glb'),source=fs.readFileSync(target),jsonSize=source.readUInt32LE(12),j=JSON.parse(source.subarray(20,20+jsonSize)),bin=source.subarray(28+jsonSize),out=path.join(root,'qa/star-loading/texture-repack');
+const root=process.cwd(),v2=process.argv.includes('--v2'),target=path.join(root,v2?'qa/star-loading-v2/exports/star-hands-v2.glb':'public/assets/star-hands.glb'),source=fs.readFileSync(target),jsonSize=source.readUInt32LE(12),j=JSON.parse(source.subarray(20,20+jsonSize)),bin=source.subarray(28+jsonSize),out=path.join(root,v2?'qa/star-loading-v2/texture-repack':'qa/star-loading/texture-repack');
 fs.mkdirSync(out,{recursive:true});
 const ffmpeg=path.join(root,'qa/star-loading/tools/package/ffmpeg.exe'),replacements=new Map(),report=[];
 function run(args){const r=spawnSync(ffmpeg,['-hide_banner','-loglevel','error',...args],{maxBuffer:80*1024*1024});if(r.status!==0)throw Error(r.stderr.toString());return r.stdout;}
