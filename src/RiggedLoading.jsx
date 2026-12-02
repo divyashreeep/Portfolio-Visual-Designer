@@ -8,7 +8,7 @@ import {createLoadingFraming,auditForearmFraming} from './loadingFraming.js';
 import {heroArrival,sampleArrivalCord} from './introArrival.js';
 import {TOY} from './hero/HeroPhysics.js';
 
-const COUNT=640,SIDES=6,AXLE=new Vector3(.0039,.0003,0);
+const COUNT=1280,SIDES=6,AXLE=new Vector3(.0039,.0003,0);
 const V2_REVIEW=import.meta.env.DEV&&new URLSearchParams(location.search).has('v2');
 const STAGE1_REVIEW=!V2_REVIEW&&import.meta.env.DEV&&new URLSearchParams(location.search).has('stage1');
 const ASSET_ROOT=V2_REVIEW?'/qa/star-loading-v2/exports':'/assets';
@@ -52,7 +52,13 @@ export function RiggedLoading({score,stage,onReady,onError,active}){
   ]).then(async([meta,buffer,review])=>{
    const data=new Float32Array(buffer);if(data.length!==meta.frames*meta.stride)throw Error('Incomplete contact animation');
    const bones=meta.contacts.map(c=>{const bone=model.getObjectByName(c.bone);if(!bone)throw Error('Missing contact bone '+c.bone);return bone;});
-   if(abort.signal.aborted)return;setPacket({meta,data,bones,review});
+   let curve=null;
+   if(meta.renderCurve){
+    const response=await fetch(`${ASSET_ROOT}/${meta.renderCurve.file}`,{signal:abort.signal});if(!response.ok)throw Error('Constrained cord unavailable');
+    curve=new Float32Array(await response.arrayBuffer());
+    if(meta.renderCurve.count!==COUNT+1||curve.length!==meta.frames*(COUNT+1)*4)throw Error('Incomplete constrained cord');
+   }
+   if(abort.signal.aborted)return;setPacket({meta,data,bones,review,curve,curveTags:curve?new Uint32Array(curve.buffer):null});
    await gl.compileAsync(model,camera,world);await score.current.warmYoyo?.();
    if(!abort.signal.aborted)onReady();
   }).catch(e=>{if(!abort.signal.aborted&&e.name!=='AbortError')onError(e.message);});
@@ -153,10 +159,22 @@ export function RiggedLoading({score,stage,onReady,onError,active}){
   if(!packet||!r.raw.length)return;const t=score.current.time;
   mesh.current.visible=!active;outline.current.visible=false;
   // The final point is the live model axle after its transform has been applied.
-  r.raw.push(r.axle.copy(score.current.riggedAxle??r.pose.axle));resample(r.raw,r.centres);
+  r.raw.push(r.axle.copy(score.current.riggedAxle??r.pose.axle));
+  if(packet.curve){
+   const frame=Math.min(packet.meta.frames-1,Math.floor(Math.min(packet.meta.duration,t)*packet.meta.fps+1e-7)),base=frame*(COUNT+1)*4;
+   for(let i=0;i<=COUNT;i++){
+    const at=base+i*4,packed=packet.meta.renderCurve.packedNormals,tag=packet.curveTags[at+3],owner=packed?(tag&255)-1:packet.curve[at+3];r.centres[i].fromArray(packet.curve,at);
+    if(owner>=0)r.centres[i].applyMatrix4(packet.bones[owner].matrixWorld);else wrapper.current.localToWorld(r.centres[i]);
+    const extra=Math.max(0,viewport.height/size.height*.8-.00042*framing.fit);
+    if(packed&&extra){
+     r.project.set(((tag>>>8&255)-128)/127,((tag>>>16&255)-128)/127,((tag>>>24&255)-128)/127);const weight=r.project.length();
+     if(weight){r.project.transformDirection(owner>=0?packet.bones[owner].matrixWorld:wrapper.current.matrixWorld).multiplyScalar(weight*extra);r.centres[i].add(r.project);}
+    }
+   }
+  }else resample(r.raw,r.centres);
   // A released cord gains curvature before the outgoing swing; it is no
   // longer a taut line between a free end and the axle.
-  const slack=.055*r.pose.scale*smooth(5.84,6.1,t);
+  const slack=.055*r.pose.scale*smooth(5.90,6.1,t);
   if(slack)for(let i=1;i<COUNT;i++)r.centres[i].y-=slack*Math.sin(Math.PI*i/COUNT);
   if(t>6.1){
    const e=smooth(6.1,8,t);

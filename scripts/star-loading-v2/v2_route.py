@@ -10,7 +10,10 @@ DEFINITIONS=[('P','R','Middle','Middle',.95),('D','R','Middle','Distal',.55),
              ('C','L','Thumb','Distal',.64),('A','R','Thumb','Distal',.64)]
 
 _SURFACE_CACHE={}
-CONTACT_CLEARANCE=.00070
+CONTACT_CLEARANCE=.00056
+COLLAR_SAMPLES={'P':41,'other':25}
+FINGER_SURFACES={}
+_FINGER_FACES={}
 def _surfaces():
     # The rig is the sole owner of deformation. Contact fractions and collar
     # winding do not change skinning, so reuse BVHs within the same evaluated
@@ -19,17 +22,26 @@ def _surfaces():
     key=tuple(v for rig in rigs for matrix in [rig.matrix_world]+[b.matrix for b in rig.pose.bones] for row in matrix for v in row)
     if _SURFACE_CACHE.get('key')==key:return _SURFACE_CACHE['trees'],_SURFACE_CACHE['nails']
     deps=bpy.context.evaluated_depsgraph_get()
-    trees={};nails={}
+    trees={};nails={};finger_trees={}
     for side in ['R','L']:
         ob=bpy.data.objects[('Right' if side=='R' else 'Left')+'_Hand_Skin']
         ev=ob.evaluated_get(deps);mesh=ev.to_mesh()
-        trees[side]=BVHTree.FromPolygons([ob.matrix_world@v.co for v in mesh.vertices],[list(p.vertices) for p in mesh.polygons])
+        vertices=[ob.matrix_world@v.co for v in mesh.vertices]
+        trees[side]=BVHTree.FromPolygons(vertices,[list(p.vertices) for p in mesh.polygons])
+        for finger in ['Thumb','Index','Middle','Ring','Pinky']:
+            key_faces=(side,finger)
+            if key_faces not in _FINGER_FACES:
+                groups={g.index for g in ob.vertex_groups if g.name.startswith(finger+'_')}
+                owned={v.index for v in ob.data.vertices if sum(g.weight for g in v.groups if g.group in groups)>.35}
+                _FINGER_FACES[key_faces]=[list(p.vertices) for p in mesh.polygons if any(i in owned for i in p.vertices)]
+            finger_trees[key_faces]=BVHTree.FromPolygons(vertices,_FINGER_FACES[key_faces])
         ev.to_mesh_clear()
         for finger in ['Thumb','Index','Middle','Ring','Pinky']:
             nail=bpy.data.objects[('Right' if side=='R' else 'Left')+'_Nail_'+finger]
             ev=nail.evaluated_get(deps);mesh=ev.to_mesh()
             nails[(side,finger)]=BVHTree.FromPolygons([nail.matrix_world@v.co for v in mesh.vertices],[list(p.vertices) for p in mesh.polygons])
             ev.to_mesh_clear()
+    FINGER_SURFACES.clear();FINGER_SURFACES.update(finger_trees)
     _SURFACE_CACHE.update(key=key,trees=trees,nails=nails)
     return trees,nails
 
@@ -71,7 +83,8 @@ def refresh(axle=None,route=None,touch=None,write=True,wraps=None,fractions=None
         if id(c) in free_lookup:
             state=free_lookup[id(c)]
             return center+radial*state['radius']*(1-state['blend'])
-        hit,normal,face,distance=trees[side].ray_cast(center,radial,.018)
+        skin=FINGER_SURFACES[(side,finger)]
+        hit,normal,face,distance=skin.ray_cast(center,radial,.018)
         nail_hit,nail_normal,nail_face,nail_distance=nails[(side,finger)].ray_cast(center,radial,.018)
         if nail_hit is not None and (hit is None or nail_distance>distance):
             hit,normal=nail_hit,nail_normal
@@ -81,24 +94,50 @@ def refresh(axle=None,route=None,touch=None,write=True,wraps=None,fractions=None
             # Keep the contact on the actual fingertip until its release state
             # explicitly transfers ownership to the free cord.
             seed=center+radial*.005
-            candidates=[tree.find_nearest(seed) for tree in (trees[side],nails[(side,finger)])]
+            candidates=[tree.find_nearest(seed) for tree in (skin,nails[(side,finger)])]
             hit,normal,_,_=min((r for r in candidates if r[0] is not None),key=lambda r:r[3])
         # Start outside the radial silhouette, then adhere to the closest
         # visible skin/nail surface. Nail back-face normals are not reliable
         # outward normals of the combined finger, so use the exterior seed's
         # nearest-point direction rather than pushing along a hidden back face.
         seed=hit+radial*.0009
-        nearest=min((tree.find_nearest(seed) for tree in (trees[side],nails[(side,finger)])),key=lambda r:r[3])
+        nearest=min((tree.find_nearest(seed) for tree in (skin,nails[(side,finger)])),key=lambda r:r[3])
         surface,outward,_,distance=nearest
         direction=(seed-surface).normalized() if distance>1e-8 else radial
         clearance=CONTACT_CLEARANCE
+        if fractions and name=='E' and fractions.get(name,.64)>.64:
+            u=max(0,min(1,(fractions[name]-.64)/(.93-.64)))
+            clearance+=.00012*u*u*(3-2*u)
         if name=='P' and contact_positions and 'P' in contact_positions:
             # The final loop crosses the convex nail tip. A little extra
             # clearance prevents the polygonal tube chord grazing the nail;
             # ramp it with the existing distal slide instead of snapping.
             u=max(0,min(1,(bpy.context.scene.frame_current_final-1-5.64*60)/(.16*60)))
-            clearance+=.00009*u*u*(3-2*u)
+            clearance+=.00004*u*u*(3-2*u)
         return surface+direction*clearance
+    def tangent_angle(c,point,reference,direction,entering):
+        # Solve the actual finger contour, retaining the authored winding side.
+        # Projection into this contact plane determines the tangency; short
+        # fair bridges below absorb any axial approach component in 3D.
+        center,front,across,_,_=c
+        def value(phi):
+            q=collar(c,phi);d=collar(c,phi+.025)-collar(c,phi-.025)
+            v=q-point if entering else point-q
+            cross=d.dot(front)*v.dot(across)-d.dot(across)*v.dot(front)
+            return cross,d.dot(v)*direction
+        roots=[];steps=64;last=-math.pi;lv=value(last)[0]
+        for k in range(1,steps+1):
+            now=-math.pi+math.tau*k/steps;nv=value(now)[0]
+            if lv*nv<=0:
+                lo,hi=last,now;flo=lv
+                for _ in range(9):
+                    mid=(lo+hi)*.5;fm=value(mid)[0]
+                    if flo*fm<=0:hi=mid
+                    else:lo=mid;flo=fm
+                root=(lo+hi)*.5
+                if value(root)[1]>0:roots.append(reference+(root-reference+math.pi)%math.tau-math.pi)
+            last,lv=now,nv
+        return min(roots,key=lambda r:abs(r-reference)) if roots else reference
     points=[]
     for i,name in enumerate(route):
         section_start=len(points)
@@ -136,14 +175,29 @@ def refresh(axle=None,route=None,touch=None,write=True,wraps=None,fractions=None
                 radius=(collar(c,a)-center).length
             if name=='E':a=b+(a-b+math.pi)%math.tau-math.pi
         if abs(a-b)<.25:a-=.18;b+=.18
+        if id(c) not in free_lookup:
+            direction={'P':1,'B':1,'E':1,'C':-1,'A':-1,'D':1}[name]
+            if name not in ['P','E','C']:a=tangent_angle(c,prev,a,direction,True)
+            b=tangent_angle(c,nxt,b,direction,False)
+            if name!='P':
+                if direction>0 and b<a:b+=math.tau
+                if direction<0 and b>a:b-=math.tau
+                if name=='E':b=a+5.4+(b-a-5.4+math.pi)%math.tau-math.pi
         if wraps and name in wraps:
             state=wraps[name];normal=Vector(state['worldNormal'])
             initial=math.atan2(normal.dot(across),normal.dot(front))
             blend=state['blend']
             def near(v):return (v-initial+math.pi)%math.tau-math.pi
-            a=initial+(a-initial if name in ['E','C'] else near(a))*blend;b=initial+near(b)*blend
+            # Unwrap the two endpoints together. Wrapping each independently
+            # into +/-pi can reverse the contact arc halfway through a catch,
+            # creating an apparent straight chord or a hairpin at its exit.
+            travel=b-a;entry=a-initial if name in ['E','C'] else near(a)
+            a=initial+entry*blend;b=initial+(entry+travel)*blend
         touch_name=touch.get('name') if isinstance(touch,dict) else touch
-        if exit_angles and name in exit_angles:b=exit_angles[name]
+        if exit_angles and name in exit_angles:
+            hint=exit_angles[name]
+            angle,weight=(hint['angle'],hint['weight']) if isinstance(hint,dict) else (hint,1.)
+            b+=((angle-b+math.pi)%math.tau-math.pi)*weight
         if angle_offsets and name in angle_offsets:
             a+=angle_offsets[name][0];b+=angle_offsets[name][1]
         if angles_out is not None:angles_out[name]=[a,b]
@@ -153,8 +207,20 @@ def refresh(axle=None,route=None,touch=None,write=True,wraps=None,fractions=None
             points.extend(Vector(state['center'])+(p-Vector(state['sourceCenter']))*(1-state['blend']) for p in state['points'])
         elif name==touch_name:points.append(collar(c,touch_angle))
         elif name=='P':
-            points.extend(collar(c,b-math.tau+k*math.tau/40) for k in range(41))
-        else:points.extend(collar(c,a+(b-a)*k/24) for k in range(25))
+            count=COLLAR_SAMPLES['P'];points.extend(collar(c,b-math.tau+k*math.tau/(count-1)) for k in range(count))
+        else:
+            count=COLLAR_SAMPLES['other'];travel=b-a
+            # Give near-full ring-finger turns enough axial separation for
+            # the incoming/outgoing strands to pass over one another, rather
+            # than occupy the same circular centreline. The ordinary star
+            # hold receives effectively zero pitch.
+            winding=max(0,min(1,(abs(travel)-5.4)/.88));winding=winding*winding*(3-2*winding)
+            axis=front.cross(across).normalized()
+            for k in range(count):
+                u=k/(count-1);sample_c=c
+                if name=='E' and winding and id(c) not in free_lookup:
+                    sample_c=(center+axis*(.0011*winding*travel/math.tau*(u-.5)),front,across,side,finger)
+                points.append(collar(sample_c,a+travel*u))
         if sections_out is not None:sections_out[name]=points[section_start:].copy()
     points.append(Vector(axle))
     if write:

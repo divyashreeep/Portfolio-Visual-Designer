@@ -8,6 +8,7 @@ import {DisplayLab} from './display/DisplayLab.jsx';
 import {HeroThread,createHeroController} from './hero/HeroThread.jsx';
 import {ToyLab} from './hero/ToyLab.jsx';
 import {RiggedLoading} from './RiggedLoading.jsx';
+import {ReviewRecorder} from './dev/ReviewRecorder.jsx';
 class RenderBoundary extends Component {
   state={failed:false};static getDerivedStateFromError(){return {failed:true};}
   render(){return this.state.failed?<div className="render-error" role="status">The 3D introduction could not load.<button onClick={()=>location.reload()}>Try again</button><button onClick={this.props.onSkip}>Continue to portfolio</button></div>:this.props.children;}
@@ -18,7 +19,7 @@ function Playhead({score,timeline}){
   useFrame((_,delta)=>{
     if(score.current.playing&&timeline.current){
       const end=score.current.stage1Review?4.4:CONFIG.duration;
-      timeline.current.time(Math.min(end,timeline.current.time()+Math.min(delta,.05)*(score.current.rate??1)),false);
+      timeline.current.time(Math.min(end,timeline.current.time()+(score.current.reviewCaptureStep??Math.min(delta,.05))*(score.current.rate??1)),false);
       if(score.current.stage1Review&&timeline.current.time()>=end)score.current.playing=false;
     }
   },-3);
@@ -36,6 +37,8 @@ function RigFrame({meter,score}){
 export default function PortfolioIntro(){
   const hero=useRef(null);if(!hero.current)hero.current=createHeroController();
   const stage=useRef(),meter=useRef();
+  const recordReview=import.meta.env.DEV&&new URLSearchParams(location.search).has('record');
+  const [reviewMovie,setReviewMovie]=useState(null);
   const score=useRef({time:0,playing:false,riggedLoading:true,stage1Review:import.meta.env.DEV&&new URLSearchParams(location.search).has('stage1')&&!new URLSearchParams(location.search).has('v2'),frames:[],capture:new URLSearchParams(location.search).has('capture')}),skipped=useRef(false),completed=useRef(false),timeline=useRef(),[ready,setReady]=useState(false),[finished,setFinished]=useState(false);
   const [reduced,setReduced]=useState(()=>matchMedia('(prefers-reduced-motion: reduce)').matches||new URLSearchParams(location.search).get('motion')==='reduced');
   const [handsReady,setHandsReady]=useState(false),[assetError,setAssetError]=useState('');
@@ -71,11 +74,13 @@ export default function PortfolioIntro(){
     <div aria-hidden="true" style={{position:'absolute',inset:0,zIndex:0,pointerEvents:'none',background:CONFIG.blue,transform:'scaleX(var(--intro-reveal, 0))',transformOrigin:'left center'}}/>
     <RenderBoundary onSkip={skip}><Canvas style={{zIndex:2,pointerEvents:'none',touchAction:'auto'}} frameloop={finished?'demand':'always'} camera={CONFIG.camera} dpr={[1,CONFIG.dpr]} gl={{alpha:true,antialias:true,powerPreference:'high-performance'}} onCreated={({gl})=>{gl.setClearAlpha(0);}}>
       <Playhead score={score} timeline={timeline}/><Suspense fallback={null}><YoyoModel score={score} onReady={onReady} hero={hero}/></Suspense><Suspense fallback={null}>{!bypassIntro&&<RiggedLoading score={score} stage={stage} onReady={onHandsReady} onError={onHandsError} active={finished}/>}</Suspense><RigFrame meter={meter} score={score}/><HeroThread controller={hero} score={score} reduced={reduced} active={finished}/>
+      {recordReview&&<ReviewRecorder score={score} onCapture={setReviewMovie}/>}
     </Canvas></RenderBoundary>
     <HomeHero controller={hero} active={finished} reduced={reduced}/>
     {score.current.stage1Review&&!finished&&<p style={{position:'absolute',top:62,left:20,right:20,zIndex:20,color:CONFIG.blue,fontSize:12,pointerEvents:'none'}}>Local Stage 1 review: plays to the corrected star hold, then pauses for approval. Earlier throw remains V1. Skip intro opens the approved hero. Nothing deployed.</p>}
     {finished&&new URLSearchParams(location.search).has('displayLab')&&<DisplayLab/>}
     {finished&&new URLSearchParams(location.search).has('prototype')&&<ToyLab controller={hero}/>}
+    {recordReview&&<aside style={{position:'absolute',top:64,left:20,zIndex:30,background:CONFIG.paper,color:CONFIG.blue,padding:8}}><button disabled={!ready||!handsReady} onClick={()=>{score.current.recordReview?.();replay();}}>Record 3D sequence</button>{reviewMovie&&<a href={reviewMovie} download="string-contact-v4-review.webm">Download 3D review</a>}</aside>}
     {!finished&&<div className="intro-controls"><span role="status">{assetError||((ready&&handsReady)?'A little play, before the work.':'Preparing a little play…')}</span><button onClick={skip}>Skip intro</button><i/></div>}
     {new URLSearchParams(location.search).has('debug')&&<output ref={meter} style={{position:'absolute',top:100,left:20,color:'#888',fontSize:12}}>Measuring frame intervals…</output>}
     {new URLSearchParams(location.search).has('inspect')&&<aside style={{position:'absolute',top:10,left:10,zIndex:20,background:'#F8F7F3',color:'#0000CC',padding:10,fontSize:14}}><label>Animation time <input aria-label="Animation time" type="number" defaultValue="0" min="0" max={CONFIG.duration} step="0.05" onChange={event=>{const t=Math.min(CONFIG.duration,Math.max(0,Number(event.target.value)));score.current.playing=false;timeline.current?.time(t);setFinished(t>=CONFIG.duration);score.current.invalidate?.();}}/></label><button onClick={replay}>Play from start</button><label> Playback speed <select aria-label="Playback speed" onChange={event=>{score.current.rate=Number(event.target.value);}}><option value="1">Normal</option><option value="0.5">Half speed</option></select></label></aside>}

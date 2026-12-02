@@ -31,4 +31,4 @@ for i,row in enumerate(samples):
  elif hits:rows.append({'time':row['time'],'hits':hits})
  if i%60==0:print('MIDPOINT',i,'failed',len(rows),flush=True)
 target='runtime-midpoint-study.json' if targeted else 'runtime-midpoint-audit.json'
-json.dump({'samples':len(times) if targeted else len(samples),'rendererSamplesPerCord':641,'sampling':'One authored 60 Hz state shared by hands, axle and cord; includes rendered slack and axle-gap correction','failures':rows},open(ROOT+'/qa/star-loading-v2/'+target,'w'),indent=2);print('MIDPOINT_RESULT',json.dumps(rows),flush=True)
+json.dump({'samples':len(times) if targeted else len(samples),'rendererSamplesPerCord':len(samples[0]['points']),'sampling':'One authored 60 Hz state shared by hands, axle and cord; includes rendered slack and axle-gap correction','failures':rows},open(ROOT+'/qa/star-loading-v2/'+target,'w'),indent=2);print('MIDPOINT_RESULT',json.dumps(rows),flush=True)

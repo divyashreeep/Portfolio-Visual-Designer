@@ -1,0 +1,2208 @@
+{
+  "frames": 367,
+  "failures": [],
+  "rows": [
+    {
+      "frame": 0,
+      "minimum": 0.0005401152884587646,
+      "maximumContactGap": 0.0005677074077539146,
+      "violations": []
+    },
+    {
+      "frame": 1,
+      "minimum": 0.0005410177982412279,
+      "maximumContactGap": 0.0005678341258317232,
+      "violations": []
+    },
+    {
+      "frame": 2,
+      "minimum": 0.0005409677396528423,
+      "maximumContactGap": 0.0005681444308720529,
+      "violations": []
+    },
+    {
+      "frame": 3,
+      "minimum": 0.0005400282680056989,
+      "maximumContactGap": 0.0005682511837221682,
+      "violations": []
+    },
+    {
+      "frame": 4,
+      "minimum": 0.0005401023663580418,
+      "maximumContactGap": 0.0005684567149728537,
+      "violations": []
+    },
+    {
+      "frame": 5,
+      "minimum": 0.000541376939509064,
+      "maximumContactGap": 0.0005687069497071207,
+      "violations": []
+    },
+    {
+      "frame": 6,
+      "minimum": 0.0005427100695669651,
+      "maximumContactGap": 0.0005686684744432569,
+      "violations": []
+    },
+    {
+      "frame": 7,
+      "minimum": 0.0005435860948637128,
+      "maximumContactGap": 0.00056856544688344,
+      "violations": []
+    },
+    {
+      "frame": 8,
+      "minimum": 0.0005416510393843055,
+      "maximumContactGap": 0.0005675608990713954,
+      "violations": []
+    },
+    {
+      "frame": 9,
+      "minimum": 0.0005412441678345203,
+      "maximumContactGap": 0.000567269220482558,
+      "violations": []
+    },
+    {
+      "frame": 10,
+      "minimum": 0.0005400822265073657,
+      "maximumContactGap": 0.0005680734757333994,
+      "violations": []
+    },
+    {
+      "frame": 11,
+      "minimum": 0.0005414162296801805,
+      "maximumContactGap": 0.0005684457719326019,
+      "violations": []
+    },
+    {
+      "frame": 12,
+      "minimum": 0.000542867521289736,
+      "maximumContactGap": 0.0005685531068593264,
+      "violations": []
+    },
+    {
+      "frame": 13,
+      "minimum": 0.000542982597835362,
+      "maximumContactGap": 0.0005687769153155386,
+      "violations": []
+    },
+    {
+      "frame": 14,
+      "minimum": 0.0005418676882982254,
+      "maximumContactGap": 0.0005685733049176633,
+      "violations": []
+    },
+    {
+      "frame": 15,
+      "minimum": 0.0005414958577603102,
+      "maximumContactGap": 0.0005683249328285456,
+      "violations": []
+    },
+    {
+      "frame": 16,
+      "minimum": 0.0005445582792162895,
+      "maximumContactGap": 0.0005679713794961572,
+      "violations": []
+    },
+    {
+      "frame": 17,
+      "minimum": 0.0005431335303001106,
+      "maximumContactGap": 0.0005677244625985622,
+      "violations": []
+    },
+    {
+      "frame": 18,
+      "minimum": 0.0005434021004475653,
+      "maximumContactGap": 0.0005668861558660865,
+      "violations": []
+    },
+    {
+      "frame": 19,
+      "minimum": 0.0005439126980490983,
+      "maximumContactGap": 0.0005665892385877669,
+      "violations": []
+    },
+    {
+      "frame": 20,
+      "minimum": 0.0005436571082100272,
+      "maximumContactGap": 0.0005663697957061231,
+      "violations": []
+    },
+    {
+      "frame": 21,
+      "minimum": 0.0005434732302092016,
+      "maximumContactGap": 0.0005662085604853928,
+      "violations": []
+    },
+    {
+      "frame": 22,
+      "minimum": 0.0005430531455203891,
+      "maximumContactGap": 0.0005665873759426177,
+      "violations": []
+    },
+    {
+      "frame": 23,
+      "minimum": 0.0005435937200672925,
+      "maximumContactGap": 0.0005659870803356171,
+      "violations": []
+    },
+    {
+      "frame": 24,
+      "minimum": 0.000543631031177938,
+      "maximumContactGap": 0.0005659119342453778,
+      "violations": []
+    },
+    {
+      "frame": 25,
+      "minimum": 0.0005436037899926305,
+      "maximumContactGap": 0.0005659870803356171,
+      "violations": []
+    },
+    {
+      "frame": 26,
+      "minimum": 0.0005435537314042449,
+      "maximumContactGap": 0.0005664564087055624,
+      "violations": []
+    },
+    {
+      "frame": 27,
+      "minimum": 0.0005434765480458736,
+      "maximumContactGap": 0.0005662784678861499,
+      "violations": []
+    },
+    {
+      "frame": 28,
+      "minimum": 0.0005437987856566906,
+      "maximumContactGap": 0.000566587841603905,
+      "violations": []
+    },
+    {
+      "frame": 29,
+      "minimum": 0.0005429183947853744,
+      "maximumContactGap": 0.0005668042576871812,
+      "violations": []
+    },
+    {
+      "frame": 30,
+      "minimum": 0.0005421509849838912,
+      "maximumContactGap": 0.0005677991430275142,
+      "violations": []
+    },
+    {
+      "frame": 31,
+      "minimum": 0.0005436990759335458,
+      "maximumContactGap": 0.000568297051358968,
+      "violations": []
+    },
+    {
+      "frame": 32,
+      "minimum": 0.0005428488366305828,
+      "maximumContactGap": 0.0005686862859874964,
+      "violations": []
+    },
+    {
+      "frame": 33,
+      "minimum": 0.0005411990568973124,
+      "maximumContactGap": 0.0005685666692443192,
+      "violations": []
+    },
+    {
+      "frame": 34,
+      "minimum": 0.0005420140805654228,
+      "maximumContactGap": 0.0005673409905284643,
+      "violations": []
+    },
+    {
+      "frame": 35,
+      "minimum": 0.0005430597811937332,
+      "maximumContactGap": 0.0005687359371222556,
+      "violations": []
+    },
+    {
+      "frame": 36,
+      "minimum": 0.0005401152884587646,
+      "maximumContactGap": 0.0005677154404111207,
+      "violations": []
+    },
+    {
+      "frame": 37,
+      "minimum": 0.0005412864848040044,
+      "maximumContactGap": 0.0005650481325574219,
+      "violations": []
+    },
+    {
+      "frame": 38,
+      "minimum": 0.0005409171571955085,
+      "maximumContactGap": 0.0005632626707665622,
+      "violations": []
+    },
+    {
+      "frame": 39,
+      "minimum": 0.0005405855481512845,
+      "maximumContactGap": 0.0005652297404594719,
+      "violations": []
+    },
+    {
+      "frame": 40,
+      "minimum": 0.0005430910969153047,
+      "maximumContactGap": 0.0005668128724209964,
+      "violations": []
+    },
+    {
+      "frame": 41,
+      "minimum": 0.0005408560391515493,
+      "maximumContactGap": 0.0005653834086842835,
+      "violations": []
+    },
+    {
+      "frame": 42,
+      "minimum": 0.0005435398779809475,
+      "maximumContactGap": 0.0005636609857901931,
+      "violations": []
+    },
+    {
+      "frame": 43,
+      "minimum": 0.0005406415439210832,
+      "maximumContactGap": 0.0005642376490868628,
+      "violations": []
+    },
+    {
+      "frame": 44,
+      "minimum": 0.0005414290935732424,
+      "maximumContactGap": 0.0005632647080346942,
+      "violations": []
+    },
+    {
+      "frame": 45,
+      "minimum": 0.0005422508111223578,
+      "maximumContactGap": 0.000563188164960593,
+      "violations": []
+    },
+    {
+      "frame": 46,
+      "minimum": 0.000542613968718797,
+      "maximumContactGap": 0.0005631452077068388,
+      "violations": []
+    },
+    {
+      "frame": 47,
+      "minimum": 0.000543078756891191,
+      "maximumContactGap": 0.0005633346736431122,
+      "violations": []
+    },
+    {
+      "frame": 48,
+      "minimum": 0.0005436423816718161,
+      "maximumContactGap": 0.0005638792645186186,
+      "violations": []
+    },
+    {
+      "frame": 49,
+      "minimum": 0.0005428016884252429,
+      "maximumContactGap": 0.0005640760064125061,
+      "violations": []
+    },
+    {
+      "frame": 50,
+      "minimum": 0.0005431387689895928,
+      "maximumContactGap": 0.0005639390437863767,
+      "violations": []
+    },
+    {
+      "frame": 51,
+      "minimum": 0.0005428987788036466,
+      "maximumContactGap": 0.0005640699528157711,
+      "violations": []
+    },
+    {
+      "frame": 52,
+      "minimum": 0.0005431496538221836,
+      "maximumContactGap": 0.0005637803114950657,
+      "violations": []
+    },
+    {
+      "frame": 53,
+      "minimum": 0.0005427176365628839,
+      "maximumContactGap": 0.0005636573769152164,
+      "violations": []
+    },
+    {
+      "frame": 54,
+      "minimum": 0.0005424048285931349,
+      "maximumContactGap": 0.0005634070257656276,
+      "violations": []
+    },
+    {
+      "frame": 55,
+      "minimum": 0.0005425626295618713,
+      "maximumContactGap": 0.000563238572794944,
+      "violations": []
+    },
+    {
+      "frame": 56,
+      "minimum": 0.0005420220550149679,
+      "maximumContactGap": 0.0005630312953144312,
+      "violations": []
+    },
+    {
+      "frame": 57,
+      "minimum": 0.0005433033220469952,
+      "maximumContactGap": 0.0005630408995784819,
+      "violations": []
+    },
+    {
+      "frame": 58,
+      "minimum": 0.0005439819069579244,
+      "maximumContactGap": 0.0005630819941870868,
+      "violations": []
+    },
+    {
+      "frame": 59,
+      "minimum": 0.0005430682213045657,
+      "maximumContactGap": 0.0005629666266031563,
+      "violations": []
+    },
+    {
+      "frame": 60,
+      "minimum": 0.0005429605371318758,
+      "maximumContactGap": 0.0005631989915855229,
+      "violations": []
+    },
+    {
+      "frame": 61,
+      "minimum": 0.0005425091367214918,
+      "maximumContactGap": 0.0005631287349388003,
+      "violations": []
+    },
+    {
+      "frame": 62,
+      "minimum": 0.000542585039511323,
+      "maximumContactGap": 0.0005630803643725812,
+      "violations": []
+    },
+    {
+      "frame": 63,
+      "minimum": 0.000542753201443702,
+      "maximumContactGap": 0.0005631492240354419,
+      "violations": []
+    },
+    {
+      "frame": 64,
+      "minimum": 0.0005434724735096097,
+      "maximumContactGap": 0.0005632197135128081,
+      "violations": []
+    },
+    {
+      "frame": 65,
+      "minimum": 0.0005427257274277508,
+      "maximumContactGap": 0.0005633989349007607,
+      "violations": []
+    },
+    {
+      "frame": 66,
+      "minimum": 0.0005421520909294486,
+      "maximumContactGap": 0.0005632747779600322,
+      "violations": []
+    },
+    {
+      "frame": 67,
+      "minimum": 0.0005430012824945152,
+      "maximumContactGap": 0.0005635236157104373,
+      "violations": []
+    },
+    {
+      "frame": 68,
+      "minimum": 0.0005427621072158217,
+      "maximumContactGap": 0.000563373148906976,
+      "violations": []
+    },
+    {
+      "frame": 69,
+      "minimum": 0.0005416509229689837,
+      "maximumContactGap": 0.0005633189575746655,
+      "violations": []
+    },
+    {
+      "frame": 70,
+      "minimum": 0.0005430033197626472,
+      "maximumContactGap": 0.0005631685489788651,
+      "violations": []
+    },
+    {
+      "frame": 71,
+      "minimum": 0.0005431084427982569,
+      "maximumContactGap": 0.0005634552799165249,
+      "violations": []
+    },
+    {
+      "frame": 72,
+      "minimum": 0.0005426473799161613,
+      "maximumContactGap": 0.0005635519046336412,
+      "violations": []
+    },
+    {
+      "frame": 73,
+      "minimum": 0.0005437965737655759,
+      "maximumContactGap": 0.0005637061549350619,
+      "violations": []
+    },
+    {
+      "frame": 74,
+      "minimum": 0.0005425977287814021,
+      "maximumContactGap": 0.0005637188442051411,
+      "violations": []
+    },
+    {
+      "frame": 75,
+      "minimum": 0.0005425812560133636,
+      "maximumContactGap": 0.0005634812405332923,
+      "violations": []
+    },
+    {
+      "frame": 76,
+      "minimum": 0.0005425988347269595,
+      "maximumContactGap": 0.000563900510314852,
+      "violations": []
+    },
+    {
+      "frame": 77,
+      "minimum": 0.0005422972608357668,
+      "maximumContactGap": 0.0005633366527035832,
+      "violations": []
+    },
+    {
+      "frame": 78,
+      "minimum": 0.0005418008076958358,
+      "maximumContactGap": 0.0005631831008940935,
+      "violations": []
+    },
+    {
+      "frame": 79,
+      "minimum": 0.0005447370349429548,
+      "maximumContactGap": 0.0005631171516142786,
+      "violations": []
+    },
+    {
+      "frame": 80,
+      "minimum": 0.0005426848074421287,
+      "maximumContactGap": 0.0005629759398289025,
+      "violations": []
+    },
+    {
+      "frame": 81,
+      "minimum": 0.0005432193865999579,
+      "maximumContactGap": 0.0005634554545395076,
+      "violations": []
+    },
+    {
+      "frame": 82,
+      "minimum": 0.0005427912110462785,
+      "maximumContactGap": 0.0005641976022161543,
+      "violations": []
+    },
+    {
+      "frame": 83,
+      "minimum": 0.000542027351912111,
+      "maximumContactGap": 0.0005627693608403206,
+      "violations": []
+    },
+    {
+      "frame": 84,
+      "minimum": 0.0005427634459920228,
+      "maximumContactGap": 0.0005763039225712419,
+      "violations": []
+    },
+    {
+      "frame": 85,
+      "minimum": 0.0005425401614047587,
+      "maximumContactGap": 0.0005757589242421091,
+      "violations": []
+    },
+    {
+      "frame": 86,
+      "minimum": 0.0005406595300883055,
+      "maximumContactGap": 0.0005700623732991517,
+      "violations": []
+    },
+    {
+      "frame": 87,
+      "minimum": 0.0005414534825831652,
+      "maximumContactGap": 0.0005723186186514795,
+      "violations": []
+    },
+    {
+      "frame": 88,
+      "minimum": 0.000541223562322557,
+      "maximumContactGap": 0.0005745884263888001,
+      "violations": []
+    },
+    {
+      "frame": 89,
+      "minimum": 0.0005410948069766164,
+      "maximumContactGap": 0.0005716372979804873,
+      "violations": []
+    },
+    {
+      "frame": 90,
+      "minimum": 0.0005419335793703794,
+      "maximumContactGap": 0.0005696799489669502,
+      "violations": []
+    },
+    {
+      "frame": 91,
+      "minimum": 0.0005418715882115066,
+      "maximumContactGap": 0.0005685743526555598,
+      "violations": []
+    },
+    {
+      "frame": 92,
+      "minimum": 0.0005399666843004525,
+      "maximumContactGap": 0.0005675285938195884,
+      "violations": []
+    },
+    {
+      "frame": 93,
+      "minimum": 0.000540826003998518,
+      "maximumContactGap": 0.0005649530212394893,
+      "violations": []
+    },
+    {
+      "frame": 94,
+      "minimum": 0.0005406090058386326,
+      "maximumContactGap": 0.0005624815821647644,
+      "violations": []
+    },
+    {
+      "frame": 95,
+      "minimum": 0.0005410595331341028,
+      "maximumContactGap": 0.0005620265728794038,
+      "violations": []
+    },
+    {
+      "frame": 96,
+      "minimum": 0.0005409742589108646,
+      "maximumContactGap": 0.0005681305774487555,
+      "violations": []
+    },
+    {
+      "frame": 97,
+      "minimum": 0.000541986315511167,
+      "maximumContactGap": 0.0005686284275725484,
+      "violations": []
+    },
+    {
+      "frame": 98,
+      "minimum": 0.0005418078508228064,
+      "maximumContactGap": 0.0005662674084305763,
+      "violations": []
+    },
+    {
+      "frame": 99,
+      "minimum": 0.0005418233340606093,
+      "maximumContactGap": 0.0005654977285303175,
+      "violations": []
+    },
+    {
+      "frame": 100,
+      "minimum": 0.0005416789790615439,
+      "maximumContactGap": 0.0005630768719129264,
+      "violations": []
+    },
+    {
+      "frame": 101,
+      "minimum": 0.0005411909660324454,
+      "maximumContactGap": 0.0005632559186778963,
+      "violations": []
+    },
+    {
+      "frame": 102,
+      "minimum": 0.0005405725096352398,
+      "maximumContactGap": 0.0005618006689473987,
+      "violations": []
+    },
+    {
+      "frame": 103,
+      "minimum": 0.000541984976734966,
+      "maximumContactGap": 0.0005612630629912019,
+      "violations": []
+    },
+    {
+      "frame": 104,
+      "minimum": 0.0005410151788964868,
+      "maximumContactGap": 0.0005614357651211321,
+      "violations": []
+    },
+    {
+      "frame": 105,
+      "minimum": 0.0005419468507170677,
+      "maximumContactGap": 0.0005615585832856596,
+      "violations": []
+    },
+    {
+      "frame": 106,
+      "minimum": 0.0005411413148976862,
+      "maximumContactGap": 0.0005618000286631286,
+      "violations": []
+    },
+    {
+      "frame": 107,
+      "minimum": 0.0005416744970716536,
+      "maximumContactGap": 0.0005617617862299085,
+      "violations": []
+    },
+    {
+      "frame": 108,
+      "minimum": 0.0005403693066909909,
+      "maximumContactGap": 0.000562028493732214,
+      "violations": []
+    },
+    {
+      "frame": 109,
+      "minimum": 0.0005424752016551793,
+      "maximumContactGap": 0.0005632662796415389,
+      "violations": []
+    },
+    {
+      "frame": 110,
+      "minimum": 0.0005408093566074967,
+      "maximumContactGap": 0.0005618790746666491,
+      "violations": []
+    },
+    {
+      "frame": 111,
+      "minimum": 0.0005417861393652856,
+      "maximumContactGap": 0.0005628596991300583,
+      "violations": []
+    },
+    {
+      "frame": 112,
+      "minimum": 0.000541645335033536,
+      "maximumContactGap": 0.0005630994564853609,
+      "violations": []
+    },
+    {
+      "frame": 113,
+      "minimum": 0.0005419554654508829,
+      "maximumContactGap": 0.0005634083645418286,
+      "violations": []
+    },
+    {
+      "frame": 114,
+      "minimum": 0.0005407846765592694,
+      "maximumContactGap": 0.0005641008028760552,
+      "violations": []
+    },
+    {
+      "frame": 115,
+      "minimum": 0.0005415418418124318,
+      "maximumContactGap": 0.0005637238500639796,
+      "violations": []
+    },
+    {
+      "frame": 116,
+      "minimum": 0.0005411971360445023,
+      "maximumContactGap": 0.000563570880331099,
+      "violations": []
+    },
+    {
+      "frame": 117,
+      "minimum": 0.0005412352620624006,
+      "maximumContactGap": 0.0005626658676192164,
+      "violations": []
+    },
+    {
+      "frame": 118,
+      "minimum": 0.0005433022743090987,
+      "maximumContactGap": 0.0005626024794764817,
+      "violations": []
+    },
+    {
+      "frame": 119,
+      "minimum": 0.0005406210548244417,
+      "maximumContactGap": 0.0005626288475468755,
+      "violations": []
+    },
+    {
+      "frame": 120,
+      "minimum": 0.0005414814804680645,
+      "maximumContactGap": 0.0005639081937260926,
+      "violations": []
+    },
+    {
+      "frame": 121,
+      "minimum": 0.0005413118051365018,
+      "maximumContactGap": 0.0005709184915758669,
+      "violations": []
+    },
+    {
+      "frame": 122,
+      "minimum": 0.000540271692443639,
+      "maximumContactGap": 0.0006117423763498664,
+      "violations": []
+    },
+    {
+      "frame": 123,
+      "minimum": 0.0005420281086117029,
+      "maximumContactGap": 0.0005999727291055024,
+      "violations": []
+    },
+    {
+      "frame": 124,
+      "minimum": 0.0005410221638157964,
+      "maximumContactGap": 0.0005852766917087138,
+      "violations": []
+    },
+    {
+      "frame": 125,
+      "minimum": 0.0005403716349974275,
+      "maximumContactGap": 0.0005845812265761197,
+      "violations": []
+    },
+    {
+      "frame": 126,
+      "minimum": 0.0005404957919381559,
+      "maximumContactGap": 0.0006160673801787198,
+      "violations": []
+    },
+    {
+      "frame": 127,
+      "minimum": 0.0005410962039604783,
+      "maximumContactGap": 0.0006019153515808284,
+      "violations": []
+    },
+    {
+      "frame": 128,
+      "minimum": 0.0005401724483817816,
+      "maximumContactGap": 0.0005988411139696836,
+      "violations": []
+    },
+    {
+      "frame": 129,
+      "minimum": 0.0005406151176430285,
+      "maximumContactGap": 0.0005939867696724832,
+      "violations": []
+    },
+    {
+      "frame": 130,
+      "minimum": 0.0005401599337346852,
+      "maximumContactGap": 0.00059460912598297,
+      "violations": []
+    },
+    {
+      "frame": 131,
+      "minimum": 0.0005401999223977327,
+      "maximumContactGap": 0.0005878160591237247,
+      "violations": []
+    },
+    {
+      "frame": 132,
+      "minimum": 0.0005402634269557893,
+      "maximumContactGap": 0.0005823384854011238,
+      "violations": []
+    },
+    {
+      "frame": 133,
+      "minimum": 0.0005405957926996052,
+      "maximumContactGap": 0.0006103771738708019,
+      "violations": []
+    },
+    {
+      "frame": 134,
+      "minimum": 0.0005400584195740521,
+      "maximumContactGap": 0.0005885541904717684,
+      "violations": []
+    },
+    {
+      "frame": 135,
+      "minimum": 0.0005411995225585997,
+      "maximumContactGap": 0.0005831113085150719,
+      "violations": []
+    },
+    {
+      "frame": 136,
+      "minimum": 0.0005399101646617055,
+      "maximumContactGap": 0.0006111121037974954,
+      "violations": []
+    },
+    {
+      "frame": 137,
+      "minimum": 0.0005409949226304889,
+      "maximumContactGap": 0.0006044330657459795,
+      "violations": []
+    },
+    {
+      "frame": 138,
+      "minimum": 0.0005400569061748683,
+      "maximumContactGap": 0.0005687686498276889,
+      "violations": []
+    },
+    {
+      "frame": 139,
+      "minimum": 0.0005411947495304048,
+      "maximumContactGap": 0.0005705254152417183,
+      "violations": []
+    },
+    {
+      "frame": 140,
+      "minimum": 0.0005399964284151793,
+      "maximumContactGap": 0.0006044097244739532,
+      "violations": []
+    },
+    {
+      "frame": 141,
+      "minimum": 0.0005399982328526676,
+      "maximumContactGap": 0.0006090846145525575,
+      "violations": []
+    },
+    {
+      "frame": 142,
+      "minimum": 0.0005399116780608892,
+      "maximumContactGap": 0.0006147731910459697,
+      "violations": []
+    },
+    {
+      "frame": 143,
+      "minimum": 0.0005399964284151793,
+      "maximumContactGap": 0.0006137042655609548,
+      "violations": []
+    },
+    {
+      "frame": 144,
+      "minimum": 0.0005399971851147711,
+      "maximumContactGap": 0.000602454412728548,
+      "violations": []
+    },
+    {
+      "frame": 145,
+      "minimum": 0.0005399963119998574,
+      "maximumContactGap": 0.0006097808945924044,
+      "violations": []
+    },
+    {
+      "frame": 146,
+      "minimum": 0.0005400022491812706,
+      "maximumContactGap": 0.0006035990081727505,
+      "violations": []
+    },
+    {
+      "frame": 147,
+      "minimum": 0.0005399975925683975,
+      "maximumContactGap": 0.0006152074784040451,
+      "violations": []
+    },
+    {
+      "frame": 148,
+      "minimum": 0.0005399946821853518,
+      "maximumContactGap": 0.0006012780941091478,
+      "violations": []
+    },
+    {
+      "frame": 149,
+      "minimum": 0.0005399942747317255,
+      "maximumContactGap": 0.0006296397186815739,
+      "violations": []
+    },
+    {
+      "frame": 150,
+      "minimum": 0.000539995904546231,
+      "maximumContactGap": 0.0006227325065992773,
+      "violations": []
+    },
+    {
+      "frame": 151,
+      "minimum": 0.0005399102228693664,
+      "maximumContactGap": 0.0006222514784894884,
+      "violations": []
+    },
+    {
+      "frame": 152,
+      "minimum": 0.0005399982910603285,
+      "maximumContactGap": 0.0006267815479077399,
+      "violations": []
+    },
+    {
+      "frame": 153,
+      "minimum": 0.000539914530236274,
+      "maximumContactGap": 0.0006278992514126003,
+      "violations": []
+    },
+    {
+      "frame": 154,
+      "minimum": 0.0005400052759796381,
+      "maximumContactGap": 0.0006131466361694038,
+      "violations": []
+    },
+    {
+      "frame": 155,
+      "minimum": 0.0005399964284151793,
+      "maximumContactGap": 0.0006096475408412516,
+      "violations": []
+    },
+    {
+      "frame": 156,
+      "minimum": 0.0005399962537921965,
+      "maximumContactGap": 0.0006182355573400855,
+      "violations": []
+    },
+    {
+      "frame": 157,
+      "minimum": 0.0005400087684392929,
+      "maximumContactGap": 0.0006072194082662463,
+      "violations": []
+    },
+    {
+      "frame": 158,
+      "minimum": 0.0005400029476732016,
+      "maximumContactGap": 0.0006175147136673331,
+      "violations": []
+    },
+    {
+      "frame": 159,
+      "minimum": 0.0005399968358688056,
+      "maximumContactGap": 0.0006195421447046101,
+      "violations": []
+    },
+    {
+      "frame": 160,
+      "minimum": 0.0005399411311373115,
+      "maximumContactGap": 0.0006103332852944732,
+      "violations": []
+    },
+    {
+      "frame": 161,
+      "minimum": 0.0005399983492679894,
+      "maximumContactGap": 0.0006010379875078797,
+      "violations": []
+    },
+    {
+      "frame": 162,
+      "minimum": 0.000540001317858696,
+      "maximumContactGap": 0.0006034314865246415,
+      "violations": []
+    },
+    {
+      "frame": 163,
+      "minimum": 0.0005399055662564933,
+      "maximumContactGap": 0.0006168236141093075,
+      "violations": []
+    },
+    {
+      "frame": 164,
+      "minimum": 0.0005399971851147711,
+      "maximumContactGap": 0.0006168711115606129,
+      "violations": []
+    },
+    {
+      "frame": 165,
+      "minimum": 0.0005400035297498107,
+      "maximumContactGap": 0.0005984454764984548,
+      "violations": []
+    },
+    {
+      "frame": 166,
+      "minimum": 0.0005399946239776909,
+      "maximumContactGap": 0.0005999256973154843,
+      "violations": []
+    },
+    {
+      "frame": 167,
+      "minimum": 0.0005399112123996019,
+      "maximumContactGap": 0.0006121947662904859,
+      "violations": []
+    },
+    {
+      "frame": 168,
+      "minimum": 0.0005399970104917884,
+      "maximumContactGap": 0.0006587071111425757,
+      "violations": []
+    },
+    {
+      "frame": 169,
+      "minimum": 0.0005400007939897478,
+      "maximumContactGap": 0.0006630084826610982,
+      "violations": []
+    },
+    {
+      "frame": 170,
+      "minimum": 0.0005399393266998231,
+      "maximumContactGap": 0.0006785131990909576,
+      "violations": []
+    },
+    {
+      "frame": 171,
+      "minimum": 0.0005399947986006737,
+      "maximumContactGap": 0.0006401074933819473,
+      "violations": []
+    },
+    {
+      "frame": 172,
+      "minimum": 0.0005399044021032751,
+      "maximumContactGap": 0.0006606988608837128,
+      "violations": []
+    },
+    {
+      "frame": 173,
+      "minimum": 0.000539938046131283,
+      "maximumContactGap": 0.000634568277746439,
+      "violations": []
+    },
+    {
+      "frame": 174,
+      "minimum": 0.000539997941814363,
+      "maximumContactGap": 0.0006899228319525719,
+      "violations": []
+    },
+    {
+      "frame": 175,
+      "minimum": 0.0005399725050665438,
+      "maximumContactGap": 0.0006484654732048512,
+      "violations": []
+    },
+    {
+      "frame": 176,
+      "minimum": 0.0005399957881309092,
+      "maximumContactGap": 0.0006428157212212682,
+      "violations": []
+    },
+    {
+      "frame": 177,
+      "minimum": 0.0005399953224696219,
+      "maximumContactGap": 0.0006447767373174429,
+      "violations": []
+    },
+    {
+      "frame": 178,
+      "minimum": 0.0005399997462518513,
+      "maximumContactGap": 0.0006558957393281162,
+      "violations": []
+    },
+    {
+      "frame": 179,
+      "minimum": 0.0005399951478466392,
+      "maximumContactGap": 0.000623230473138392,
+      "violations": []
+    },
+    {
+      "frame": 180,
+      "minimum": 0.0005399442161433399,
+      "maximumContactGap": 0.0006914131226949394,
+      "violations": []
+    },
+    {
+      "frame": 181,
+      "minimum": 0.0005399955553002656,
+      "maximumContactGap": 0.0006919720326550305,
+      "violations": []
+    },
+    {
+      "frame": 182,
+      "minimum": 0.0005399933434091508,
+      "maximumContactGap": 0.0006423641461879015,
+      "violations": []
+    },
+    {
+      "frame": 183,
+      "minimum": 0.0005399322835728526,
+      "maximumContactGap": 0.0007292288937605917,
+      "violations": []
+    },
+    {
+      "frame": 184,
+      "minimum": 0.0005399021320044994,
+      "maximumContactGap": 0.0006538351299241185,
+      "violations": []
+    },
+    {
+      "frame": 185,
+      "minimum": 0.000539997301530093,
+      "maximumContactGap": 0.0006436674739234149,
+      "violations": []
+    },
+    {
+      "frame": 186,
+      "minimum": 0.0005399948568083346,
+      "maximumContactGap": 0.000703183701261878,
+      "violations": []
+    },
+    {
+      "frame": 187,
+      "minimum": 0.0005399994552135468,
+      "maximumContactGap": 0.0006775934598408639,
+      "violations": []
+    },
+    {
+      "frame": 188,
+      "minimum": 0.000539923959877342,
+      "maximumContactGap": 0.0006503243348561227,
+      "violations": []
+    },
+    {
+      "frame": 189,
+      "minimum": 0.0005399149958975613,
+      "maximumContactGap": 0.0006666461704298854,
+      "violations": []
+    },
+    {
+      "frame": 190,
+      "minimum": 0.0005399961955845356,
+      "maximumContactGap": 0.0006624919478781521,
+      "violations": []
+    },
+    {
+      "frame": 191,
+      "minimum": 0.0005399963702075183,
+      "maximumContactGap": 0.000698483781889081,
+      "violations": []
+    },
+    {
+      "frame": 192,
+      "minimum": 0.0005399213405326009,
+      "maximumContactGap": 0.0006605333765037358,
+      "violations": []
+    },
+    {
+      "frame": 193,
+      "minimum": 0.0005399982910603285,
+      "maximumContactGap": 0.0006914944387972355,
+      "violations": []
+    },
+    {
+      "frame": 194,
+      "minimum": 0.0005399974179454148,
+      "maximumContactGap": 0.0006872873636893928,
+      "violations": []
+    },
+    {
+      "frame": 195,
+      "minimum": 0.00053999392548576,
+      "maximumContactGap": 0.0008064456051215529,
+      "violations": []
+    },
+    {
+      "frame": 196,
+      "minimum": 0.0005399935762397945,
+      "maximumContactGap": 0.0008097274694591761,
+      "violations": []
+    },
+    {
+      "frame": 197,
+      "minimum": 0.0005399975343607366,
+      "maximumContactGap": 0.0007836581789888442,
+      "violations": []
+    },
+    {
+      "frame": 198,
+      "minimum": 0.0005399938090704381,
+      "maximumContactGap": 0.0007889374974183738,
+      "violations": []
+    },
+    {
+      "frame": 199,
+      "minimum": 0.0005399929359555244,
+      "maximumContactGap": 0.000781717651989311,
+      "violations": []
+    },
+    {
+      "frame": 200,
+      "minimum": 0.00053999392548576,
+      "maximumContactGap": 0.0008006124990060925,
+      "violations": []
+    },
+    {
+      "frame": 201,
+      "minimum": 0.0005399969522841275,
+      "maximumContactGap": 0.0008062815177254379,
+      "violations": []
+    },
+    {
+      "frame": 202,
+      "minimum": 0.0005399217479862273,
+      "maximumContactGap": 0.0006595228333026171,
+      "violations": []
+    },
+    {
+      "frame": 203,
+      "minimum": 0.0005399932852014899,
+      "maximumContactGap": 0.0006687200511805713,
+      "violations": []
+    },
+    {
+      "frame": 204,
+      "minimum": 0.0005399981746450067,
+      "maximumContactGap": 0.0007003399659879506,
+      "violations": []
+    },
+    {
+      "frame": 205,
+      "minimum": 0.0005399946821853518,
+      "maximumContactGap": 0.0008092318894341588,
+      "violations": []
+    },
+    {
+      "frame": 206,
+      "minimum": 0.0005399921210482717,
+      "maximumContactGap": 0.0007778294384479523,
+      "violations": []
+    },
+    {
+      "frame": 207,
+      "minimum": 0.0005399505025707185,
+      "maximumContactGap": 0.0008048649760894477,
+      "violations": []
+    },
+    {
+      "frame": 208,
+      "minimum": 0.0005399176152423024,
+      "maximumContactGap": 0.0007601131801493466,
+      "violations": []
+    },
+    {
+      "frame": 209,
+      "minimum": 0.0005399932852014899,
+      "maximumContactGap": 0.000789689423982054,
+      "violations": []
+    },
+    {
+      "frame": 210,
+      "minimum": 0.0005399947986006737,
+      "maximumContactGap": 0.0007166211144067347,
+      "violations": []
+    },
+    {
+      "frame": 211,
+      "minimum": 0.0005399915971793234,
+      "maximumContactGap": 0.0007641545962542295,
+      "violations": []
+    },
+    {
+      "frame": 212,
+      "minimum": 0.0005399140645749867,
+      "maximumContactGap": 0.0007785928901284933,
+      "violations": []
+    },
+    {
+      "frame": 213,
+      "minimum": 0.000539915228728205,
+      "maximumContactGap": 0.0007678336696699262,
+      "violations": []
+    },
+    {
+      "frame": 214,
+      "minimum": 0.0005399963119998574,
+      "maximumContactGap": 0.0008082669810391963,
+      "violations": []
+    },
+    {
+      "frame": 215,
+      "minimum": 0.0005399890360422432,
+      "maximumContactGap": 0.0008079603430815041,
+      "violations": []
+    },
+    {
+      "frame": 216,
+      "minimum": 0.0005399484070949256,
+      "maximumContactGap": 0.0008028995362110436,
+      "violations": []
+    },
+    {
+      "frame": 217,
+      "minimum": 0.0005399946821853518,
+      "maximumContactGap": 0.000757782137952745,
+      "violations": []
+    },
+    {
+      "frame": 218,
+      "minimum": 0.0005399914807640016,
+      "maximumContactGap": 0.0007687649340368807,
+      "violations": []
+    },
+    {
+      "frame": 219,
+      "minimum": 0.0005399951478466392,
+      "maximumContactGap": 0.0007895521121099591,
+      "violations": []
+    },
+    {
+      "frame": 220,
+      "minimum": 0.0005399539950303733,
+      "maximumContactGap": 0.0007904032245278358,
+      "violations": []
+    },
+    {
+      "frame": 221,
+      "minimum": 0.0005399981164373457,
+      "maximumContactGap": 0.000777475768700242,
+      "violations": []
+    },
+    {
+      "frame": 222,
+      "minimum": 0.0005399633664637804,
+      "maximumContactGap": 0.0008019033120945096,
+      "violations": []
+    },
+    {
+      "frame": 223,
+      "minimum": 0.0005399965448305011,
+      "maximumContactGap": 0.0008095939410850406,
+      "violations": []
+    },
+    {
+      "frame": 224,
+      "minimum": 0.0005399082438088953,
+      "maximumContactGap": 0.0007371290703304112,
+      "violations": []
+    },
+    {
+      "frame": 225,
+      "minimum": 0.0005399976507760584,
+      "maximumContactGap": 0.0007180756656453013,
+      "violations": []
+    },
+    {
+      "frame": 226,
+      "minimum": 0.0005399243673309684,
+      "maximumContactGap": 0.000808428565505892,
+      "violations": []
+    },
+    {
+      "frame": 227,
+      "minimum": 0.0005399334477260709,
+      "maximumContactGap": 0.0008056988590396941,
+      "violations": []
+    },
+    {
+      "frame": 228,
+      "minimum": 0.0005399890942499042,
+      "maximumContactGap": 0.0008086704765446484,
+      "violations": []
+    },
+    {
+      "frame": 229,
+      "minimum": 0.0005399168585427105,
+      "maximumContactGap": 0.0008082902058959007,
+      "violations": []
+    },
+    {
+      "frame": 230,
+      "minimum": 0.000539976404979825,
+      "maximumContactGap": 0.0008042861009016633,
+      "violations": []
+    },
+    {
+      "frame": 231,
+      "minimum": 0.0005399973597377539,
+      "maximumContactGap": 0.0007769890944473445,
+      "violations": []
+    },
+    {
+      "frame": 232,
+      "minimum": 0.0005399958463385701,
+      "maximumContactGap": 0.0007839242462068796,
+      "violations": []
+    },
+    {
+      "frame": 233,
+      "minimum": 0.0005399350193329155,
+      "maximumContactGap": 0.0008077226229943335,
+      "violations": []
+    },
+    {
+      "frame": 234,
+      "minimum": 0.0005399309447966516,
+      "maximumContactGap": 0.0007845006184652448,
+      "violations": []
+    },
+    {
+      "frame": 235,
+      "minimum": 0.0005399018991738558,
+      "maximumContactGap": 0.0008024564594961703,
+      "violations": []
+    },
+    {
+      "frame": 236,
+      "minimum": 0.0005399931105785072,
+      "maximumContactGap": 0.0008004505652934313,
+      "violations": []
+    },
+    {
+      "frame": 237,
+      "minimum": 0.000539992528501898,
+      "maximumContactGap": 0.0007812600815668702,
+      "violations": []
+    },
+    {
+      "frame": 238,
+      "minimum": 0.0005399933434091508,
+      "maximumContactGap": 0.0008041138644330204,
+      "violations": []
+    },
+    {
+      "frame": 239,
+      "minimum": 0.0005399964284151793,
+      "maximumContactGap": 0.0008054389618337154,
+      "violations": []
+    },
+    {
+      "frame": 240,
+      "minimum": 0.0005399457877501845,
+      "maximumContactGap": 0.0007924368837848306,
+      "violations": []
+    },
+    {
+      "frame": 241,
+      "minimum": 0.000539958942681551,
+      "maximumContactGap": 0.0008040731772780418,
+      "violations": []
+    },
+    {
+      "frame": 242,
+      "minimum": 0.0005399202345870435,
+      "maximumContactGap": 0.0008020339882932603,
+      "violations": []
+    },
+    {
+      "frame": 243,
+      "minimum": 0.0005399088840931654,
+      "maximumContactGap": 0.000802322116214782,
+      "violations": []
+    },
+    {
+      "frame": 244,
+      "minimum": 0.0005399900837801397,
+      "maximumContactGap": 0.0007791818352416158,
+      "violations": []
+    },
+    {
+      "frame": 245,
+      "minimum": 0.0005399976507760584,
+      "maximumContactGap": 0.0008077567326836288,
+      "violations": []
+    },
+    {
+      "frame": 246,
+      "minimum": 0.0005399066722020507,
+      "maximumContactGap": 0.0008015771163627505,
+      "violations": []
+    },
+    {
+      "frame": 247,
+      "minimum": 0.0005399938090704381,
+      "maximumContactGap": 0.0008010336314328015,
+      "violations": []
+    },
+    {
+      "frame": 248,
+      "minimum": 0.0005399112123996019,
+      "maximumContactGap": 0.0007975753978826106,
+      "violations": []
+    },
+    {
+      "frame": 249,
+      "minimum": 0.000539997941814363,
+      "maximumContactGap": 0.0008093502256087959,
+      "violations": []
+    },
+    {
+      "frame": 250,
+      "minimum": 0.0005399965448305011,
+      "maximumContactGap": 0.0008098057587631047,
+      "violations": []
+    },
+    {
+      "frame": 251,
+      "minimum": 0.0005399943911470473,
+      "maximumContactGap": 0.0008098549442365766,
+      "violations": []
+    },
+    {
+      "frame": 252,
+      "minimum": 0.0005399943911470473,
+      "maximumContactGap": 0.0008045256836339831,
+      "violations": []
+    },
+    {
+      "frame": 253,
+      "minimum": 0.0005399029469117522,
+      "maximumContactGap": 0.0007840350735932589,
+      "violations": []
+    },
+    {
+      "frame": 254,
+      "minimum": 0.0005399665678851306,
+      "maximumContactGap": 0.000799282977823168,
+      "violations": []
+    },
+    {
+      "frame": 255,
+      "minimum": 0.0005399647634476423,
+      "maximumContactGap": 0.0007847851957194507,
+      "violations": []
+    },
+    {
+      "frame": 256,
+      "minimum": 0.0005399874644353986,
+      "maximumContactGap": 0.0008001478272490203,
+      "violations": []
+    },
+    {
+      "frame": 257,
+      "minimum": 0.0005399073124863207,
+      "maximumContactGap": 0.0007717626867815852,
+      "violations": []
+    },
+    {
+      "frame": 258,
+      "minimum": 0.0005399653455242515,
+      "maximumContactGap": 0.0007567359716631472,
+      "violations": []
+    },
+    {
+      "frame": 259,
+      "minimum": 0.0005399848450906575,
+      "maximumContactGap": 0.0007888198015280068,
+      "violations": []
+    },
+    {
+      "frame": 260,
+      "minimum": 0.0005399961373768747,
+      "maximumContactGap": 0.0007893069996498525,
+      "violations": []
+    },
+    {
+      "frame": 261,
+      "minimum": 0.0005399304209277034,
+      "maximumContactGap": 0.0007896698662079871,
+      "violations": []
+    },
+    {
+      "frame": 262,
+      "minimum": 0.0005399955553002656,
+      "maximumContactGap": 0.000789445941336453,
+      "violations": []
+    },
+    {
+      "frame": 263,
+      "minimum": 0.0005399968358688056,
+      "maximumContactGap": 0.0007889069966040552,
+      "violations": []
+    },
+    {
+      "frame": 264,
+      "minimum": 0.0005399916553869843,
+      "maximumContactGap": 0.0007893982110545039,
+      "violations": []
+    },
+    {
+      "frame": 265,
+      "minimum": 0.0005399950896389782,
+      "maximumContactGap": 0.0007782331667840481,
+      "violations": []
+    },
+    {
+      "frame": 266,
+      "minimum": 0.0005399066722020507,
+      "maximumContactGap": 0.0007700767018832266,
+      "violations": []
+    },
+    {
+      "frame": 267,
+      "minimum": 0.0005399541114456952,
+      "maximumContactGap": 0.0007911330321803689,
+      "violations": []
+    },
+    {
+      "frame": 268,
+      "minimum": 0.0005399991641752422,
+      "maximumContactGap": 0.0007519017672166228,
+      "violations": []
+    },
+    {
+      "frame": 269,
+      "minimum": 0.0005399976507760584,
+      "maximumContactGap": 0.0007765786722302437,
+      "violations": []
+    },
+    {
+      "frame": 270,
+      "minimum": 0.0005399974179454148,
+      "maximumContactGap": 0.0007512718439102173,
+      "violations": []
+    },
+    {
+      "frame": 271,
+      "minimum": 0.0005399958463385701,
+      "maximumContactGap": 0.0007614558562636375,
+      "violations": []
+    },
+    {
+      "frame": 272,
+      "minimum": 0.0005399913643486798,
+      "maximumContactGap": 0.0007861803169362247,
+      "violations": []
+    },
+    {
+      "frame": 273,
+      "minimum": 0.0005399917718023062,
+      "maximumContactGap": 0.0008004388655535877,
+      "violations": []
+    },
+    {
+      "frame": 274,
+      "minimum": 0.000539991888217628,
+      "maximumContactGap": 0.000801697897259146,
+      "violations": []
+    },
+    {
+      "frame": 275,
+      "minimum": 0.000539996603038162,
+      "maximumContactGap": 0.0008046327857300639,
+      "violations": []
+    },
+    {
+      "frame": 276,
+      "minimum": 0.0005399950896389782,
+      "maximumContactGap": 0.0008050133474171162,
+      "violations": []
+    },
+    {
+      "frame": 277,
+      "minimum": 0.0005399399669840932,
+      "maximumContactGap": 0.0008098945836536586,
+      "violations": []
+    },
+    {
+      "frame": 278,
+      "minimum": 0.0005399921792559326,
+      "maximumContactGap": 0.0008096960955299437,
+      "violations": []
+    },
+    {
+      "frame": 279,
+      "minimum": 0.0005399066722020507,
+      "maximumContactGap": 0.0008015771163627505,
+      "violations": []
+    },
+    {
+      "frame": 280,
+      "minimum": 0.0005399960791692138,
+      "maximumContactGap": 0.000802416994702071,
+      "violations": []
+    },
+    {
+      "frame": 281,
+      "minimum": 0.0005399662768468261,
+      "maximumContactGap": 0.0007963417447172105,
+      "violations": []
+    },
+    {
+      "frame": 282,
+      "minimum": 0.0005399907822720706,
+      "maximumContactGap": 0.0008055028156377375,
+      "violations": []
+    },
+    {
+      "frame": 283,
+      "minimum": 0.0005399213987402618,
+      "maximumContactGap": 0.0008021116955205798,
+      "violations": []
+    },
+    {
+      "frame": 284,
+      "minimum": 0.0005399950896389782,
+      "maximumContactGap": 0.0008071775082498789,
+      "violations": []
+    },
+    {
+      "frame": 285,
+      "minimum": 0.0005399027722887695,
+      "maximumContactGap": 0.0007880096090957522,
+      "violations": []
+    },
+    {
+      "frame": 286,
+      "minimum": 0.0005399937508627772,
+      "maximumContactGap": 0.0008047375013120472,
+      "violations": []
+    },
+    {
+      "frame": 287,
+      "minimum": 0.0005399984656833112,
+      "maximumContactGap": 0.0007906960672698915,
+      "violations": []
+    },
+    {
+      "frame": 288,
+      "minimum": 0.0005399981746450067,
+      "maximumContactGap": 0.0008080422412604094,
+      "violations": []
+    },
+    {
+      "frame": 289,
+      "minimum": 0.0005399927613325417,
+      "maximumContactGap": 0.0007838872261345387,
+      "violations": []
+    },
+    {
+      "frame": 290,
+      "minimum": 0.000539916567504406,
+      "maximumContactGap": 0.0007804576889611781,
+      "violations": []
+    },
+    {
+      "frame": 291,
+      "minimum": 0.0005399389192461967,
+      "maximumContactGap": 0.000805671967100352,
+      "violations": []
+    },
+    {
+      "frame": 292,
+      "minimum": 0.0005399955553002656,
+      "maximumContactGap": 0.0007376430439762771,
+      "violations": []
+    },
+    {
+      "frame": 293,
+      "minimum": 0.0005399694200605154,
+      "maximumContactGap": 0.0008073273347690701,
+      "violations": []
+    },
+    {
+      "frame": 294,
+      "minimum": 0.0005399947986006737,
+      "maximumContactGap": 0.000740817456971854,
+      "violations": []
+    },
+    {
+      "frame": 295,
+      "minimum": 0.0005399154033511877,
+      "maximumContactGap": 0.0007763562607578933,
+      "violations": []
+    },
+    {
+      "frame": 296,
+      "minimum": 0.0005399978836067021,
+      "maximumContactGap": 0.0008051448385231197,
+      "violations": []
+    },
+    {
+      "frame": 297,
+      "minimum": 0.0005399282090365887,
+      "maximumContactGap": 0.0006355221848934889,
+      "violations": []
+    },
+    {
+      "frame": 298,
+      "minimum": 0.0005399978253990412,
+      "maximumContactGap": 0.0006760412943549454,
+      "violations": []
+    },
+    {
+      "frame": 299,
+      "minimum": 0.0005399931105785072,
+      "maximumContactGap": 0.000663955055642873,
+      "violations": []
+    },
+    {
+      "frame": 300,
+      "minimum": 0.0005399984656833112,
+      "maximumContactGap": 0.0007625647704117,
+      "violations": []
+    },
+    {
+      "frame": 301,
+      "minimum": 0.0005399746005423367,
+      "maximumContactGap": 0.0006438405252993107,
+      "violations": []
+    },
+    {
+      "frame": 302,
+      "minimum": 0.0005399998626671731,
+      "maximumContactGap": 0.0006437919219024479,
+      "violations": []
+    },
+    {
+      "frame": 303,
+      "minimum": 0.0005399969522841275,
+      "maximumContactGap": 0.0006286135176196694,
+      "violations": []
+    },
+    {
+      "frame": 304,
+      "minimum": 0.0005400004447437823,
+      "maximumContactGap": 0.0006278317887336016,
+      "violations": []
+    },
+    {
+      "frame": 305,
+      "minimum": 0.0005399960209615529,
+      "maximumContactGap": 0.0006393428193405271,
+      "violations": []
+    },
+    {
+      "frame": 306,
+      "minimum": 0.0005399941583164036,
+      "maximumContactGap": 0.0006612278521060944,
+      "violations": []
+    },
+    {
+      "frame": 307,
+      "minimum": 0.0005399966612458229,
+      "maximumContactGap": 0.0006410228670574725,
+      "violations": []
+    },
+    {
+      "frame": 308,
+      "minimum": 0.0005399901419878006,
+      "maximumContactGap": 0.0006674221367575228,
+      "violations": []
+    },
+    {
+      "frame": 309,
+      "minimum": 0.0005400011432357132,
+      "maximumContactGap": 0.0006470049847848713,
+      "violations": []
+    },
+    {
+      "frame": 310,
+      "minimum": 0.0005399962537921965,
+      "maximumContactGap": 0.0006228380952961743,
+      "violations": []
+    },
+    {
+      "frame": 311,
+      "minimum": 0.0005400287918746471,
+      "maximumContactGap": 0.0006485814810730517,
+      "violations": []
+    },
+    {
+      "frame": 312,
+      "minimum": 0.0005401046364568174,
+      "maximumContactGap": 0.0006051664240658283,
+      "violations": []
+    },
+    {
+      "frame": 313,
+      "minimum": 0.0005399946239776909,
+      "maximumContactGap": 0.000606346526183188,
+      "violations": []
+    },
+    {
+      "frame": 314,
+      "minimum": 0.0005399989313445985,
+      "maximumContactGap": 0.0005974823143333197,
+      "violations": []
+    },
+    {
+      "frame": 315,
+      "minimum": 0.0005400562658905983,
+      "maximumContactGap": 0.0005956484819762409,
+      "violations": []
+    },
+    {
+      "frame": 316,
+      "minimum": 0.0005401601083576679,
+      "maximumContactGap": 0.0006165572558529675,
+      "violations": []
+    },
+    {
+      "frame": 317,
+      "minimum": 0.000539977743756026,
+      "maximumContactGap": 0.0005976131651550531,
+      "violations": []
+    },
+    {
+      "frame": 318,
+      "minimum": 0.0005405505653470755,
+      "maximumContactGap": 0.0005623301840387285,
+      "violations": []
+    },
+    {
+      "frame": 319,
+      "minimum": 0.0005411349120549858,
+      "maximumContactGap": 0.0005627364153042436,
+      "violations": []
+    },
+    {
+      "frame": 320,
+      "minimum": 0.0005405327538028359,
+      "maximumContactGap": 0.0005644322955049574,
+      "violations": []
+    },
+    {
+      "frame": 321,
+      "minimum": 0.0005405142437666655,
+      "maximumContactGap": 0.0005687822122126818,
+      "violations": []
+    },
+    {
+      "frame": 322,
+      "minimum": 0.0005408333381637931,
+      "maximumContactGap": 0.0005659152520820498,
+      "violations": []
+    },
+    {
+      "frame": 323,
+      "minimum": 0.0005415601772256196,
+      "maximumContactGap": 0.0005705591756850481,
+      "violations": []
+    },
+    {
+      "frame": 324,
+      "minimum": 0.0005406137206591666,
+      "maximumContactGap": 0.0005645093624480069,
+      "violations": []
+    },
+    {
+      "frame": 325,
+      "minimum": 0.0005410362500697374,
+      "maximumContactGap": 0.0005646205972880125,
+      "violations": []
+    },
+    {
+      "frame": 326,
+      "minimum": 0.0005409074365161359,
+      "maximumContactGap": 0.000562481873203069,
+      "violations": []
+    },
+    {
+      "frame": 327,
+      "minimum": 0.0005404388066381216,
+      "maximumContactGap": 0.0005637831054627895,
+      "violations": []
+    },
+    {
+      "frame": 328,
+      "minimum": 0.0005406660493463278,
+      "maximumContactGap": 0.0005622158059850335,
+      "violations": []
+    },
+    {
+      "frame": 329,
+      "minimum": 0.0005428699078038335,
+      "maximumContactGap": 0.0005619553849101067,
+      "violations": []
+    },
+    {
+      "frame": 330,
+      "minimum": 0.000542265537660569,
+      "maximumContactGap": 0.0005621504969894886,
+      "violations": []
+    },
+    {
+      "frame": 331,
+      "minimum": 0.0005432770703919232,
+      "maximumContactGap": 0.000562069530133158,
+      "violations": []
+    },
+    {
+      "frame": 332,
+      "minimum": 0.0005420458619482815,
+      "maximumContactGap": 0.0005621027667075396,
+      "violations": []
+    },
+    {
+      "frame": 333,
+      "minimum": 0.0005412889877334237,
+      "maximumContactGap": 0.0005621810560114682,
+      "violations": []
+    },
+    {
+      "frame": 334,
+      "minimum": 0.0005425425479188561,
+      "maximumContactGap": 0.000561715045478195,
+      "violations": []
+    },
+    {
+      "frame": 335,
+      "minimum": 0.0005430915043689311,
+      "maximumContactGap": 0.0005615815171040595,
+      "violations": []
+    },
+    {
+      "frame": 336,
+      "minimum": 0.0005423908587545156,
+      "maximumContactGap": 0.0005615841946564615,
+      "violations": []
+    },
+    {
+      "frame": 337,
+      "minimum": 0.000542173336725682,
+      "maximumContactGap": 0.0005638039438053966,
+      "violations": []
+    },
+    {
+      "frame": 338,
+      "minimum": 0.0005436459905467927,
+      "maximumContactGap": 0.0005619178409688175,
+      "violations": []
+    },
+    {
+      "frame": 339,
+      "minimum": 0.0005411546444520354,
+      "maximumContactGap": 0.0005623532924801111,
+      "violations": []
+    },
+    {
+      "frame": 340,
+      "minimum": 0.0005449718446470797,
+      "maximumContactGap": 0.0005648141959682107,
+      "violations": []
+    },
+    {
+      "frame": 341,
+      "minimum": 0.0005478108651004732,
+      "maximumContactGap": 0.0005688773235306144,
+      "violations": []
+    },
+    {
+      "frame": 342,
+      "minimum": 0.000555137638002634,
+      "maximumContactGap": 0.0005750915152020752,
+      "violations": []
+    },
+    {
+      "frame": 343,
+      "minimum": 0.0005621009040623903,
+      "maximumContactGap": 0.0005801489460282028,
+      "violations": []
+    },
+    {
+      "frame": 344,
+      "minimum": 0.0005681393668055534,
+      "maximumContactGap": 0.0005859035300090909,
+      "violations": []
+    },
+    {
+      "frame": 345,
+      "minimum": 0.0005728875403292477,
+      "maximumContactGap": 0.0005934607470408082,
+      "violations": []
+    },
+    {
+      "frame": 346,
+      "minimum": 0.0005792413139715791,
+      "maximumContactGap": 0.0005970228812657297,
+      "violations": []
+    },
+    {
+      "frame": 347,
+      "minimum": 0.0005824572872370481,
+      "maximumContactGap": 0.0006005990435369313,
+      "violations": []
+    },
+    {
+      "frame": 348,
+      "minimum": 0.0005683568306267262,
+      "maximumContactGap": 0.0006360564148053527,
+      "violations": []
+    },
+    {
+      "frame": 349,
+      "minimum": 0.0005484844441525638,
+      "maximumContactGap": 0.0006707319989800453,
+      "violations": []
+    },
+    {
+      "frame": 350,
+      "minimum": 0.0005535613163374364,
+      "maximumContactGap": 0.00073198601603508,
+      "violations": []
+    },
+    {
+      "frame": 351,
+      "minimum": 0.000639934150967747,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 352,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 353,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 354,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 355,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 356,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 357,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 358,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 359,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 360,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 361,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 362,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 363,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 364,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 365,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    },
+    {
+      "frame": 366,
+      "minimum": null,
+      "maximumContactGap": 0.0,
+      "violations": []
+    }
+  ]
+}

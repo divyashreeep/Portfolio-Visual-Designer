@@ -8,6 +8,7 @@ bpy.context.window.scene=bpy.data.scenes['Star_Loading_Working']
 folder=ROOT+'/qa/star-loading-v2'
 baseline='--before' in sys.argv
 source=folder+('/contact-before-fix/contact-bake' if baseline else '/contact-bake')
+source=next((a.split('=',1)[1] for a in sys.argv if a.startswith('--source=')),source)
 rows=[r for name in sorted(os.listdir(source)) if name.endswith('.json') for r in json.load(open(source+'/'+name))]
 radius=.00042;maximum=.00080;out=[]
 for frame,row in enumerate(rows):
@@ -18,8 +19,8 @@ for frame,row in enumerate(rows):
         definition=next(d for d in motion.anatomy_route.DEFINITIONS if d[0]==name)
         _,side,finger,part,fraction=definition
         hand='Right' if side=='R' else 'Left'
-        intended=[trees[hand+'_Hand_Skin'],trees[hand+'_Nail_'+finger]]
-        points=[Vector(p) for p in points[:41 if name=='P' else 25]]
+        intended=[motion.anatomy_route.FINGER_SURFACES[(side,finger)],trees[hand+'_Nail_'+finger]]
+        points=[Vector(p) for p in points[:-64]]
         gaps=[]
         for p in points:
             distance=min(tree.find_nearest(p)[3] for tree in intended)
@@ -34,5 +35,6 @@ report={'frames':len(out),'radiusMetres':radius,'maximumCentrelineGapMetres':max
         'clippingFrames':[r['frame'] for r in out if any(c['clippingSamples'] for c in r['contacts'])],
         'rows':out}
 path=folder+('/contact-before-fix/adhesion-audit.json' if baseline else '/contact-adhesion-audit.json')
+path=next((a.split('=',1)[1] for a in sys.argv if a.startswith('--out=')),path)
 json.dump(report,open(path,'w'),indent=2)
 print('CONTACT_RESULT',json.dumps({k:v for k,v in report.items() if k!='rows'}),flush=True)

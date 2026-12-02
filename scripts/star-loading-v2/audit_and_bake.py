@@ -24,6 +24,10 @@ for frame in range(start,end+1):
   json.dump({'frame':frame,'total':367,'failedFrames':len(failures),'latestFailures':failures[-5:]},open(ROOT+'/qa/star-loading-v2/full-motion-progress.json','w'),indent=2)
   print('AUDIT_PROGRESS',frame,'failures',len(failures),flush=True)
 maxLength=max(r['visibleLength'] for r in rows);cord=max(1.,math.ceil((maxLength+.08)*100)/100)
+reference=ROOT+'/qa/string-contact-v4/before-exports/star-contacts.json'
+if os.path.isfile(reference):
+ cord=json.load(open(reference))['totalCordLength']
+ if maxLength>cord:raise RuntimeError(f'CONTACT/LENGTH CONFLICT: route requires {maxLength:.6f} m, preserved cord budget is {cord:.6f} m; no stretch or longer cord exported')
 for row in bake:row['woundReserve']=cord-row['visibleLength']
 for begin in range(0,367,60):json.dump(bake[begin:begin+60],open(folder+f'/{begin:04d}.json','w'),separators=(',',':'))
 failures=[r for r in rows if r['hits'] or r['overlap']]

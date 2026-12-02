@@ -1,0 +1,4000 @@
+{
+  "poses": 367,
+  "minimumCentrelineClearance": 0.0005399004439823329,
+  "belowActualRadius": [],
+  "rows": [
+    {
+      "frame": 0,
+      "time": 0,
+      "radius": 0.00042,
+      "clearance": 0.0005401152884587646,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 471
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 1,
+      "time": 0.016666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005410177982412279,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 471
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 2,
+      "time": 0.03333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005409677396528423,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 470
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 3,
+      "time": 0.05,
+      "radius": 0.00042,
+      "clearance": 0.0005400282680056989,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 468
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 4,
+      "time": 0.06666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005401023663580418,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 466
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 5,
+      "time": 0.08333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000541376939509064,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 463
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 6,
+      "time": 0.1,
+      "radius": 0.00042,
+      "clearance": 0.0005427100695669651,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 477
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 7,
+      "time": 0.11666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005435860948637128,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 458
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 8,
+      "time": 0.13333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005416510393843055,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 470
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 9,
+      "time": 0.15,
+      "radius": 0.00042,
+      "clearance": 0.0005412441678345203,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 455
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 10,
+      "time": 0.16666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005400822265073657,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 451
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 11,
+      "time": 0.18333333333333332,
+      "radius": 0.00042,
+      "clearance": 0.0005414162296801805,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 447
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 12,
+      "time": 0.2,
+      "radius": 0.00042,
+      "clearance": 0.0005428637959994376,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 443
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 13,
+      "time": 0.21666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005429846351034939,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 19
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 14,
+      "time": 0.23333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005418640794232488,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 450
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 15,
+      "time": 0.25,
+      "radius": 0.00042,
+      "clearance": 0.0005414958577603102,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 447
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 16,
+      "time": 0.26666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005445624119602144,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 19
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 17,
+      "time": 0.2833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005431299796327949,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 439
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 18,
+      "time": 0.3,
+      "radius": 0.00042,
+      "clearance": 0.0005433992482721806,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 436
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 19,
+      "time": 0.31666666666666665,
+      "radius": 0.00042,
+      "clearance": 0.0005439141532406211,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 20,
+      "time": 0.3333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005436587962321937,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 21,
+      "time": 0.35,
+      "radius": 0.00042,
+      "clearance": 0.0005434749182313681,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 22,
+      "time": 0.36666666666666664,
+      "radius": 0.00042,
+      "clearance": 0.0005430495948530734,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 428
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 23,
+      "time": 0.38333333333333336,
+      "radius": 0.00042,
+      "clearance": 0.0005435954080894589,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 24,
+      "time": 0.4,
+      "radius": 0.00042,
+      "clearance": 0.0005436326609924436,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 25,
+      "time": 0.4166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005436054198071361,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 26,
+      "time": 0.43333333333333335,
+      "radius": 0.00042,
+      "clearance": 0.0005435553612187505,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 27,
+      "time": 0.45,
+      "radius": 0.00042,
+      "clearance": 0.0005434765480458736,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 28,
+      "time": 0.4666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005437987856566906,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 10
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 29,
+      "time": 0.48333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005429183947853744,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 436
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 30,
+      "time": 0.5,
+      "radius": 0.00042,
+      "clearance": 0.0005421509849838912,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 441
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 31,
+      "time": 0.5166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005436990759335458,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 445
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 32,
+      "time": 0.5333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005428488366305828,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 438
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 33,
+      "time": 0.55,
+      "radius": 0.00042,
+      "clearance": 0.0005411990568973124,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 445
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 34,
+      "time": 0.5666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005420140805654228,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 453
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 35,
+      "time": 0.5833333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005430597811937332,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 459
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 36,
+      "time": 0.6,
+      "radius": 0.00042,
+      "clearance": 0.0005401152884587646,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 471
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 37,
+      "time": 0.6166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005412864848040044,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 480
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 38,
+      "time": 0.6333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005409171571955085,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 467
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 39,
+      "time": 0.65,
+      "radius": 0.00042,
+      "clearance": 0.0005405855481512845,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 466
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 40,
+      "time": 0.6666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005430910969153047,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 461
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 41,
+      "time": 0.6833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005408560391515493,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 440
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 42,
+      "time": 0.7,
+      "radius": 0.00042,
+      "clearance": 0.0005435398779809475,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 497
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 43,
+      "time": 0.7166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005406415439210832,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 460
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 44,
+      "time": 0.7333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005414290935732424,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 440
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 45,
+      "time": 0.75,
+      "radius": 0.00042,
+      "clearance": 0.0005422508111223578,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 424
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 46,
+      "time": 0.7666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.000542613968718797,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 424
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 47,
+      "time": 0.7833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000543078756891191,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 484
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 48,
+      "time": 0.8,
+      "radius": 0.00042,
+      "clearance": 0.0005436423816718161,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 420
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 49,
+      "time": 0.8166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005428016884252429,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 475
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 50,
+      "time": 0.8333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005431387689895928,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 631
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 51,
+      "time": 0.85,
+      "radius": 0.00042,
+      "clearance": 0.0005428987788036466,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 459
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 52,
+      "time": 0.8666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005431496538221836,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 606
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 53,
+      "time": 0.8833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005427176365628839,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 592
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 54,
+      "time": 0.9,
+      "radius": 0.00042,
+      "clearance": 0.0005424048285931349,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 413
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 55,
+      "time": 0.9166666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005425626295618713,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 401
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 56,
+      "time": 0.9333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005420220550149679,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 389
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 57,
+      "time": 0.95,
+      "radius": 0.00042,
+      "clearance": 0.0005433033220469952,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 377
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 58,
+      "time": 0.9666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005439819069579244,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 364
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 59,
+      "time": 0.9833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005430682213045657,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 492
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 60,
+      "time": 1,
+      "radius": 0.00042,
+      "clearance": 0.0005429605371318758,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 475
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 61,
+      "time": 1.0166666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005425091367214918,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 329
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 62,
+      "time": 1.0333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.000542585039511323,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 318
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 63,
+      "time": 1.05,
+      "radius": 0.00042,
+      "clearance": 0.000542753201443702,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 429
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 64,
+      "time": 1.0666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005434724735096097,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 415
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 65,
+      "time": 1.0833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005427257274277508,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 402
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 66,
+      "time": 1.1,
+      "radius": 0.00042,
+      "clearance": 0.0005421520909294486,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 279
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 67,
+      "time": 1.1166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005430012824945152,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 270
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 68,
+      "time": 1.1333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005427621072158217,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 366
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 69,
+      "time": 1.15,
+      "radius": 0.00042,
+      "clearance": 0.0005416509229689837,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 255
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 70,
+      "time": 1.1666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005430033197626472,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 246
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 71,
+      "time": 1.1833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005431084427982569,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 330
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 72,
+      "time": 1.2,
+      "radius": 0.00042,
+      "clearance": 0.0005426473799161613,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 316
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 73,
+      "time": 1.2166666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005437965737655759,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 216
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 74,
+      "time": 1.2333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005425977287814021,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 287
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 75,
+      "time": 1.25,
+      "radius": 0.00042,
+      "clearance": 0.0005425812560133636,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 273
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 76,
+      "time": 1.2666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005425988347269595,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 261
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 77,
+      "time": 1.2833333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005422972608357668,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 179
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 78,
+      "time": 1.3,
+      "radius": 0.00042,
+      "clearance": 0.0005418008076958358,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 156
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 79,
+      "time": 1.3166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005447370349429548,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 136
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 80,
+      "time": 1.3333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005426848074421287,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 122
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 81,
+      "time": 1.35,
+      "radius": 0.00042,
+      "clearance": 0.0005432193865999579,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 186
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 82,
+      "time": 1.3666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005427912110462785,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 115
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 83,
+      "time": 1.3833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000542027351912111,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 86
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 84,
+      "time": 1.4,
+      "radius": 0.00042,
+      "clearance": 0.0005427634459920228,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 102
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 85,
+      "time": 1.4166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005425401614047587,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 164
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 86,
+      "time": 1.4333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005406595300883055,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 99
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 87,
+      "time": 1.45,
+      "radius": 0.00042,
+      "clearance": 0.0005414534825831652,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 106
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 88,
+      "time": 1.4666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.000541223562322557,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 131
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 89,
+      "time": 1.4833333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005410948069766164,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 134
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 90,
+      "time": 1.5,
+      "radius": 0.00042,
+      "clearance": 0.0005419335793703794,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 136
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 91,
+      "time": 1.5166666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005418715882115066,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 198
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 92,
+      "time": 1.5333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399666843004525,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 2
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 93,
+      "time": 1.55,
+      "radius": 0.00042,
+      "clearance": 0.000540826003998518,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 134
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 94,
+      "time": 1.5666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005406090058386326,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 128
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 95,
+      "time": 1.5833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005410595331341028,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 126
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 96,
+      "time": 1.6,
+      "radius": 0.00042,
+      "clearance": 0.0005409742589108646,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 125
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 97,
+      "time": 1.6166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.000541986315511167,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 121
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 98,
+      "time": 1.6333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005418078508228064,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 175
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 99,
+      "time": 1.65,
+      "radius": 0.00042,
+      "clearance": 0.0005418233340606093,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 108
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 100,
+      "time": 1.6666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005416789790615439,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 119
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 101,
+      "time": 1.6833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005411909660324454,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 109
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 102,
+      "time": 1.7,
+      "radius": 0.00042,
+      "clearance": 0.0005405800766311586,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 885
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 103,
+      "time": 1.7166666666666666,
+      "radius": 0.00042,
+      "clearance": 0.000541984976734966,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 115
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 104,
+      "time": 1.7333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005410151788964868,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 114
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 105,
+      "time": 1.75,
+      "radius": 0.00042,
+      "clearance": 0.0005419468507170677,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 101
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 106,
+      "time": 1.7666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005411413148976862,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 106
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 107,
+      "time": 1.7833333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005416744970716536,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 114
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 108,
+      "time": 1.8,
+      "radius": 0.00042,
+      "clearance": 0.0005403693066909909,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 106
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 109,
+      "time": 1.8166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005424752016551793,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 107
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 110,
+      "time": 1.8333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005408093566074967,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 112
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 111,
+      "time": 1.85,
+      "radius": 0.00042,
+      "clearance": 0.0005417861393652856,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 117
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 112,
+      "time": 1.8666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.000541645335033536,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 167
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 113,
+      "time": 1.8833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005419554654508829,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 114
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 114,
+      "time": 1.9,
+      "radius": 0.00042,
+      "clearance": 0.0005407846765592694,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 118
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 115,
+      "time": 1.9166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005415418418124318,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 124
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 116,
+      "time": 1.9333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005411971360445023,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 124
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 117,
+      "time": 1.95,
+      "radius": 0.00042,
+      "clearance": 0.0005412352620624006,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 108
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 118,
+      "time": 1.9666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005433022743090987,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 176
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 119,
+      "time": 1.9833333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005406210548244417,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 116
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 120,
+      "time": 2,
+      "radius": 0.00042,
+      "clearance": 0.0005414814804680645,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 889
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 121,
+      "time": 2.0166666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005413118051365018,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 117
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 122,
+      "time": 2.033333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000540271692443639,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 119
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 123,
+      "time": 2.05,
+      "radius": 0.00042,
+      "clearance": 0.0005420281086117029,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 118
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 124,
+      "time": 2.066666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005410221638157964,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 116
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 125,
+      "time": 2.0833333333333335,
+      "radius": 0.00042,
+      "clearance": 0.0005403716349974275,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 111
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 126,
+      "time": 2.1,
+      "radius": 0.00042,
+      "clearance": 0.0005404957919381559,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 110
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 127,
+      "time": 2.1166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005410962039604783,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 109
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 128,
+      "time": 2.1333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005401724483817816,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 102
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 129,
+      "time": 2.15,
+      "radius": 0.00042,
+      "clearance": 0.0005406151176430285,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 105
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 130,
+      "time": 2.1666666666666665,
+      "radius": 0.00042,
+      "clearance": 0.0005401599337346852,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 101
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 131,
+      "time": 2.183333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005401999223977327,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 100
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 132,
+      "time": 2.2,
+      "radius": 0.00042,
+      "clearance": 0.0005402634269557893,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 308
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 133,
+      "time": 2.216666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005405957926996052,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 94
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 134,
+      "time": 2.2333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005400584195740521,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 297
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 135,
+      "time": 2.25,
+      "radius": 0.00042,
+      "clearance": 0.0005411995225585997,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 295
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 136,
+      "time": 2.2666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399101646617055,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 283
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 137,
+      "time": 2.283333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005409949226304889,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 302
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 138,
+      "time": 2.3,
+      "radius": 0.00042,
+      "clearance": 0.0005400569061748683,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 264
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 139,
+      "time": 2.316666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005411947495304048,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 78
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 140,
+      "time": 2.3333333333333335,
+      "radius": 0.00042,
+      "clearance": 0.0005399964284151793,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 292
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 141,
+      "time": 2.35,
+      "radius": 0.00042,
+      "clearance": 0.0005399982328526676,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 304
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 142,
+      "time": 2.3666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399116780608892,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 290
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 143,
+      "time": 2.3833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399964284151793,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 359
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 144,
+      "time": 2.4,
+      "radius": 0.00042,
+      "clearance": 0.0005399971851147711,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 308
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 145,
+      "time": 2.4166666666666665,
+      "radius": 0.00042,
+      "clearance": 0.0005399963119998574,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 385
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 146,
+      "time": 2.433333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005400022491812706,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 399
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 147,
+      "time": 2.45,
+      "radius": 0.00042,
+      "clearance": 0.0005399975925683975,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 320
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 148,
+      "time": 2.466666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399946821853518,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 63
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 149,
+      "time": 2.4833333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399942747317255,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 448
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 150,
+      "time": 2.5,
+      "radius": 0.00042,
+      "clearance": 0.000539995904546231,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 430
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 151,
+      "time": 2.5166666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399102228693664,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 431
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 152,
+      "time": 2.533333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399982910603285,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 522
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 153,
+      "time": 2.55,
+      "radius": 0.00042,
+      "clearance": 0.000539914530236274,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 462
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 154,
+      "time": 2.566666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005400052759796381,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 475
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 155,
+      "time": 2.5833333333333335,
+      "radius": 0.00042,
+      "clearance": 0.0005399964284151793,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 498
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 156,
+      "time": 2.6,
+      "radius": 0.00042,
+      "clearance": 0.0005399962537921965,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 502
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 157,
+      "time": 2.6166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005400087684392929,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 503
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 158,
+      "time": 2.6333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005400029476732016,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 507
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 159,
+      "time": 2.65,
+      "radius": 0.00042,
+      "clearance": 0.0005399968358688056,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 500
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 160,
+      "time": 2.6666666666666665,
+      "radius": 0.00042,
+      "clearance": 0.0005399411311373115,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 562
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 161,
+      "time": 2.683333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399983492679894,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 504
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 162,
+      "time": 2.7,
+      "radius": 0.00042,
+      "clearance": 0.000540001317858696,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 571
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 163,
+      "time": 2.716666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399055662564933,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 546
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 164,
+      "time": 2.7333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399971851147711,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 606
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 165,
+      "time": 2.75,
+      "radius": 0.00042,
+      "clearance": 0.0005400035297498107,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 622
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 166,
+      "time": 2.7666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399946239776909,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 396
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 167,
+      "time": 2.783333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399112123996019,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 651
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 168,
+      "time": 2.8,
+      "radius": 0.00042,
+      "clearance": 0.0005399970104917884,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 635
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 169,
+      "time": 2.816666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005400007939897478,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 108
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 170,
+      "time": 2.8333333333333335,
+      "radius": 0.00042,
+      "clearance": 0.0005399393266998231,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 71
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 171,
+      "time": 2.85,
+      "radius": 0.00042,
+      "clearance": 0.0005399947986006737,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 716
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 172,
+      "time": 2.8666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399044021032751,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 38
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 173,
+      "time": 2.8833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000539938046131283,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 737
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 174,
+      "time": 2.9,
+      "radius": 0.00042,
+      "clearance": 0.000539997941814363,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 736
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 175,
+      "time": 2.9166666666666665,
+      "radius": 0.00042,
+      "clearance": 0.0005399725050665438,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 727
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 176,
+      "time": 2.933333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399957881309092,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 35
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 177,
+      "time": 2.95,
+      "radius": 0.00042,
+      "clearance": 0.0005399953224696219,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 752
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 178,
+      "time": 2.966666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399997462518513,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 80
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 179,
+      "time": 2.9833333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399951478466392,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 732
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 180,
+      "time": 3,
+      "radius": 0.00042,
+      "clearance": 0.0005399442161433399,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 391
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 181,
+      "time": 3.0166666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399955553002656,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 733
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 182,
+      "time": 3.033333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399933434091508,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 36
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 183,
+      "time": 3.05,
+      "radius": 0.00042,
+      "clearance": 0.0005399322835728526,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 9
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 184,
+      "time": 3.066666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399021320044994,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 717
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 185,
+      "time": 3.0833333333333335,
+      "radius": 0.00042,
+      "clearance": 0.000539997301530093,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 692
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 186,
+      "time": 3.1,
+      "radius": 0.00042,
+      "clearance": 0.0005399948568083346,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 1009
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 187,
+      "time": 3.1166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399994552135468,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 63
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 188,
+      "time": 3.1333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000539923959877342,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 671
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 189,
+      "time": 3.15,
+      "radius": 0.00042,
+      "clearance": 0.0005399149958975613,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 664
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 190,
+      "time": 3.1666666666666665,
+      "radius": 0.00042,
+      "clearance": 0.0005399961955845356,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 680
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 191,
+      "time": 3.183333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399963702075183,
+      "worst": {
+        "mesh": "Left_Nail_Index",
+        "sample": 374
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 192,
+      "time": 3.2,
+      "radius": 0.00042,
+      "clearance": 0.0005399213405326009,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 31
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 193,
+      "time": 3.216666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399982910603285,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 21
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 194,
+      "time": 3.2333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399974179454148,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 357
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 195,
+      "time": 3.25,
+      "radius": 0.00042,
+      "clearance": 0.00053999392548576,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 952
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 196,
+      "time": 3.2666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399935762397945,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 47
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 197,
+      "time": 3.283333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399975343607366,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 1
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 198,
+      "time": 3.3,
+      "radius": 0.00042,
+      "clearance": 0.0005399938090704381,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 57
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 199,
+      "time": 3.316666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399929359555244,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 57
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 200,
+      "time": 3.3333333333333335,
+      "radius": 0.00042,
+      "clearance": 0.00053999392548576,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 31
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 201,
+      "time": 3.35,
+      "radius": 0.00042,
+      "clearance": 0.0005399969522841275,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 1153
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 202,
+      "time": 3.3666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399217479862273,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 643
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 203,
+      "time": 3.3833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399932852014899,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 316
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 204,
+      "time": 3.4,
+      "radius": 0.00042,
+      "clearance": 0.0005399924702942371,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 847
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 205,
+      "time": 3.4166666666666665,
+      "radius": 0.00042,
+      "clearance": 0.00053999456577003,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 836
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 206,
+      "time": 3.433333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399921210482717,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 300
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 207,
+      "time": 3.45,
+      "radius": 0.00042,
+      "clearance": 0.0005399505025707185,
+      "worst": {
+        "mesh": "Right_Nail_Thumb",
+        "sample": 1016
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 208,
+      "time": 3.466666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399176152423024,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 47
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 209,
+      "time": 3.4833333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399906658567488,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 817
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 210,
+      "time": 3.5,
+      "radius": 0.00042,
+      "clearance": 0.0005399947986006737,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 988
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 211,
+      "time": 3.5166666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399915971793234,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 806
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 212,
+      "time": 3.533333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399140645749867,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 966
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 213,
+      "time": 3.55,
+      "radius": 0.00042,
+      "clearance": 0.000539925997145474,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 250
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 214,
+      "time": 3.566666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399960209615529,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 788
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 215,
+      "time": 3.5833333333333335,
+      "radius": 0.00042,
+      "clearance": 0.0005399915971793234,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 776
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 216,
+      "time": 3.6,
+      "radius": 0.00042,
+      "clearance": 0.0005399512592703104,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 750
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 217,
+      "time": 3.6166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399946821853518,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 67
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 218,
+      "time": 3.6333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399917718023062,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 756
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 219,
+      "time": 3.65,
+      "radius": 0.00042,
+      "clearance": 0.0005399975343607366,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 742
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 220,
+      "time": 3.6666666666666665,
+      "radius": 0.00042,
+      "clearance": 0.0005399539950303733,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 1
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 221,
+      "time": 3.683333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399940419010818,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 733
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 222,
+      "time": 3.7,
+      "radius": 0.00042,
+      "clearance": 0.0005399633664637804,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 27
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 223,
+      "time": 3.716666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399974179454148,
+      "worst": {
+        "mesh": "Left_Nail_Index",
+        "sample": 251
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 224,
+      "time": 3.7333333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399082438088953,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 925
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 225,
+      "time": 3.75,
+      "radius": 0.00042,
+      "clearance": 0.0005399976507760584,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 229
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 226,
+      "time": 3.7666666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399243673309684,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 239
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 227,
+      "time": 3.783333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399358342401683,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 234
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 228,
+      "time": 3.8,
+      "radius": 0.00042,
+      "clearance": 0.0005399850779213011,
+      "worst": {
+        "mesh": "Right_Nail_Thumb",
+        "sample": 955
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 229,
+      "time": 3.816666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399220390245318,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1123
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 230,
+      "time": 3.8333333333333335,
+      "radius": 0.00042,
+      "clearance": 0.000539976404979825,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 473
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 231,
+      "time": 3.85,
+      "radius": 0.00042,
+      "clearance": 0.0005399973597377539,
+      "worst": {
+        "mesh": "Left_Nail_Index",
+        "sample": 255
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 232,
+      "time": 3.8666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399924702942371,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 706
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 233,
+      "time": 3.8833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399383371695876,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1088
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 234,
+      "time": 3.9,
+      "radius": 0.00042,
+      "clearance": 0.0005399413639679551,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 952
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 235,
+      "time": 3.9166666666666665,
+      "radius": 0.00042,
+      "clearance": 0.0005399004439823329,
+      "worst": {
+        "mesh": "Right_Nail_Thumb",
+        "sample": 930
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 236,
+      "time": 3.933333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000539992528501898,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 923
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 237,
+      "time": 3.95,
+      "radius": 0.00042,
+      "clearance": 0.0005399848450906575,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 923
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 238,
+      "time": 3.966666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399924702942371,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 924
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 239,
+      "time": 3.9833333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399922374635935,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 924
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 240,
+      "time": 4,
+      "radius": 0.00042,
+      "clearance": 0.0005399457877501845,
+      "worst": {
+        "mesh": "Right_Nail_Thumb",
+        "sample": 932
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 241,
+      "time": 4.016666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399626097641885,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1085
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 242,
+      "time": 4.033333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399247747845948,
+      "worst": {
+        "mesh": "Right_Nail_Thumb",
+        "sample": 932
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 243,
+      "time": 4.05,
+      "radius": 0.00042,
+      "clearance": 0.0005399115616455674,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 463
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 244,
+      "time": 4.066666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399900837801397,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 454
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 245,
+      "time": 4.083333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399917135946453,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 701
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 246,
+      "time": 4.1,
+      "radius": 0.00042,
+      "clearance": 0.000539911852683872,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1090
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 247,
+      "time": 4.116666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399938090704381,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 230
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 248,
+      "time": 4.133333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399144138209522,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1083
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 249,
+      "time": 4.15,
+      "radius": 0.00042,
+      "clearance": 0.0005399964284151793,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 921
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 250,
+      "time": 4.166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399945075623691,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 705
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 251,
+      "time": 4.183333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399911315180361,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 1119
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 252,
+      "time": 4.2,
+      "radius": 0.00042,
+      "clearance": 0.0005399900837801397,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 700
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 253,
+      "time": 4.216666666666667,
+      "radius": 0.00042,
+      "clearance": 0.000539906439371407,
+      "worst": {
+        "mesh": "Right_Nail_Thumb",
+        "sample": 941
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 254,
+      "time": 4.233333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000539960921742022,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 443
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 255,
+      "time": 4.25,
+      "radius": 0.00042,
+      "clearance": 0.0005399647634476423,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 443
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 256,
+      "time": 4.266666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399874644353986,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1083
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 257,
+      "time": 4.283333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399073124863207,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1083
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 258,
+      "time": 4.3,
+      "radius": 0.00042,
+      "clearance": 0.0005399653455242515,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1083
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 259,
+      "time": 4.316666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399903748184443,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 699
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 260,
+      "time": 4.333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399952060543001,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 701
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 261,
+      "time": 4.35,
+      "radius": 0.00042,
+      "clearance": 0.00053993338951841,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 690
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 262,
+      "time": 4.366666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399935762397945,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 1122
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 263,
+      "time": 4.383333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399940419010818,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 919
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 264,
+      "time": 4.4,
+      "radius": 0.00042,
+      "clearance": 0.0005399953224696219,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 701
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 265,
+      "time": 4.416666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399931105785072,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 454
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 266,
+      "time": 4.433333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399115034379065,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 25
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 267,
+      "time": 4.45,
+      "radius": 0.00042,
+      "clearance": 0.0005399541114456952,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 25
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 268,
+      "time": 4.466666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399920046329498,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 1118
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 269,
+      "time": 4.483333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399921210482717,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 700
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 270,
+      "time": 4.5,
+      "radius": 0.00042,
+      "clearance": 0.0005399974179454148,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 698
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 271,
+      "time": 4.516666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399927031248808,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 450
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 272,
+      "time": 4.533333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399842630140483,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 700
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 273,
+      "time": 4.55,
+      "radius": 0.00042,
+      "clearance": 0.0005399921210482717,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 700
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 274,
+      "time": 4.566666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399847868829966,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 700
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 275,
+      "time": 4.583333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399875808507204,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 454
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 276,
+      "time": 4.6,
+      "radius": 0.00042,
+      "clearance": 0.0005399950896389782,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 229
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 277,
+      "time": 4.616666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399439251050353,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 682
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 278,
+      "time": 4.633333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399921792559326,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 229
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 279,
+      "time": 4.65,
+      "radius": 0.00042,
+      "clearance": 0.000539911852683872,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1090
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 280,
+      "time": 4.666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.00053999392548576,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 919
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 281,
+      "time": 4.683333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399701767601073,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1088
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 282,
+      "time": 4.7,
+      "radius": 0.00042,
+      "clearance": 0.0005399897345341742,
+      "worst": {
+        "mesh": "Right_Nail_Thumb",
+        "sample": 924
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 283,
+      "time": 4.716666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399218644015491,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 1079
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 284,
+      "time": 4.733333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399950314313173,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 1119
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 285,
+      "time": 4.75,
+      "radius": 0.00042,
+      "clearance": 0.0005399027722887695,
+      "worst": {
+        "mesh": "Left_Nail_Thumb",
+        "sample": 704
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 286,
+      "time": 4.766666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399933434091508,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 915
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 287,
+      "time": 4.783333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399984656833112,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 82
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 288,
+      "time": 4.8,
+      "radius": 0.00042,
+      "clearance": 0.0005399941583164036,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 925
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 289,
+      "time": 4.816666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399927613325417,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 705
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 290,
+      "time": 4.833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000539925997145474,
+      "worst": {
+        "mesh": "Right_Nail_Thumb",
+        "sample": 956
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 291,
+      "time": 4.85,
+      "radius": 0.00042,
+      "clearance": 0.0005399423534981906,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 494
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 292,
+      "time": 4.866666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399949150159955,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 946
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 293,
+      "time": 4.883333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399694200605154,
+      "worst": {
+        "mesh": "Right_Nail_Ring",
+        "sample": 477
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 294,
+      "time": 4.9,
+      "radius": 0.00042,
+      "clearance": 0.0005399939836934209,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 953
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 295,
+      "time": 4.916666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399237270466983,
+      "worst": {
+        "mesh": "Right_Nail_Thumb",
+        "sample": 966
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 296,
+      "time": 4.933333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399952060543001,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 953
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 297,
+      "time": 4.95,
+      "radius": 0.00042,
+      "clearance": 0.0005399282090365887,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 2
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 298,
+      "time": 4.966666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399873480200768,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 746
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 299,
+      "time": 4.983333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399961373768747,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 244
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 300,
+      "time": 5,
+      "radius": 0.00042,
+      "clearance": 0.0005399984656833112,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 795
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 301,
+      "time": 5.016666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399789661169052,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 818
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 302,
+      "time": 5.033333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005400010268203914,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 81
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 303,
+      "time": 5.05,
+      "radius": 0.00042,
+      "clearance": 0.0005399950314313173,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 582
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 304,
+      "time": 5.066666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005400004447437823,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 88
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 305,
+      "time": 5.083333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399960209615529,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 963
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 306,
+      "time": 5.1,
+      "radius": 0.00042,
+      "clearance": 0.000539998582098633,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 317
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 307,
+      "time": 5.116666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005399997462518513,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 93
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 308,
+      "time": 5.133333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005399901419878006,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 328
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 309,
+      "time": 5.15,
+      "radius": 0.00042,
+      "clearance": 0.0005400011432357132,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 627
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 310,
+      "time": 5.166666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399962537921965,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 98
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 311,
+      "time": 5.183333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005400326917879283,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 597
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 312,
+      "time": 5.2,
+      "radius": 0.00042,
+      "clearance": 0.0005401046364568174,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 549
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 313,
+      "time": 5.216666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005399946239776909,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 509
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 314,
+      "time": 5.233333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005399818764999509,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 410
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 315,
+      "time": 5.25,
+      "radius": 0.00042,
+      "clearance": 0.0005400562658905983,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 421
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 316,
+      "time": 5.266666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005401601083576679,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 912
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 317,
+      "time": 5.283333333333333,
+      "radius": 0.00042,
+      "clearance": 0.000539977743756026,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 380
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 318,
+      "time": 5.3,
+      "radius": 0.00042,
+      "clearance": 0.0005405505653470755,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 351
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 319,
+      "time": 5.316666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005411364836618304,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 929
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 320,
+      "time": 5.333333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005405330448411405,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 980
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 321,
+      "time": 5.35,
+      "radius": 0.00042,
+      "clearance": 0.0005405142437666655,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 118
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 322,
+      "time": 5.366666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005408302531577647,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 173
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 323,
+      "time": 5.383333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005415601772256196,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 126
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 324,
+      "time": 5.4,
+      "radius": 0.00042,
+      "clearance": 0.0005406172131188214,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 1029
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 325,
+      "time": 5.416666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005410362500697374,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 139
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 326,
+      "time": 5.433333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005409074365161359,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 150
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 327,
+      "time": 5.45,
+      "radius": 0.00042,
+      "clearance": 0.0005404388066381216,
+      "worst": {
+        "mesh": "Left_Hand_Skin",
+        "sample": 1095
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 328,
+      "time": 5.466666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005406660493463278,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 157
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 329,
+      "time": 5.483333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005428759614005685,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 222
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 330,
+      "time": 5.5,
+      "radius": 0.00042,
+      "clearance": 0.000542265537660569,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 144
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 331,
+      "time": 5.516666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005432770703919232,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 147
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 332,
+      "time": 5.533333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005420458619482815,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 153
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 333,
+      "time": 5.55,
+      "radius": 0.00042,
+      "clearance": 0.0005412828177213669,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 153
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 334,
+      "time": 5.566666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005425354465842247,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 148
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 335,
+      "time": 5.583333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005430915043689311,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 171
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 336,
+      "time": 5.6,
+      "radius": 0.00042,
+      "clearance": 0.0005423908587545156,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 168
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 337,
+      "time": 5.616666666666666,
+      "radius": 0.00042,
+      "clearance": 0.000542173336725682,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 152
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 338,
+      "time": 5.633333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005436381907202303,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 165
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 339,
+      "time": 5.65,
+      "radius": 0.00042,
+      "clearance": 0.0005411546444520354,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 170
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 340,
+      "time": 5.666666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005449718446470797,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 163
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 341,
+      "time": 5.683333333333334,
+      "radius": 0.00042,
+      "clearance": 0.0005478039965964854,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 156
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 342,
+      "time": 5.7,
+      "radius": 0.00042,
+      "clearance": 0.000555137638002634,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 165
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 343,
+      "time": 5.716666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005621009040623903,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 164
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 344,
+      "time": 5.733333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005681393668055534,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 163
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 345,
+      "time": 5.75,
+      "radius": 0.00042,
+      "clearance": 0.0005728875403292477,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 149
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 346,
+      "time": 5.766666666666667,
+      "radius": 0.00042,
+      "clearance": 0.0005792413139715791,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 194
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 347,
+      "time": 5.783333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005824572872370481,
+      "worst": {
+        "mesh": "Right_Hand_Skin",
+        "sample": 181
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 348,
+      "time": 5.8,
+      "radius": 0.00042,
+      "clearance": 0.0005683568306267262,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 173
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 349,
+      "time": 5.816666666666666,
+      "radius": 0.00042,
+      "clearance": 0.0005484844441525638,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 177
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 350,
+      "time": 5.833333333333333,
+      "radius": 0.00042,
+      "clearance": 0.0005535613163374364,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 161
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 351,
+      "time": 5.85,
+      "radius": 0.00042,
+      "clearance": 0.000639934150967747,
+      "worst": {
+        "mesh": "Right_Nail_Middle",
+        "sample": 188
+      },
+      "penetrations": []
+    },
+    {
+      "frame": 352,
+      "time": 5.866666666666666,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 353,
+      "time": 5.883333333333334,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 354,
+      "time": 5.9,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 355,
+      "time": 5.916666666666667,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 356,
+      "time": 5.933333333333334,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 357,
+      "time": 5.95,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 358,
+      "time": 5.966666666666667,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 359,
+      "time": 5.983333333333333,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 360,
+      "time": 6,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 361,
+      "time": 6.016666666666667,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 362,
+      "time": 6.033333333333333,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 363,
+      "time": 6.05,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 364,
+      "time": 6.066666666666666,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 365,
+      "time": 6.083333333333333,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    },
+    {
+      "frame": 366,
+      "time": 6.1,
+      "radius": 0.00042,
+      "clearance": null,
+      "worst": null,
+      "penetrations": []
+    }
+  ],
+  "penetratingFrames": []
+}

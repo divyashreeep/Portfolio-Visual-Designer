@@ -1,0 +1,6250 @@
+{
+  "frames": 367,
+  "largeTurnsBefore": 662,
+  "largeTurnsAfter": 3,
+  "maxMovement": 0.002042513885056973,
+  "axleError": 0,
+  "ownershipPreserved": true,
+  "arrivalCurvePreserved": true,
+  "rows": [
+    {
+      "frame": 0,
+      "time": 0,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 1,
+      "time": 0.016666666666666666,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 2,
+      "time": 0.03333333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 3,
+      "time": 0.05,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 4,
+      "time": 0.06666666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 5,
+      "time": 0.08333333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 6,
+      "time": 0.1,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 7,
+      "time": 0.11666666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 8,
+      "time": 0.13333333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 9,
+      "time": 0.15,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 10,
+      "time": 0.16666666666666666,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 11,
+      "time": 0.18333333333333332,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 12,
+      "time": 0.2,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 13,
+      "time": 0.21666666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 14,
+      "time": 0.23333333333333334,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 15,
+      "time": 0.25,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 16,
+      "time": 0.26666666666666666,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 17,
+      "time": 0.2833333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 18,
+      "time": 0.3,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 19,
+      "time": 0.31666666666666665,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 20,
+      "time": 0.3333333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 21,
+      "time": 0.35,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 22,
+      "time": 0.36666666666666664,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 23,
+      "time": 0.38333333333333336,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 24,
+      "time": 0.4,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 25,
+      "time": 0.4166666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 26,
+      "time": 0.43333333333333335,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 27,
+      "time": 0.45,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 28,
+      "time": 0.4666666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 29,
+      "time": 0.48333333333333334,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 30,
+      "time": 0.5,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 31,
+      "time": 0.5166666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 32,
+      "time": 0.5333333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 33,
+      "time": 0.55,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 34,
+      "time": 0.5666666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 35,
+      "time": 0.5833333333333334,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 36,
+      "time": 0.6,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 37,
+      "time": 0.6166666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 38,
+      "time": 0.6333333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 39,
+      "time": 0.65,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 40,
+      "time": 0.6666666666666666,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 41,
+      "time": 0.6833333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 42,
+      "time": 0.7,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 43,
+      "time": 0.7166666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 44,
+      "time": 0.7333333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 45,
+      "time": 0.75,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 46,
+      "time": 0.7666666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 47,
+      "time": 0.7833333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 48,
+      "time": 0.8,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 49,
+      "time": 0.8166666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 50,
+      "time": 0.8333333333333334,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 51,
+      "time": 0.85,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 52,
+      "time": 0.8666666666666667,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 53,
+      "time": 0.8833333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 54,
+      "time": 0.9,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 55,
+      "time": 0.9166666666666666,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 56,
+      "time": 0.9333333333333333,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 57,
+      "time": 0.95,
+      "before": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0,
+        "p95": 0,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 58,
+      "time": 0.9666666666666667,
+      "before": {
+        "maximum": 11.182857098647832,
+        "p95": 2.707228116285543,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 11.182857098647832,
+        "p95": 2.707228116285543,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 59,
+      "time": 0.9833333333333333,
+      "before": {
+        "maximum": 10.05093244773748,
+        "p95": 2.6709379020937978,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 10.05093244773748,
+        "p95": 2.6709379020937978,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 60,
+      "time": 1,
+      "before": {
+        "maximum": 10.13484443872587,
+        "p95": 2.554142786554182,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 10.13484443872587,
+        "p95": 2.554142786554182,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 61,
+      "time": 1.0166666666666666,
+      "before": {
+        "maximum": 8.952370072798578,
+        "p95": 2.5165303016876606,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 8.952370072798578,
+        "p95": 2.5165303016876606,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 62,
+      "time": 1.0333333333333334,
+      "before": {
+        "maximum": 7.7166692367639955,
+        "p95": 2.6341224642942835,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.7166692367639955,
+        "p95": 2.6341224642942835,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 63,
+      "time": 1.05,
+      "before": {
+        "maximum": 11.007371167609417,
+        "p95": 2.640354009253605,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 11.007371167609417,
+        "p95": 2.640354009253605,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 64,
+      "time": 1.0666666666666667,
+      "before": {
+        "maximum": 7.949734081841191,
+        "p95": 2.71753452004698,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.949734081841191,
+        "p95": 2.71753452004698,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 65,
+      "time": 1.0833333333333333,
+      "before": {
+        "maximum": 8.151566860885344,
+        "p95": 2.824934169743144,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 8.151566860885344,
+        "p95": 2.824934169743144,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 66,
+      "time": 1.1,
+      "before": {
+        "maximum": 9.32160066095363,
+        "p95": 2.595999052751355,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 9.32160066095363,
+        "p95": 2.595999052751355,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 67,
+      "time": 1.1166666666666667,
+      "before": {
+        "maximum": 10.64011162050804,
+        "p95": 2.654800485785218,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 10.64011162050804,
+        "p95": 2.654800485785218,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 68,
+      "time": 1.1333333333333333,
+      "before": {
+        "maximum": 7.087062424089049,
+        "p95": 2.685267745337126,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.087062424089049,
+        "p95": 2.685267745337126,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 69,
+      "time": 1.15,
+      "before": {
+        "maximum": 7.427451405130544,
+        "p95": 2.600208185919057,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.427451405130544,
+        "p95": 2.600208185919057,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 70,
+      "time": 1.1666666666666667,
+      "before": {
+        "maximum": 7.271030868371608,
+        "p95": 2.879103832274446,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.271030868371608,
+        "p95": 2.879103832274446,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 71,
+      "time": 1.1833333333333333,
+      "before": {
+        "maximum": 8.204459712739775,
+        "p95": 2.606246496798181,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 8.204459712739775,
+        "p95": 2.606246496798181,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 72,
+      "time": 1.2,
+      "before": {
+        "maximum": 7.637056942466993,
+        "p95": 2.5640850202966594,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.637056942466993,
+        "p95": 2.5640850202966594,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 73,
+      "time": 1.2166666666666666,
+      "before": {
+        "maximum": 9.085615351951638,
+        "p95": 2.452945196097857,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 9.085615351951638,
+        "p95": 2.452945196097857,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 74,
+      "time": 1.2333333333333334,
+      "before": {
+        "maximum": 7.235481531458629,
+        "p95": 2.540360510263206,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.235481531458629,
+        "p95": 2.540360510263206,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 75,
+      "time": 1.25,
+      "before": {
+        "maximum": 7.173578435016043,
+        "p95": 2.6495870227200595,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.173578435016043,
+        "p95": 2.6495870227200595,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 76,
+      "time": 1.2666666666666666,
+      "before": {
+        "maximum": 8.82619861574817,
+        "p95": 2.5652956233756927,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 8.82619861574817,
+        "p95": 2.5652956233756927,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 77,
+      "time": 1.2833333333333334,
+      "before": {
+        "maximum": 11.18228282123688,
+        "p95": 2.5937477591886116,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 11.18228282123688,
+        "p95": 2.5937477591886116,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 78,
+      "time": 1.3,
+      "before": {
+        "maximum": 13.358760657706632,
+        "p95": 2.7670459475904825,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 13.358760657706632,
+        "p95": 2.7670459475904825,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 79,
+      "time": 1.3166666666666667,
+      "before": {
+        "maximum": 37.134411778988074,
+        "p95": 3.173970339786852,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 37.134411778988074,
+        "p95": 3.173970339786852,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 80,
+      "time": 1.3333333333333333,
+      "before": {
+        "maximum": 30.185240188044176,
+        "p95": 2.8055500377743514,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 30.185240188044176,
+        "p95": 2.8055500377743514,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 81,
+      "time": 1.35,
+      "before": {
+        "maximum": 49.99049770127429,
+        "p95": 2.7216686018585494,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 49.99049770127429,
+        "p95": 2.7216686018585494,
+        "over45": 1
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 82,
+      "time": 1.3666666666666667,
+      "before": {
+        "maximum": 64.70701316901987,
+        "p95": 2.5221871569501095,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 64.70701316901987,
+        "p95": 2.5221871569501095,
+        "over45": 1
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 83,
+      "time": 1.3833333333333333,
+      "before": {
+        "maximum": 92.22114785798344,
+        "p95": 2.8455596418260622,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 92.22114785798344,
+        "p95": 2.8455596418260622,
+        "over45": 1
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 84,
+      "time": 1.4,
+      "before": {
+        "maximum": 77.13227021584392,
+        "p95": 3.1634169932005634,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 6.928472595045398,
+        "p95": 2.0333911073991655,
+        "over45": 0
+      },
+      "maxMovement": 0.0002983429888571902,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 85,
+      "time": 1.4166666666666667,
+      "before": {
+        "maximum": 72.26439043266097,
+        "p95": 3.61798906799038,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 7.083961525917051,
+        "p95": 2.1813650924241372,
+        "over45": 0
+      },
+      "maxMovement": 0.0002626993282959084,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 86,
+      "time": 1.4333333333333333,
+      "before": {
+        "maximum": 51.597030734853085,
+        "p95": 3.2517277919376912,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 6.776409408083333,
+        "p95": 2.069275757363033,
+        "over45": 0
+      },
+      "maxMovement": 0.00028412592837464277,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 87,
+      "time": 1.45,
+      "before": {
+        "maximum": 41.11731520011383,
+        "p95": 3.2296576959873424,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 5.11088226997032,
+        "p95": 2.201075211877556,
+        "over45": 0
+      },
+      "maxMovement": 0.00021235178869942183,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 88,
+      "time": 1.4666666666666666,
+      "before": {
+        "maximum": 31.436805728650885,
+        "p95": 3.3242613821718123,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 6.68296619800503,
+        "p95": 2.159560041189976,
+        "over45": 0
+      },
+      "maxMovement": 0.00020255700229834315,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 89,
+      "time": 1.4833333333333334,
+      "before": {
+        "maximum": 49.46055052479579,
+        "p95": 3.784308507546073,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 6.667123279692788,
+        "p95": 2.099400441448177,
+        "over45": 0
+      },
+      "maxMovement": 0.00027931864425481646,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 90,
+      "time": 1.5,
+      "before": {
+        "maximum": 30.787317663202113,
+        "p95": 3.174399692230845,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 4.923426925779233,
+        "p95": 2.104809719428077,
+        "over45": 0
+      },
+      "maxMovement": 0.00019959948553024574,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 91,
+      "time": 1.5166666666666666,
+      "before": {
+        "maximum": 54.11990302567151,
+        "p95": 3.331612562329112,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 8.709371570451747,
+        "p95": 2.098448767110868,
+        "over45": 0
+      },
+      "maxMovement": 0.00029699965536388544,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 92,
+      "time": 1.5333333333333334,
+      "before": {
+        "maximum": 27.07938036135988,
+        "p95": 3.4267133973417607,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 4.039792256871829,
+        "p95": 2.118831924296556,
+        "over45": 0
+      },
+      "maxMovement": 0.0001835228531652263,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 93,
+      "time": 1.55,
+      "before": {
+        "maximum": 32.58440465756808,
+        "p95": 3.3451957075156122,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 4.7501553230293485,
+        "p95": 2.1375399636853465,
+        "over45": 0
+      },
+      "maxMovement": 0.0002109180054568389,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 94,
+      "time": 1.5666666666666667,
+      "before": {
+        "maximum": 27.58609233428444,
+        "p95": 3.190418028664,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 3.386332252763257,
+        "p95": 2.141439569453012,
+        "over45": 0
+      },
+      "maxMovement": 0.00016294962539277355,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 95,
+      "time": 1.5833333333333333,
+      "before": {
+        "maximum": 25.768783148948692,
+        "p95": 3.248571307845866,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.439874124143493,
+        "p95": 2.1642000790688196,
+        "over45": 0
+      },
+      "maxMovement": 0.00026071888700495116,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 96,
+      "time": 1.6,
+      "before": {
+        "maximum": 33.00650691875219,
+        "p95": 3.2770437046264655,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 6.949802962584575,
+        "p95": 2.222149177776033,
+        "over45": 0
+      },
+      "maxMovement": 0.0002616840509743792,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 97,
+      "time": 1.6166666666666667,
+      "before": {
+        "maximum": 24.557275285252487,
+        "p95": 3.1822744638879352,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 7.063258025608015,
+        "p95": 2.164178927006731,
+        "over45": 0
+      },
+      "maxMovement": 0.00015874721115224235,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 98,
+      "time": 1.6333333333333333,
+      "before": {
+        "maximum": 19.301743486597633,
+        "p95": 3.22765325457206,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 4.388897896820031,
+        "p95": 2.24649206190226,
+        "over45": 0
+      },
+      "maxMovement": 0.00017438559999122347,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 99,
+      "time": 1.65,
+      "before": {
+        "maximum": 17.11547528836242,
+        "p95": 3.096027160108942,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 3.6121264935093715,
+        "p95": 2.236656783800666,
+        "over45": 0
+      },
+      "maxMovement": 0.0001477492568344882,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 100,
+      "time": 1.6666666666666667,
+      "before": {
+        "maximum": 23.829303912047404,
+        "p95": 3.2113409617898845,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 3.981195509230837,
+        "p95": 2.288709067890378,
+        "over45": 0
+      },
+      "maxMovement": 0.000151938557809575,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 101,
+      "time": 1.6833333333333333,
+      "before": {
+        "maximum": 23.134769154493156,
+        "p95": 3.1868778164018523,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 4.424839836477119,
+        "p95": 2.305483401946474,
+        "over45": 0
+      },
+      "maxMovement": 0.00018907744558899057,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 102,
+      "time": 1.7,
+      "before": {
+        "maximum": 16.910012306202145,
+        "p95": 3.0664351599697572,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 16.910012306202145,
+        "p95": 2.318441104108846,
+        "over45": 0
+      },
+      "maxMovement": 0.0001415978787964351,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 103,
+      "time": 1.7166666666666666,
+      "before": {
+        "maximum": 50.120840654220196,
+        "p95": 3.538286130159597,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 17.00468781401295,
+        "p95": 2.332548560346965,
+        "over45": 0
+      },
+      "maxMovement": 0.00025247112686531306,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 104,
+      "time": 1.7333333333333334,
+      "before": {
+        "maximum": 32.43444911433948,
+        "p95": 3.251930438949174,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 32.43444911433948,
+        "p95": 2.3736845840601792,
+        "over45": 0
+      },
+      "maxMovement": 0.00021159535907333562,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 105,
+      "time": 1.75,
+      "before": {
+        "maximum": 36.721651362342136,
+        "p95": 3.6506002342888775,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 16.386203935554647,
+        "p95": 2.3853554961022962,
+        "over45": 0
+      },
+      "maxMovement": 0.0002455019045617141,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 106,
+      "time": 1.7666666666666666,
+      "before": {
+        "maximum": 23.25482600563655,
+        "p95": 3.2031554771984267,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 6.251479086070606,
+        "p95": 2.363914344930571,
+        "over45": 0
+      },
+      "maxMovement": 0.0001632379981304936,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 107,
+      "time": 1.7833333333333334,
+      "before": {
+        "maximum": 29.218345020942664,
+        "p95": 3.270677341019366,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 29.218345020942664,
+        "p95": 2.3459063327092817,
+        "over45": 0
+      },
+      "maxMovement": 0.0001479133980102569,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 108,
+      "time": 1.8,
+      "before": {
+        "maximum": 22.235340361086948,
+        "p95": 3.492764376197741,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 13.754142959675995,
+        "p95": 2.3542226473801904,
+        "over45": 0
+      },
+      "maxMovement": 0.00017799201742280208,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 109,
+      "time": 1.8166666666666667,
+      "before": {
+        "maximum": 53.59501443406129,
+        "p95": 3.4414299144604343,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 18.357107767631465,
+        "p95": 2.3538507969200118,
+        "over45": 0
+      },
+      "maxMovement": 0.0003025180044044129,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 110,
+      "time": 1.8333333333333333,
+      "before": {
+        "maximum": 28.737597196577493,
+        "p95": 3.4673906064225255,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 13.384653883590637,
+        "p95": 2.3369883936856164,
+        "over45": 0
+      },
+      "maxMovement": 0.000178332504073032,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 111,
+      "time": 1.85,
+      "before": {
+        "maximum": 24.225164982896246,
+        "p95": 3.2546245528803515,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 5.583223151205244,
+        "p95": 2.4051677644363627,
+        "over45": 0
+      },
+      "maxMovement": 0.00020898117137890915,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 112,
+      "time": 1.8666666666666667,
+      "before": {
+        "maximum": 16.884271747737085,
+        "p95": 3.1921360543366446,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 12.205359353229118,
+        "p95": 2.2786815183660374,
+        "over45": 0
+      },
+      "maxMovement": 0.000149259368103475,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 113,
+      "time": 1.8833333333333333,
+      "before": {
+        "maximum": 17.68809708013629,
+        "p95": 3.2955804212586077,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 9.655718735749938,
+        "p95": 2.3446580365964187,
+        "over45": 0
+      },
+      "maxMovement": 0.00015122262651765856,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 114,
+      "time": 1.9,
+      "before": {
+        "maximum": 28.763283994148747,
+        "p95": 3.725985986194805,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 18.04007349425651,
+        "p95": 2.3706142362537763,
+        "over45": 0
+      },
+      "maxMovement": 0.0002298025116965114,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 115,
+      "time": 1.9166666666666667,
+      "before": {
+        "maximum": 19.344578716400523,
+        "p95": 3.3855574027981685,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 8.47396790103518,
+        "p95": 2.3130176329551553,
+        "over45": 0
+      },
+      "maxMovement": 0.00015748574537540096,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 116,
+      "time": 1.9333333333333333,
+      "before": {
+        "maximum": 41.398887927597585,
+        "p95": 3.715797736482088,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 21.57968131214037,
+        "p95": 2.3512078257015547,
+        "over45": 0
+      },
+      "maxMovement": 0.00027219962371802464,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 117,
+      "time": 1.95,
+      "before": {
+        "maximum": 25.22272838906769,
+        "p95": 3.382854784241881,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 16.115421167715652,
+        "p95": 2.3478303911985345,
+        "over45": 0
+      },
+      "maxMovement": 0.0001959967336190758,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 118,
+      "time": 1.9666666666666666,
+      "before": {
+        "maximum": 23.039848706570208,
+        "p95": 3.3732679628677626,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 23.039848706570208,
+        "p95": 2.3551645229244578,
+        "over45": 0
+      },
+      "maxMovement": 0.00018713984528510977,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 119,
+      "time": 1.9833333333333334,
+      "before": {
+        "maximum": 27.558011281057986,
+        "p95": 3.4840114166043623,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 27.558011281057986,
+        "p95": 2.3339999582301916,
+        "over45": 0
+      },
+      "maxMovement": 0.00014708226535610356,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 120,
+      "time": 2,
+      "before": {
+        "maximum": 68.8622797831804,
+        "p95": 3.8992667312104534,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 11.648614091582495,
+        "p95": 2.3976850713922264,
+        "over45": 0
+      },
+      "maxMovement": 0.0001916546247348818,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 121,
+      "time": 2.0166666666666666,
+      "before": {
+        "maximum": 137.8600557617909,
+        "p95": 3.5954242320792567,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 5.921431426967923,
+        "p95": 2.4147433398511216,
+        "over45": 0
+      },
+      "maxMovement": 0.00021686204081210715,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 122,
+      "time": 2.033333333333333,
+      "before": {
+        "maximum": 127.7239081444112,
+        "p95": 4.332018162942374,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 13.483680277581689,
+        "p95": 2.498078263105552,
+        "over45": 0
+      },
+      "maxMovement": 0.00018676445919524437,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 123,
+      "time": 2.05,
+      "before": {
+        "maximum": 141.61083729558962,
+        "p95": 4.384647755841782,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 21.860949779539695,
+        "p95": 2.488365636077112,
+        "over45": 0
+      },
+      "maxMovement": 0.0003337476437015216,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 124,
+      "time": 2.066666666666667,
+      "before": {
+        "maximum": 132.87024513809988,
+        "p95": 4.991325155168293,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 21.694278202466798,
+        "p95": 2.714011029235217,
+        "over45": 0
+      },
+      "maxMovement": 0.0004183033290226888,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 125,
+      "time": 2.0833333333333335,
+      "before": {
+        "maximum": 122.88603867367287,
+        "p95": 4.456991675875272,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 15.531342460959763,
+        "p95": 2.7151930715176853,
+        "over45": 0
+      },
+      "maxMovement": 0.0003637912411668004,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 126,
+      "time": 2.1,
+      "before": {
+        "maximum": 142.20495591334654,
+        "p95": 4.165413851595485,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 14.0005200170436,
+        "p95": 2.773917248361063,
+        "over45": 0
+      },
+      "maxMovement": 0.0003997502621961875,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 127,
+      "time": 2.1166666666666667,
+      "before": {
+        "maximum": 48.75652357347008,
+        "p95": 4.138186271898679,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 15.71597211197794,
+        "p95": 2.7707053134435538,
+        "over45": 0
+      },
+      "maxMovement": 0.0003574115551758953,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 128,
+      "time": 2.1333333333333333,
+      "before": {
+        "maximum": 141.28382352945147,
+        "p95": 4.649785864448024,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 21.55159883994548,
+        "p95": 2.8084895933038183,
+        "over45": 0
+      },
+      "maxMovement": 0.0002941678427755096,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 129,
+      "time": 2.15,
+      "before": {
+        "maximum": 121.58609837831538,
+        "p95": 4.696262115630718,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 19.760531684515804,
+        "p95": 2.893609090645241,
+        "over45": 0
+      },
+      "maxMovement": 0.0002805554891058098,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 130,
+      "time": 2.1666666666666665,
+      "before": {
+        "maximum": 113.00450330763059,
+        "p95": 4.667577804528708,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 23.12400993983909,
+        "p95": 2.8898823947586023,
+        "over45": 0
+      },
+      "maxMovement": 0.00028760312095493963,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 131,
+      "time": 2.183333333333333,
+      "before": {
+        "maximum": 140.28638668730568,
+        "p95": 3.9773371390464787,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 19.41421195989697,
+        "p95": 2.8748177887321646,
+        "over45": 0
+      },
+      "maxMovement": 0.00027128935605192603,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 132,
+      "time": 2.2,
+      "before": {
+        "maximum": 117.74016746450566,
+        "p95": 4.51296468285678,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 19.906395373279754,
+        "p95": 2.9071295777231967,
+        "over45": 0
+      },
+      "maxMovement": 0.0002678170996519539,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 133,
+      "time": 2.216666666666667,
+      "before": {
+        "maximum": 127.51325734616614,
+        "p95": 4.693814766307126,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 24.94949629551872,
+        "p95": 2.9962828248779276,
+        "over45": 0
+      },
+      "maxMovement": 0.00024348057111713795,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 134,
+      "time": 2.2333333333333334,
+      "before": {
+        "maximum": 143.22507379766583,
+        "p95": 4.339243335572535,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 15.452720207612577,
+        "p95": 2.848601771132976,
+        "over45": 0
+      },
+      "maxMovement": 0.00025446106450381563,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 135,
+      "time": 2.25,
+      "before": {
+        "maximum": 137.3526791743373,
+        "p95": 4.639878635022329,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 19.756279240890485,
+        "p95": 2.837886733670311,
+        "over45": 0
+      },
+      "maxMovement": 0.0002574974033402407,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 136,
+      "time": 2.2666666666666666,
+      "before": {
+        "maximum": 146.69386954774748,
+        "p95": 4.763798805532205,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 15.278131702110644,
+        "p95": 3.0178814038174133,
+        "over45": 0
+      },
+      "maxMovement": 0.0004998062224195367,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 137,
+      "time": 2.283333333333333,
+      "before": {
+        "maximum": 76.57946947436558,
+        "p95": 4.53992111593981,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 22.47971496986185,
+        "p95": 2.9536641625094275,
+        "over45": 0
+      },
+      "maxMovement": 0.0002697282872751768,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 138,
+      "time": 2.3,
+      "before": {
+        "maximum": 131.20590856331896,
+        "p95": 4.771542182753029,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 22.77866509195568,
+        "p95": 2.94350802352192,
+        "over45": 0
+      },
+      "maxMovement": 0.0002805393091024557,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 139,
+      "time": 2.316666666666667,
+      "before": {
+        "maximum": 140.58599664356106,
+        "p95": 4.404956886653496,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 13.921517686205283,
+        "p95": 2.8766900624463796,
+        "over45": 0
+      },
+      "maxMovement": 0.0002642223087562895,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 140,
+      "time": 2.3333333333333335,
+      "before": {
+        "maximum": 134.43834553983697,
+        "p95": 5.821549217823732,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 20.541781873321614,
+        "p95": 3.3954769476206264,
+        "over45": 0
+      },
+      "maxMovement": 0.00034173299862571465,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 141,
+      "time": 2.35,
+      "before": {
+        "maximum": 128.6043289470947,
+        "p95": 5.976666689278236,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 24.019724884545106,
+        "p95": 3.647966855810319,
+        "over45": 0
+      },
+      "maxMovement": 0.0006617471790200332,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 142,
+      "time": 2.3666666666666667,
+      "before": {
+        "maximum": 141.38644704978694,
+        "p95": 5.449437592710646,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 27.15896072459322,
+        "p95": 3.33089887506338,
+        "over45": 0
+      },
+      "maxMovement": 0.00028738841417692775,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 143,
+      "time": 2.3833333333333333,
+      "before": {
+        "maximum": 158.71954858224808,
+        "p95": 5.2629439878063575,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 30.24949541520111,
+        "p95": 3.322247346306971,
+        "over45": 0
+      },
+      "maxMovement": 0.00030218306453037353,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 144,
+      "time": 2.4,
+      "before": {
+        "maximum": 49.39603347947743,
+        "p95": 5.694639870251963,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 31.375123268918948,
+        "p95": 3.4614887144097812,
+        "over45": 0
+      },
+      "maxMovement": 0.0003184464799475886,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 145,
+      "time": 2.4166666666666665,
+      "before": {
+        "maximum": 49.93532843472513,
+        "p95": 5.548831004877319,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 23.181917049140004,
+        "p95": 3.3986515323220727,
+        "over45": 0
+      },
+      "maxMovement": 0.0003213906615331691,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 146,
+      "time": 2.433333333333333,
+      "before": {
+        "maximum": 171.56438662912524,
+        "p95": 5.409181001960054,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 19.035819792525793,
+        "p95": 3.468242288849878,
+        "over45": 0
+      },
+      "maxMovement": 0.0003294460339592909,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 147,
+      "time": 2.45,
+      "before": {
+        "maximum": 165.6791575904124,
+        "p95": 5.130214094879003,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 22.712538609200564,
+        "p95": 3.173406916908766,
+        "over45": 0
+      },
+      "maxMovement": 0.0003276382635727232,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 148,
+      "time": 2.466666666666667,
+      "before": {
+        "maximum": 51.58349546366868,
+        "p95": 5.101813189740975,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 33.86857582347131,
+        "p95": 3.236948255769945,
+        "over45": 0
+      },
+      "maxMovement": 0.0003175778174040053,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 149,
+      "time": 2.4833333333333334,
+      "before": {
+        "maximum": 173.98976068192118,
+        "p95": 5.420904098736559,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 33.92257966819513,
+        "p95": 3.405782618211792,
+        "over45": 0
+      },
+      "maxMovement": 0.00027758358920760743,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 150,
+      "time": 2.5,
+      "before": {
+        "maximum": 174.72566697182697,
+        "p95": 5.149175807050779,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 16.431970074060846,
+        "p95": 3.1293526367572846,
+        "over45": 0
+      },
+      "maxMovement": 0.0002709921613500422,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 151,
+      "time": 2.5166666666666666,
+      "before": {
+        "maximum": 173.1107842515525,
+        "p95": 5.207925253196726,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 23.180305952655235,
+        "p95": 3.0888271821329245,
+        "over45": 0
+      },
+      "maxMovement": 0.0002787951165659081,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 152,
+      "time": 2.533333333333333,
+      "before": {
+        "maximum": 44.05925372170602,
+        "p95": 4.868522174473415,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 26.20676785096598,
+        "p95": 2.9995592641326434,
+        "over45": 0
+      },
+      "maxMovement": 0.00024615047915291775,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 153,
+      "time": 2.55,
+      "before": {
+        "maximum": 170.76322621218392,
+        "p95": 5.274540736068589,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 21.653628916319686,
+        "p95": 3.2856797603733168,
+        "over45": 0
+      },
+      "maxMovement": 0.00034200027836615024,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 154,
+      "time": 2.566666666666667,
+      "before": {
+        "maximum": 169.73018017201002,
+        "p95": 5.0037700418978135,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 20.609377654633416,
+        "p95": 3.0587618265620216,
+        "over45": 0
+      },
+      "maxMovement": 0.00026485705562581435,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 155,
+      "time": 2.5833333333333335,
+      "before": {
+        "maximum": 171.33821602182996,
+        "p95": 5.1682679117959225,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 15.503756410639676,
+        "p95": 3.0679229819452893,
+        "over45": 0
+      },
+      "maxMovement": 0.0003027965393344276,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 156,
+      "time": 2.6,
+      "before": {
+        "maximum": 166.71478074752144,
+        "p95": 5.3283852547221,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 18.996786895548812,
+        "p95": 3.0089089840671392,
+        "over45": 0
+      },
+      "maxMovement": 0.0003145518439432445,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 157,
+      "time": 2.6166666666666667,
+      "before": {
+        "maximum": 40.09321255320934,
+        "p95": 5.062389448880075,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 28.22685950206159,
+        "p95": 3.2746115172304413,
+        "over45": 0
+      },
+      "maxMovement": 0.00029078047573376806,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 158,
+      "time": 2.6333333333333333,
+      "before": {
+        "maximum": 162.9321308313317,
+        "p95": 4.894861479856886,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 19.663541937916435,
+        "p95": 3.0895042052326165,
+        "over45": 0
+      },
+      "maxMovement": 0.00032415867597024984,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 159,
+      "time": 2.65,
+      "before": {
+        "maximum": 171.79416991640335,
+        "p95": 6.020801629910881,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 30.468938921304016,
+        "p95": 3.172303618947044,
+        "over45": 0
+      },
+      "maxMovement": 0.00025648650845137226,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 160,
+      "time": 2.6666666666666665,
+      "before": {
+        "maximum": 172.37714932228033,
+        "p95": 5.519822727522021,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 28.119589635269744,
+        "p95": 3.2760841970017958,
+        "over45": 0
+      },
+      "maxMovement": 0.00026836886087527184,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 161,
+      "time": 2.683333333333333,
+      "before": {
+        "maximum": 171.50894790741935,
+        "p95": 6.606984580286975,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 27.881651021225938,
+        "p95": 3.4878834674659993,
+        "over45": 0
+      },
+      "maxMovement": 0.0002628956676784588,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 162,
+      "time": 2.7,
+      "before": {
+        "maximum": 168.97808199633053,
+        "p95": 6.450306805402316,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 26.787617162526374,
+        "p95": 3.169590119913721,
+        "over45": 0
+      },
+      "maxMovement": 0.0002486812510386491,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 163,
+      "time": 2.716666666666667,
+      "before": {
+        "maximum": 156.67370510127438,
+        "p95": 6.221716604254924,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 32.17349000731294,
+        "p95": 3.314805905652373,
+        "over45": 0
+      },
+      "maxMovement": 0.0002528412021834312,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 164,
+      "time": 2.7333333333333334,
+      "before": {
+        "maximum": 111.36886583035356,
+        "p95": 6.055959590943273,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 18.195103123055294,
+        "p95": 3.7047081843023015,
+        "over45": 0
+      },
+      "maxMovement": 0.0004955491418123295,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 165,
+      "time": 2.75,
+      "before": {
+        "maximum": 98.2560508503599,
+        "p95": 6.177205595429742,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 28.564666178933564,
+        "p95": 3.716650807082163,
+        "over45": 0
+      },
+      "maxMovement": 0.00038151491093022313,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 166,
+      "time": 2.7666666666666666,
+      "before": {
+        "maximum": 120.93267195314726,
+        "p95": 5.32721976333888,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 24.0309010460004,
+        "p95": 3.950287771656929,
+        "over45": 0
+      },
+      "maxMovement": 0.0004180473017938467,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 167,
+      "time": 2.783333333333333,
+      "before": {
+        "maximum": 147.7024234914644,
+        "p95": 5.361032391520966,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 22.241559607664787,
+        "p95": 3.9986671249595447,
+        "over45": 0
+      },
+      "maxMovement": 0.00034121517008485513,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 168,
+      "time": 2.8,
+      "before": {
+        "maximum": 112.521691757896,
+        "p95": 5.56816917098805,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 22.34973834654298,
+        "p95": 4.427492422197391,
+        "over45": 0
+      },
+      "maxMovement": 0.00036031349336710164,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 169,
+      "time": 2.816666666666667,
+      "before": {
+        "maximum": 105.20916611760333,
+        "p95": 5.727095852935266,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 23.145190276368673,
+        "p95": 4.722002295734491,
+        "over45": 0
+      },
+      "maxMovement": 0.0003958788319424829,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 170,
+      "time": 2.8333333333333335,
+      "before": {
+        "maximum": 133.1783010404275,
+        "p95": 5.231148497575061,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 23.376073069181082,
+        "p95": 4.783118952221214,
+        "over45": 0
+      },
+      "maxMovement": 0.0004588859282501369,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 171,
+      "time": 2.85,
+      "before": {
+        "maximum": 146.48781099881612,
+        "p95": 5.462319122235518,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 25.386746927311012,
+        "p95": 5.018538833358259,
+        "over45": 0
+      },
+      "maxMovement": 0.00043097148904040175,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 172,
+      "time": 2.8666666666666667,
+      "before": {
+        "maximum": 151.44884074920915,
+        "p95": 5.733364229987451,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 19.158411349746434,
+        "p95": 5.243444297228167,
+        "over45": 0
+      },
+      "maxMovement": 0.00045064225312335877,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 173,
+      "time": 2.8833333333333333,
+      "before": {
+        "maximum": 158.93799352904185,
+        "p95": 6.019040207130987,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 20.15331704722621,
+        "p95": 5.274677901100913,
+        "over45": 0
+      },
+      "maxMovement": 0.00054658150420173,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 174,
+      "time": 2.9,
+      "before": {
+        "maximum": 160.37604782742204,
+        "p95": 6.110718240621962,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 22.76965105112698,
+        "p95": 5.521598657013319,
+        "over45": 0
+      },
+      "maxMovement": 0.0004908587441731254,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 175,
+      "time": 2.9166666666666665,
+      "before": {
+        "maximum": 119.42014877738326,
+        "p95": 6.444175952915962,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 26.340352440496787,
+        "p95": 5.743345135397778,
+        "over45": 0
+      },
+      "maxMovement": 0.00043460016628248555,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 176,
+      "time": 2.933333333333333,
+      "before": {
+        "maximum": 161.74620545689913,
+        "p95": 6.425066288705288,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 23.404023205610205,
+        "p95": 5.782672128747592,
+        "over45": 0
+      },
+      "maxMovement": 0.00041947356778414523,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 177,
+      "time": 2.95,
+      "before": {
+        "maximum": 116.28739781288246,
+        "p95": 6.37033698309556,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 27.975923618601893,
+        "p95": 5.793764604943712,
+        "over45": 0
+      },
+      "maxMovement": 0.0004073362408381162,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 178,
+      "time": 2.966666666666667,
+      "before": {
+        "maximum": 165.11434244636825,
+        "p95": 6.4865751350605265,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 21.59055077901735,
+        "p95": 5.964787922709808,
+        "over45": 0
+      },
+      "maxMovement": 0.0005586559500891007,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 179,
+      "time": 2.9833333333333334,
+      "before": {
+        "maximum": 164.33991999701414,
+        "p95": 6.48550484948833,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 25.565934605110847,
+        "p95": 5.955727273332663,
+        "over45": 0
+      },
+      "maxMovement": 0.0005120715636925857,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 180,
+      "time": 3,
+      "before": {
+        "maximum": 165.46339238402635,
+        "p95": 6.397007849097637,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 22.549896208168416,
+        "p95": 5.917489377752602,
+        "over45": 0
+      },
+      "maxMovement": 0.0005948035538953174,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 181,
+      "time": 3.0166666666666666,
+      "before": {
+        "maximum": 143.0055098893088,
+        "p95": 6.549696034881484,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 24.313101290694068,
+        "p95": 5.906360420043967,
+        "over45": 0
+      },
+      "maxMovement": 0.00041652430873753194,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 182,
+      "time": 3.033333333333333,
+      "before": {
+        "maximum": 159.14885554196889,
+        "p95": 6.409636004633417,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 19.477668571437356,
+        "p95": 6.015136737940091,
+        "over45": 0
+      },
+      "maxMovement": 0.0003846760536994316,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 183,
+      "time": 3.05,
+      "before": {
+        "maximum": 160.4216584861115,
+        "p95": 6.490505925577315,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 19.03985576302399,
+        "p95": 6.320871444507314,
+        "over45": 0
+      },
+      "maxMovement": 0.000370901285553255,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 184,
+      "time": 3.066666666666667,
+      "before": {
+        "maximum": 158.6363360018464,
+        "p95": 6.631661174151713,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 18.694302984276792,
+        "p95": 6.250368304296825,
+        "over45": 0
+      },
+      "maxMovement": 0.00040911080812962416,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 185,
+      "time": 3.0833333333333335,
+      "before": {
+        "maximum": 126.32070793870682,
+        "p95": 6.745000299191676,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 20.757708374598167,
+        "p95": 6.611301751841823,
+        "over45": 0
+      },
+      "maxMovement": 0.000349666733116591,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 186,
+      "time": 3.1,
+      "before": {
+        "maximum": 151.5110459279248,
+        "p95": 6.798224640931035,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 17.60007936127955,
+        "p95": 6.58016610891891,
+        "over45": 0
+      },
+      "maxMovement": 0.0003706111900748097,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 187,
+      "time": 3.1166666666666667,
+      "before": {
+        "maximum": 162.8419417274567,
+        "p95": 6.973329417240504,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 19.0794103692641,
+        "p95": 6.538392759983264,
+        "over45": 0
+      },
+      "maxMovement": 0.0005339785064932767,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 188,
+      "time": 3.1333333333333333,
+      "before": {
+        "maximum": 147.29285187713188,
+        "p95": 7.132153813396482,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 22.658116543963324,
+        "p95": 6.718021428282026,
+        "over45": 0
+      },
+      "maxMovement": 0.0003452533064362393,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 189,
+      "time": 3.15,
+      "before": {
+        "maximum": 163.9688410876051,
+        "p95": 7.002481248432823,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 20.743099104637352,
+        "p95": 6.484465314666294,
+        "over45": 0
+      },
+      "maxMovement": 0.0006195194593964249,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 190,
+      "time": 3.1666666666666665,
+      "before": {
+        "maximum": 158.28877309024358,
+        "p95": 7.007875881375761,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 21.387796351735034,
+        "p95": 6.921890257474271,
+        "over45": 0
+      },
+      "maxMovement": 0.00037615549301060487,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 191,
+      "time": 3.183333333333333,
+      "before": {
+        "maximum": 160.8214780394761,
+        "p95": 7.024283893065177,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 20.746953924709977,
+        "p95": 7.074057574875918,
+        "over45": 0
+      },
+      "maxMovement": 0.000476011813309529,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 192,
+      "time": 3.2,
+      "before": {
+        "maximum": 159.8526807070221,
+        "p95": 7.439614146590544,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 20.13437450327634,
+        "p95": 7.088640680608811,
+        "over45": 0
+      },
+      "maxMovement": 0.0004006777327538754,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 193,
+      "time": 3.216666666666667,
+      "before": {
+        "maximum": 164.9271521695109,
+        "p95": 7.362727913917125,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 19.63283599890789,
+        "p95": 6.95655635585991,
+        "over45": 0
+      },
+      "maxMovement": 0.0006492967848927809,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 194,
+      "time": 3.2333333333333334,
+      "before": {
+        "maximum": 99.35628835158266,
+        "p95": 7.517951074580537,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 22.7043360765143,
+        "p95": 7.110881344117789,
+        "over45": 0
+      },
+      "maxMovement": 0.000822369805807565,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 195,
+      "time": 3.25,
+      "before": {
+        "maximum": 164.95237044368827,
+        "p95": 7.412811841757277,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 19.155215946250426,
+        "p95": 7.245292157367622,
+        "over45": 0
+      },
+      "maxMovement": 0.0007410272462324109,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 196,
+      "time": 3.2666666666666666,
+      "before": {
+        "maximum": 94.8894267445588,
+        "p95": 7.494085788476,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 20.373812919737986,
+        "p95": 7.2347024197707075,
+        "over45": 0
+      },
+      "maxMovement": 0.0008378633843455021,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 197,
+      "time": 3.283333333333333,
+      "before": {
+        "maximum": 111.2483734412785,
+        "p95": 7.69702901445429,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 19.915770399316482,
+        "p95": 7.55133045849341,
+        "over45": 0
+      },
+      "maxMovement": 0.0007393295604676816,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 198,
+      "time": 3.3,
+      "before": {
+        "maximum": 163.4394814143334,
+        "p95": 8.10857291963716,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 20.859746813692258,
+        "p95": 7.291554239457462,
+        "over45": 0
+      },
+      "maxMovement": 0.0009914138777986849,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 199,
+      "time": 3.316666666666667,
+      "before": {
+        "maximum": 146.9655133683304,
+        "p95": 7.550042983380158,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 18.80905321304118,
+        "p95": 7.215861579622101,
+        "over45": 0
+      },
+      "maxMovement": 0.0007351756567444625,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 200,
+      "time": 3.3333333333333335,
+      "before": {
+        "maximum": 157.75952139440813,
+        "p95": 7.638856461350518,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 18.727660936758596,
+        "p95": 7.43218270743712,
+        "over45": 0
+      },
+      "maxMovement": 0.0008568800925565071,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 201,
+      "time": 3.35,
+      "before": {
+        "maximum": 165.39338030752265,
+        "p95": 7.967706545428911,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 22.43476432951333,
+        "p95": 7.49875125084251,
+        "over45": 0
+      },
+      "maxMovement": 0.0007010194684759752,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 202,
+      "time": 3.3666666666666667,
+      "before": {
+        "maximum": 164.582621524228,
+        "p95": 8.13257951964319,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 34.45636798589494,
+        "p95": 7.734450815691232,
+        "over45": 0
+      },
+      "maxMovement": 0.0006862558052767633,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 203,
+      "time": 3.3833333333333333,
+      "before": {
+        "maximum": 164.13163632211254,
+        "p95": 7.9136839346875725,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 22.421299438435952,
+        "p95": 7.434781914373815,
+        "over45": 0
+      },
+      "maxMovement": 0.0004669109087020535,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 204,
+      "time": 3.4,
+      "before": {
+        "maximum": 148.09666332494868,
+        "p95": 7.890977890346992,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 22.2863108589092,
+        "p95": 7.7406550190559,
+        "over45": 0
+      },
+      "maxMovement": 0.0004430137658569622,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 205,
+      "time": 3.4166666666666665,
+      "before": {
+        "maximum": 159.47467633984493,
+        "p95": 8.22959460141659,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 33.17500053281716,
+        "p95": 8.094084239049646,
+        "over45": 0
+      },
+      "maxMovement": 0.0006450064137692448,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 206,
+      "time": 3.433333333333333,
+      "before": {
+        "maximum": 152.14620097655418,
+        "p95": 8.043203411241102,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 29.10929351614028,
+        "p95": 7.9610049883597425,
+        "over45": 0
+      },
+      "maxMovement": 0.0004268572544134953,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 207,
+      "time": 3.45,
+      "before": {
+        "maximum": 146.78912900143513,
+        "p95": 8.460706511962597,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 31.753892092573658,
+        "p95": 7.879560662142049,
+        "over45": 0
+      },
+      "maxMovement": 0.0004554428294262882,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 208,
+      "time": 3.466666666666667,
+      "before": {
+        "maximum": 164.05125460729997,
+        "p95": 8.081903106234062,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 29.756709072688817,
+        "p95": 7.712175830404347,
+        "over45": 0
+      },
+      "maxMovement": 0.0006600148499603646,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 209,
+      "time": 3.4833333333333334,
+      "before": {
+        "maximum": 157.09327126207668,
+        "p95": 7.711839577374726,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 36.38777663227264,
+        "p95": 7.652277066332729,
+        "over45": 0
+      },
+      "maxMovement": 0.0004378801014701979,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 210,
+      "time": 3.5,
+      "before": {
+        "maximum": 142.87061829292938,
+        "p95": 7.673967306241646,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 38.506002987036496,
+        "p95": 7.297995990779545,
+        "over45": 0
+      },
+      "maxMovement": 0.0004954636119502156,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 211,
+      "time": 3.5166666666666666,
+      "before": {
+        "maximum": 145.4960852018456,
+        "p95": 7.883402604486866,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 35.35952990832643,
+        "p95": 7.393356724530743,
+        "over45": 0
+      },
+      "maxMovement": 0.0004617490869359578,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 212,
+      "time": 3.533333333333333,
+      "before": {
+        "maximum": 153.7562512944729,
+        "p95": 7.582364988813175,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 34.375545905324664,
+        "p95": 7.238184964959503,
+        "over45": 0
+      },
+      "maxMovement": 0.0005583437140852909,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 213,
+      "time": 3.55,
+      "before": {
+        "maximum": 158.42757343963922,
+        "p95": 7.707628696559249,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 27.906172902134855,
+        "p95": 7.256203729450287,
+        "over45": 0
+      },
+      "maxMovement": 0.0005602679499129458,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 214,
+      "time": 3.566666666666667,
+      "before": {
+        "maximum": 157.54197185090374,
+        "p95": 7.60122415370719,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 34.232726453267475,
+        "p95": 7.1487708227217075,
+        "over45": 0
+      },
+      "maxMovement": 0.0005640408341519941,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 215,
+      "time": 3.5833333333333335,
+      "before": {
+        "maximum": 159.19634145107122,
+        "p95": 7.560197788703194,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 32.304061956254365,
+        "p95": 7.124554826007497,
+        "over45": 0
+      },
+      "maxMovement": 0.0006210748552885683,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 216,
+      "time": 3.6,
+      "before": {
+        "maximum": 78.65098545625172,
+        "p95": 7.620840560518028,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 29.033489431329023,
+        "p95": 6.93578481563562,
+        "over45": 0
+      },
+      "maxMovement": 0.0005944291327165612,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 217,
+      "time": 3.6166666666666667,
+      "before": {
+        "maximum": 159.18761756578243,
+        "p95": 7.464191505653183,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 28.089160346000508,
+        "p95": 7.137690753324558,
+        "over45": 0
+      },
+      "maxMovement": 0.000660593627508705,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 218,
+      "time": 3.6333333333333333,
+      "before": {
+        "maximum": 152.74952057547404,
+        "p95": 7.951060497505567,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 38.163591214459466,
+        "p95": 6.907703313745774,
+        "over45": 0
+      },
+      "maxMovement": 0.0006680711523995275,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 219,
+      "time": 3.65,
+      "before": {
+        "maximum": 146.25683920509377,
+        "p95": 7.75031263047495,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 35.70314069717463,
+        "p95": 7.1207351916719315,
+        "over45": 0
+      },
+      "maxMovement": 0.0006142445017520223,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 220,
+      "time": 3.6666666666666665,
+      "before": {
+        "maximum": 100.25695105510937,
+        "p95": 7.863596267958496,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 28.064520184418146,
+        "p95": 7.05800654809586,
+        "over45": 0
+      },
+      "maxMovement": 0.0007094739551921236,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 221,
+      "time": 3.683333333333333,
+      "before": {
+        "maximum": 157.0201937246677,
+        "p95": 8.205742640590751,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 31.489636916505344,
+        "p95": 7.476567848860632,
+        "over45": 0
+      },
+      "maxMovement": 0.0008345299350718589,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 222,
+      "time": 3.7,
+      "before": {
+        "maximum": 143.4622414392425,
+        "p95": 8.244591510283945,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 35.70033617711994,
+        "p95": 7.389950794672415,
+        "over45": 0
+      },
+      "maxMovement": 0.0008259909375069551,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 223,
+      "time": 3.716666666666667,
+      "before": {
+        "maximum": 108.80712205906038,
+        "p95": 8.288953264235413,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 27.62239863475933,
+        "p95": 7.601823023934087,
+        "over45": 0
+      },
+      "maxMovement": 0.0010826519028917353,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 224,
+      "time": 3.7333333333333334,
+      "before": {
+        "maximum": 101.06697707102451,
+        "p95": 8.484844424381972,
+        "over45": 7
+      },
+      "after": {
+        "maximum": 28.767566592938643,
+        "p95": 7.116353635148922,
+        "over45": 0
+      },
+      "maxMovement": 0.0008639302262857199,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 225,
+      "time": 3.75,
+      "before": {
+        "maximum": 161.74911279995592,
+        "p95": 8.814801093938064,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 34.795601081923046,
+        "p95": 7.443626874027174,
+        "over45": 0
+      },
+      "maxMovement": 0.0009580648620330693,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 226,
+      "time": 3.7666666666666666,
+      "before": {
+        "maximum": 150.87950975184123,
+        "p95": 8.321255120922922,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 39.00410826495177,
+        "p95": 7.433037093485853,
+        "over45": 0
+      },
+      "maxMovement": 0.001067012298142141,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 227,
+      "time": 3.783333333333333,
+      "before": {
+        "maximum": 155.67028342097257,
+        "p95": 8.04712897781397,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 27.86712541865065,
+        "p95": 7.36568165301909,
+        "over45": 0
+      },
+      "maxMovement": 0.0008826595013180039,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 228,
+      "time": 3.8,
+      "before": {
+        "maximum": 154.49479275632223,
+        "p95": 8.101845373211388,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 29.8135061066023,
+        "p95": 7.384830757984275,
+        "over45": 0
+      },
+      "maxMovement": 0.0008796635034354995,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 229,
+      "time": 3.816666666666667,
+      "before": {
+        "maximum": 151.63321513592138,
+        "p95": 7.94948437073031,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 34.25369275797165,
+        "p95": 7.249756893902441,
+        "over45": 0
+      },
+      "maxMovement": 0.0008297382249919885,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 230,
+      "time": 3.8333333333333335,
+      "before": {
+        "maximum": 130.47503471032297,
+        "p95": 7.928835430034812,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 29.533336804177512,
+        "p95": 7.448140592358019,
+        "over45": 0
+      },
+      "maxMovement": 0.0007488723160200213,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 231,
+      "time": 3.85,
+      "before": {
+        "maximum": 147.99617540100542,
+        "p95": 8.123504620859542,
+        "over45": 7
+      },
+      "after": {
+        "maximum": 37.971401519142965,
+        "p95": 7.420947810805225,
+        "over45": 0
+      },
+      "maxMovement": 0.0008698326316160398,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 232,
+      "time": 3.8666666666666667,
+      "before": {
+        "maximum": 115.12348880441029,
+        "p95": 8.196615145266756,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 33.17265513790825,
+        "p95": 7.5650291425664395,
+        "over45": 0
+      },
+      "maxMovement": 0.0007725741094474381,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 233,
+      "time": 3.8833333333333333,
+      "before": {
+        "maximum": 117.71534107447765,
+        "p95": 8.725842784837408,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 36.85461380971932,
+        "p95": 7.913710811709767,
+        "over45": 0
+      },
+      "maxMovement": 0.0008710971120855312,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 234,
+      "time": 3.9,
+      "before": {
+        "maximum": 132.7745627466397,
+        "p95": 8.042313540383773,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 35.69096655883331,
+        "p95": 7.711402477077642,
+        "over45": 0
+      },
+      "maxMovement": 0.00074605226509344,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 235,
+      "time": 3.9166666666666665,
+      "before": {
+        "maximum": 101.60109734146663,
+        "p95": 8.012520614313436,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 31.445367384642104,
+        "p95": 7.792974200236915,
+        "over45": 0
+      },
+      "maxMovement": 0.0008178624072225466,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 236,
+      "time": 3.933333333333333,
+      "before": {
+        "maximum": 127.11866914162151,
+        "p95": 8.3090690720474,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 37.54629237724716,
+        "p95": 7.655846563563891,
+        "over45": 0
+      },
+      "maxMovement": 0.000786741539465371,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 237,
+      "time": 3.95,
+      "before": {
+        "maximum": 141.97567969710747,
+        "p95": 8.14496446587902,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 36.710076839178846,
+        "p95": 7.6933634832123134,
+        "over45": 0
+      },
+      "maxMovement": 0.0007875145167187899,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 238,
+      "time": 3.966666666666667,
+      "before": {
+        "maximum": 151.79983348932657,
+        "p95": 8.233139315597311,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 29.138892170472904,
+        "p95": 7.684721264205641,
+        "over45": 0
+      },
+      "maxMovement": 0.0007749298446629812,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 239,
+      "time": 3.9833333333333334,
+      "before": {
+        "maximum": 153.4538079357566,
+        "p95": 8.658931098848202,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 37.091457710013785,
+        "p95": 7.634267131088836,
+        "over45": 0
+      },
+      "maxMovement": 0.0008117611761580873,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 240,
+      "time": 4,
+      "before": {
+        "maximum": 141.47113967389348,
+        "p95": 8.459050745698873,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 36.34793900979927,
+        "p95": 7.829813174735463,
+        "over45": 0
+      },
+      "maxMovement": 0.0007315830557749761,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 241,
+      "time": 4.016666666666667,
+      "before": {
+        "maximum": 102.444764918929,
+        "p95": 8.441141358582334,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 37.25093385868426,
+        "p95": 7.76919676421048,
+        "over45": 0
+      },
+      "maxMovement": 0.0007875075637213101,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 242,
+      "time": 4.033333333333333,
+      "before": {
+        "maximum": 148.78790828493723,
+        "p95": 8.452545197896194,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 31.920808131263097,
+        "p95": 7.751044374106679,
+        "over45": 0
+      },
+      "maxMovement": 0.0007787859339740594,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 243,
+      "time": 4.05,
+      "before": {
+        "maximum": 154.26535891429782,
+        "p95": 8.31347531876966,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 27.84178158912588,
+        "p95": 7.694773450924459,
+        "over45": 0
+      },
+      "maxMovement": 0.0008556799832906153,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 244,
+      "time": 4.066666666666666,
+      "before": {
+        "maximum": 148.407843111284,
+        "p95": 8.124783406999809,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 34.62035355040707,
+        "p95": 7.744356081823238,
+        "over45": 0
+      },
+      "maxMovement": 0.0007249719503815347,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 245,
+      "time": 4.083333333333333,
+      "before": {
+        "maximum": 138.0387732938749,
+        "p95": 8.06974846953719,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 27.666395982202616,
+        "p95": 7.823962791117777,
+        "over45": 0
+      },
+      "maxMovement": 0.0007961702592016338,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 246,
+      "time": 4.1,
+      "before": {
+        "maximum": 131.75328153131971,
+        "p95": 8.017016288856952,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 31.3152876007724,
+        "p95": 7.651531846214889,
+        "over45": 0
+      },
+      "maxMovement": 0.0008241268593161037,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 247,
+      "time": 4.116666666666666,
+      "before": {
+        "maximum": 132.23160145586573,
+        "p95": 8.01550588989225,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 31.411041857929632,
+        "p95": 7.649503437874098,
+        "over45": 0
+      },
+      "maxMovement": 0.0008229326032624078,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 248,
+      "time": 4.133333333333334,
+      "before": {
+        "maximum": 139.07430528815348,
+        "p95": 8.097154697332678,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 34.13819825999254,
+        "p95": 7.912028239277484,
+        "over45": 0
+      },
+      "maxMovement": 0.0008285485685208151,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 249,
+      "time": 4.15,
+      "before": {
+        "maximum": 141.68190823959853,
+        "p95": 8.077550515470591,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 31.478853299773903,
+        "p95": 7.731913693004963,
+        "over45": 0
+      },
+      "maxMovement": 0.000820302033301566,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 250,
+      "time": 4.166666666666667,
+      "before": {
+        "maximum": 139.40539079975076,
+        "p95": 8.085745450026613,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 30.044265139579302,
+        "p95": 7.810807311412483,
+        "over45": 0
+      },
+      "maxMovement": 0.0008051235758303291,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 251,
+      "time": 4.183333333333334,
+      "before": {
+        "maximum": 139.6515916606158,
+        "p95": 8.022905766617368,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 29.80070524102452,
+        "p95": 7.8085162468634595,
+        "over45": 0
+      },
+      "maxMovement": 0.0008136753747609854,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 252,
+      "time": 4.2,
+      "before": {
+        "maximum": 141.77012481702502,
+        "p95": 8.0621480234899,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 31.267547476730538,
+        "p95": 7.92809608695685,
+        "over45": 0
+      },
+      "maxMovement": 0.0007983116116243915,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 253,
+      "time": 4.216666666666667,
+      "before": {
+        "maximum": 142.59753171374626,
+        "p95": 8.032075918026175,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 33.36544403385092,
+        "p95": 7.828310107389126,
+        "over45": 0
+      },
+      "maxMovement": 0.0007890540004668876,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 254,
+      "time": 4.233333333333333,
+      "before": {
+        "maximum": 144.44202921819195,
+        "p95": 8.052882683875398,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 32.08999295915,
+        "p95": 7.641401904223571,
+        "over45": 0
+      },
+      "maxMovement": 0.0007797340693706885,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 255,
+      "time": 4.25,
+      "before": {
+        "maximum": 145.40780684685313,
+        "p95": 8.10642303111409,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 35.137982196366494,
+        "p95": 7.728329172366942,
+        "over45": 0
+      },
+      "maxMovement": 0.0007708018889710951,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 256,
+      "time": 4.266666666666667,
+      "before": {
+        "maximum": 146.70593537394532,
+        "p95": 7.993937429403079,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 35.04990397900484,
+        "p95": 7.644264879482708,
+        "over45": 0
+      },
+      "maxMovement": 0.0007620758868304965,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 257,
+      "time": 4.283333333333333,
+      "before": {
+        "maximum": 148.0672803062508,
+        "p95": 8.017755705735672,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 36.367610487521105,
+        "p95": 7.645235743941049,
+        "over45": 0
+      },
+      "maxMovement": 0.0007500907035265264,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 258,
+      "time": 4.3,
+      "before": {
+        "maximum": 149.26068182791278,
+        "p95": 8.186312598938445,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 28.03698676626614,
+        "p95": 7.626641555081226,
+        "over45": 0
+      },
+      "maxMovement": 0.0007411294885448342,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 259,
+      "time": 4.316666666666666,
+      "before": {
+        "maximum": 123.07247980410948,
+        "p95": 8.6234334110235,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 32.180849264353405,
+        "p95": 7.621202516437338,
+        "over45": 0
+      },
+      "maxMovement": 0.0009403877988097269,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 260,
+      "time": 4.333333333333333,
+      "before": {
+        "maximum": 125.15579130868694,
+        "p95": 8.616212478944032,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 32.23349129009346,
+        "p95": 7.31658640485422,
+        "over45": 0
+      },
+      "maxMovement": 0.0009339663572889016,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 261,
+      "time": 4.35,
+      "before": {
+        "maximum": 121.0668971768484,
+        "p95": 8.626982493971497,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 34.689436528999856,
+        "p95": 7.560369515962965,
+        "over45": 0
+      },
+      "maxMovement": 0.0009302773677606162,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 262,
+      "time": 4.366666666666666,
+      "before": {
+        "maximum": 124.41564156934848,
+        "p95": 8.624570014598739,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 32.244854332157814,
+        "p95": 7.320772678035308,
+        "over45": 0
+      },
+      "maxMovement": 0.0009349555318290575,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 263,
+      "time": 4.383333333333334,
+      "before": {
+        "maximum": 129.75966941275604,
+        "p95": 8.221617792684834,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 32.194219374443385,
+        "p95": 7.237618193237803,
+        "over45": 0
+      },
+      "maxMovement": 0.0009411704494782748,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 264,
+      "time": 4.4,
+      "before": {
+        "maximum": 123.2887077413802,
+        "p95": 8.617035040079998,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 32.23642854925731,
+        "p95": 7.564258184194356,
+        "over45": 0
+      },
+      "maxMovement": 0.0009363493351293863,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 265,
+      "time": 4.416666666666667,
+      "before": {
+        "maximum": 149.4722946422647,
+        "p95": 8.20351661502291,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 30.565714557441026,
+        "p95": 7.851258447957055,
+        "over45": 0
+      },
+      "maxMovement": 0.000734029478939569,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 266,
+      "time": 4.433333333333334,
+      "before": {
+        "maximum": 146.0662243305046,
+        "p95": 7.985287678137924,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 36.447137353084685,
+        "p95": 7.547054288458398,
+        "over45": 0
+      },
+      "maxMovement": 0.0007412899888936998,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 267,
+      "time": 4.45,
+      "before": {
+        "maximum": 148.77169155044257,
+        "p95": 8.166308100333923,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 37.39657918634256,
+        "p95": 7.875108038670527,
+        "over45": 0
+      },
+      "maxMovement": 0.0007521976731246305,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 268,
+      "time": 4.466666666666667,
+      "before": {
+        "maximum": 146.99599646633098,
+        "p95": 8.002072318539998,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 42.38417983815504,
+        "p95": 7.656998522292151,
+        "over45": 0
+      },
+      "maxMovement": 0.0007565557785670166,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 269,
+      "time": 4.483333333333333,
+      "before": {
+        "maximum": 148.27984460384133,
+        "p95": 8.20142244279434,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 37.9860167759792,
+        "p95": 7.996499043609602,
+        "over45": 0
+      },
+      "maxMovement": 0.0007564179956692047,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 270,
+      "time": 4.5,
+      "before": {
+        "maximum": 147.5566101714465,
+        "p95": 8.058578047338177,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 36.50084763896258,
+        "p95": 7.853971156742298,
+        "over45": 0
+      },
+      "maxMovement": 0.000750010067681521,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 271,
+      "time": 4.516666666666667,
+      "before": {
+        "maximum": 148.52410450050192,
+        "p95": 8.127542604382585,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 36.44176573100967,
+        "p95": 7.649069424323278,
+        "over45": 0
+      },
+      "maxMovement": 0.0007530330041367246,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 272,
+      "time": 4.533333333333333,
+      "before": {
+        "maximum": 148.31729037202544,
+        "p95": 8.06338131046341,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 30.7352019179463,
+        "p95": 7.911460432477981,
+        "over45": 0
+      },
+      "maxMovement": 0.0007658380214011466,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 273,
+      "time": 4.55,
+      "before": {
+        "maximum": 145.83200574148816,
+        "p95": 8.067556286653396,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 29.878731902682507,
+        "p95": 7.94748075331522,
+        "over45": 0
+      },
+      "maxMovement": 0.0007736517186067116,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 274,
+      "time": 4.566666666666666,
+      "before": {
+        "maximum": 147.72492324576493,
+        "p95": 8.059373053112122,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 30.144453779119374,
+        "p95": 7.8189561651442325,
+        "over45": 0
+      },
+      "maxMovement": 0.0007725012571842154,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 275,
+      "time": 4.583333333333333,
+      "before": {
+        "maximum": 147.29710197314563,
+        "p95": 8.051280032576152,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 31.46252063799956,
+        "p95": 7.827118901451107,
+        "over45": 0
+      },
+      "maxMovement": 0.0007832547402775411,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 276,
+      "time": 4.6,
+      "before": {
+        "maximum": 144.07497745653694,
+        "p95": 7.9737457411015145,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 31.037901040046094,
+        "p95": 7.654401152026401,
+        "over45": 0
+      },
+      "maxMovement": 0.0007911720250526239,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 277,
+      "time": 4.616666666666666,
+      "before": {
+        "maximum": 142.91612739480732,
+        "p95": 8.132186188811414,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 28.30796289091654,
+        "p95": 7.8060003659694495,
+        "over45": 0
+      },
+      "maxMovement": 0.0008039666735619839,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 278,
+      "time": 4.633333333333334,
+      "before": {
+        "maximum": 135.6065399567103,
+        "p95": 8.138072872953156,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 30.175528147785634,
+        "p95": 7.829380310808719,
+        "over45": 0
+      },
+      "maxMovement": 0.0008084765028962626,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 279,
+      "time": 4.65,
+      "before": {
+        "maximum": 131.75328153131971,
+        "p95": 8.017016288856952,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 31.3152876007724,
+        "p95": 7.651531846214889,
+        "over45": 0
+      },
+      "maxMovement": 0.0008241268593161037,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 280,
+      "time": 4.666666666666667,
+      "before": {
+        "maximum": 143.08529483396114,
+        "p95": 8.332276612467188,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 27.839656667479577,
+        "p95": 7.553103225641008,
+        "over45": 0
+      },
+      "maxMovement": 0.0008443153889884105,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 281,
+      "time": 4.683333333333334,
+      "before": {
+        "maximum": 154.02416225842634,
+        "p95": 8.17624557687957,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 32.26349434877113,
+        "p95": 7.862131671885157,
+        "over45": 0
+      },
+      "maxMovement": 0.0007889310767774841,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 282,
+      "time": 4.7,
+      "before": {
+        "maximum": 147.43063116086225,
+        "p95": 8.057268295282709,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 28.832579266524593,
+        "p95": 7.668149538272442,
+        "over45": 0
+      },
+      "maxMovement": 0.0008207923579683436,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 283,
+      "time": 4.716666666666667,
+      "before": {
+        "maximum": 142.15406698703458,
+        "p95": 8.072101389010804,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 28.027458699350117,
+        "p95": 7.5669506853286,
+        "over45": 0
+      },
+      "maxMovement": 0.0007576726956407368,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 284,
+      "time": 4.733333333333333,
+      "before": {
+        "maximum": 148.1578210796228,
+        "p95": 8.233847326828576,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 34.60437574541445,
+        "p95": 7.378938335088096,
+        "over45": 0
+      },
+      "maxMovement": 0.0008151103171190729,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 285,
+      "time": 4.75,
+      "before": {
+        "maximum": 157.76936753389984,
+        "p95": 8.102434655241689,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 39.97042273917445,
+        "p95": 7.677650844040544,
+        "over45": 0
+      },
+      "maxMovement": 0.0008216256800573645,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 286,
+      "time": 4.766666666666667,
+      "before": {
+        "maximum": 99.0834987701392,
+        "p95": 8.063169360125062,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 30.152499810207278,
+        "p95": 7.524412169549347,
+        "over45": 0
+      },
+      "maxMovement": 0.0008784868547670646,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 287,
+      "time": 4.783333333333333,
+      "before": {
+        "maximum": 157.07040667566653,
+        "p95": 8.500542576970448,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 30.13463570530453,
+        "p95": 7.67419211487926,
+        "over45": 0
+      },
+      "maxMovement": 0.0008936533219726564,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 288,
+      "time": 4.8,
+      "before": {
+        "maximum": 156.66726196455812,
+        "p95": 8.157154649975078,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 30.63366230814764,
+        "p95": 7.905165934290358,
+        "over45": 0
+      },
+      "maxMovement": 0.0007607294398396665,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 289,
+      "time": 4.816666666666666,
+      "before": {
+        "maximum": 137.90010604422366,
+        "p95": 8.738305858990907,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 37.59035856102912,
+        "p95": 8.419618620032754,
+        "over45": 0
+      },
+      "maxMovement": 0.0006587947590298412,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 290,
+      "time": 4.833333333333333,
+      "before": {
+        "maximum": 116.63808572776082,
+        "p95": 8.899342157242936,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 27.72866945385149,
+        "p95": 8.777468472630238,
+        "over45": 0
+      },
+      "maxMovement": 0.0007395003895070848,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 291,
+      "time": 4.85,
+      "before": {
+        "maximum": 103.74735725802651,
+        "p95": 8.483492386005342,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 36.05292954694352,
+        "p95": 7.72790635347281,
+        "over45": 0
+      },
+      "maxMovement": 0.0007458205408727051,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 292,
+      "time": 4.866666666666666,
+      "before": {
+        "maximum": 155.72197366194888,
+        "p95": 8.173939449330344,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 41.83429437074889,
+        "p95": 7.647997937865441,
+        "over45": 0
+      },
+      "maxMovement": 0.0006625374591840005,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 293,
+      "time": 4.883333333333334,
+      "before": {
+        "maximum": 143.88833019913088,
+        "p95": 7.893257466231365,
+        "over45": 7
+      },
+      "after": {
+        "maximum": 30.734254626884983,
+        "p95": 6.94398637439518,
+        "over45": 0
+      },
+      "maxMovement": 0.0014636766829115042,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 294,
+      "time": 4.9,
+      "before": {
+        "maximum": 138.84430982581577,
+        "p95": 7.683020906287145,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 31.335334835345645,
+        "p95": 6.9952395189867405,
+        "over45": 0
+      },
+      "maxMovement": 0.0007044575155178397,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 295,
+      "time": 4.916666666666667,
+      "before": {
+        "maximum": 142.9669738042494,
+        "p95": 7.439050286956903,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 34.662168820771946,
+        "p95": 6.763922445060662,
+        "over45": 0
+      },
+      "maxMovement": 0.0006670183022636011,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 296,
+      "time": 4.933333333333334,
+      "before": {
+        "maximum": 146.3832044804162,
+        "p95": 7.591624112049473,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 28.64666093252066,
+        "p95": 6.825190552156225,
+        "over45": 0
+      },
+      "maxMovement": 0.0006092284925643943,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 297,
+      "time": 4.95,
+      "before": {
+        "maximum": 156.52293966741004,
+        "p95": 7.893897678924357,
+        "over45": 7
+      },
+      "after": {
+        "maximum": 28.94991322027586,
+        "p95": 6.7750560991699285,
+        "over45": 0
+      },
+      "maxMovement": 0.0008485102080277138,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 298,
+      "time": 4.966666666666667,
+      "before": {
+        "maximum": 142.34305604271748,
+        "p95": 7.506096659558123,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 22.599150658204405,
+        "p95": 7.0883987239646045,
+        "over45": 0
+      },
+      "maxMovement": 0.000846844575643094,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 299,
+      "time": 4.983333333333333,
+      "before": {
+        "maximum": 138.93072282330786,
+        "p95": 7.102459575314887,
+        "over45": 7
+      },
+      "after": {
+        "maximum": 33.90972651019129,
+        "p95": 6.876126851752342,
+        "over45": 0
+      },
+      "maxMovement": 0.0019057809590383695,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 300,
+      "time": 5,
+      "before": {
+        "maximum": 149.8629670620343,
+        "p95": 6.839623829697188,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 34.29984748071563,
+        "p95": 6.711549370931238,
+        "over45": 0
+      },
+      "maxMovement": 0.0006448079016958877,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 301,
+      "time": 5.016666666666667,
+      "before": {
+        "maximum": 139.27245393119128,
+        "p95": 7.109274149691927,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 22.04572493594992,
+        "p95": 6.618978482754566,
+        "over45": 0
+      },
+      "maxMovement": 0.0006190779269986284,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 302,
+      "time": 5.033333333333333,
+      "before": {
+        "maximum": 130.73543298354772,
+        "p95": 6.882446289469243,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 23.86795065822224,
+        "p95": 6.302431206506829,
+        "over45": 0
+      },
+      "maxMovement": 0.0008047535033325348,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 303,
+      "time": 5.05,
+      "before": {
+        "maximum": 154.91266716437661,
+        "p95": 6.137385030641748,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 28.801594563788388,
+        "p95": 6.280510407474933,
+        "over45": 0
+      },
+      "maxMovement": 0.0005970344981577522,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 304,
+      "time": 5.066666666666666,
+      "before": {
+        "maximum": 146.97277713759948,
+        "p95": 6.011470420504518,
+        "over45": 6
+      },
+      "after": {
+        "maximum": 22.30171597740934,
+        "p95": 5.500228071863896,
+        "over45": 0
+      },
+      "maxMovement": 0.002042513885056973,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 305,
+      "time": 5.083333333333333,
+      "before": {
+        "maximum": 156.66275684693895,
+        "p95": 5.982461005114191,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 34.51113210117299,
+        "p95": 5.196425444722145,
+        "over45": 0
+      },
+      "maxMovement": 0.0006269830778840361,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 306,
+      "time": 5.1,
+      "before": {
+        "maximum": 155.1333303909511,
+        "p95": 5.4721876779516885,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 18.84149681329781,
+        "p95": 4.896890114697407,
+        "over45": 0
+      },
+      "maxMovement": 0.000526125305943592,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 307,
+      "time": 5.116666666666666,
+      "before": {
+        "maximum": 118.68591302062678,
+        "p95": 5.44596507311969,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 25.621016771468224,
+        "p95": 4.947684144752744,
+        "over45": 0
+      },
+      "maxMovement": 0.0005464111551168556,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 308,
+      "time": 5.133333333333334,
+      "before": {
+        "maximum": 91.91321852889111,
+        "p95": 5.850473786585095,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 24.79045755374113,
+        "p95": 4.872279485806163,
+        "over45": 0
+      },
+      "maxMovement": 0.0004978373665992988,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 309,
+      "time": 5.15,
+      "before": {
+        "maximum": 148.98357870815008,
+        "p95": 5.694363015401895,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 23.512112823406078,
+        "p95": 4.8834038010194565,
+        "over45": 0
+      },
+      "maxMovement": 0.0005205912085728571,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 310,
+      "time": 5.166666666666667,
+      "before": {
+        "maximum": 144.46751121386632,
+        "p95": 5.632249685470421,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 20.31700288964234,
+        "p95": 5.042215866735687,
+        "over45": 0
+      },
+      "maxMovement": 0.000495033155950524,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 311,
+      "time": 5.183333333333334,
+      "before": {
+        "maximum": 149.57759129750394,
+        "p95": 5.429618704186964,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 25.086579016414277,
+        "p95": 4.962299729185482,
+        "over45": 0
+      },
+      "maxMovement": 0.0005053631404606455,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 312,
+      "time": 5.2,
+      "before": {
+        "maximum": 138.7071353113952,
+        "p95": 5.713865842997876,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 29.723406100955483,
+        "p95": 4.69689891878749,
+        "over45": 0
+      },
+      "maxMovement": 0.000446157293986566,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 313,
+      "time": 5.216666666666667,
+      "before": {
+        "maximum": 154.21077700891504,
+        "p95": 5.871370866244424,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 28.705368031534448,
+        "p95": 4.139217643118919,
+        "over45": 0
+      },
+      "maxMovement": 0.0004877284200359821,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 314,
+      "time": 5.233333333333333,
+      "before": {
+        "maximum": 119.30870776333227,
+        "p95": 5.472218784319652,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 22.83451079609322,
+        "p95": 4.139744214310874,
+        "over45": 0
+      },
+      "maxMovement": 0.00048131790515566444,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 315,
+      "time": 5.25,
+      "before": {
+        "maximum": 75.10276847562359,
+        "p95": 5.260992088998476,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 19.970131656337774,
+        "p95": 3.9772195953041325,
+        "over45": 0
+      },
+      "maxMovement": 0.0014013149624988832,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 316,
+      "time": 5.266666666666667,
+      "before": {
+        "maximum": 143.41359281124343,
+        "p95": 5.341745736347479,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 19.84279079625082,
+        "p95": 3.6954685213780927,
+        "over45": 0
+      },
+      "maxMovement": 0.0003948288242657803,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 317,
+      "time": 5.283333333333333,
+      "before": {
+        "maximum": 59.104947867828116,
+        "p95": 4.5747591655171265,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 19.582040998982777,
+        "p95": 3.1945036026147275,
+        "over45": 0
+      },
+      "maxMovement": 0.0003713075914733574,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 318,
+      "time": 5.3,
+      "before": {
+        "maximum": 142.3856403369109,
+        "p95": 4.551011755911004,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 11.819736969551965,
+        "p95": 3.111910494617183,
+        "over45": 0
+      },
+      "maxMovement": 0.00032119108662428036,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 319,
+      "time": 5.316666666666666,
+      "before": {
+        "maximum": 71.29172980829397,
+        "p95": 5.312811920940204,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 21.83699372045095,
+        "p95": 3.729208246320193,
+        "over45": 0
+      },
+      "maxMovement": 0.00044491311546925315,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 320,
+      "time": 5.333333333333333,
+      "before": {
+        "maximum": 132.10468618266742,
+        "p95": 4.488878624531978,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 31.33597037285463,
+        "p95": 3.1159030356096458,
+        "over45": 0
+      },
+      "maxMovement": 0.0003063821437496742,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 321,
+      "time": 5.35,
+      "before": {
+        "maximum": 95.87813419600259,
+        "p95": 4.435823847047463,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 17.03032154061188,
+        "p95": 3.7664581494058065,
+        "over45": 0
+      },
+      "maxMovement": 0.0013845737771803692,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 322,
+      "time": 5.366666666666666,
+      "before": {
+        "maximum": 120.18178836532599,
+        "p95": 4.511292955411854,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 21.411772775107465,
+        "p95": 4.03511219543345,
+        "over45": 0
+      },
+      "maxMovement": 0.0015262424655009626,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 323,
+      "time": 5.383333333333334,
+      "before": {
+        "maximum": 130.3175203172634,
+        "p95": 4.729630372526757,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 20.78937279271206,
+        "p95": 3.8744590457914305,
+        "over45": 0
+      },
+      "maxMovement": 0.0008656289250336642,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 324,
+      "time": 5.4,
+      "before": {
+        "maximum": 121.13266446807394,
+        "p95": 5.093677627097453,
+        "over45": 3
+      },
+      "after": {
+        "maximum": 22.201767978772967,
+        "p95": 3.897467964994816,
+        "over45": 0
+      },
+      "maxMovement": 0.0008977543621175165,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 325,
+      "time": 5.416666666666667,
+      "before": {
+        "maximum": 112.66211216251382,
+        "p95": 4.635442943598359,
+        "over45": 4
+      },
+      "after": {
+        "maximum": 27.44679775011699,
+        "p95": 3.3682508510835585,
+        "over45": 0
+      },
+      "maxMovement": 0.0008979474569220314,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 326,
+      "time": 5.433333333333334,
+      "before": {
+        "maximum": 84.93374061664711,
+        "p95": 4.383110396525409,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 6.234963326337556,
+        "p95": 2.225034859016164,
+        "over45": 0
+      },
+      "maxMovement": 0.0011084566221657387,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 327,
+      "time": 5.45,
+      "before": {
+        "maximum": 173.61822992342812,
+        "p95": 3.8157168151572325,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 7.874218411074899,
+        "p95": 2.181183357692555,
+        "over45": 0
+      },
+      "maxMovement": 0.0007963927607505283,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 328,
+      "time": 5.466666666666667,
+      "before": {
+        "maximum": 164.54018726924286,
+        "p95": 3.6375572970398444,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 12.016186039317704,
+        "p95": 2.0347319722956554,
+        "over45": 0
+      },
+      "maxMovement": 0.00019249783588856163,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 329,
+      "time": 5.483333333333333,
+      "before": {
+        "maximum": 47.829064239622575,
+        "p95": 3.3372453635549983,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 4.583609854867363,
+        "p95": 2.018616576502043,
+        "over45": 0
+      },
+      "maxMovement": 0.0001819109844517872,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 330,
+      "time": 5.5,
+      "before": {
+        "maximum": 83.61102716870532,
+        "p95": 3.9028883912518966,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 10.348241069503706,
+        "p95": 2.0855798712797635,
+        "over45": 0
+      },
+      "maxMovement": 0.0003182812382166314,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 331,
+      "time": 5.516666666666667,
+      "before": {
+        "maximum": 30.90290759514636,
+        "p95": 3.413931001727928,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 30.90290759514636,
+        "p95": 1.9751215784324565,
+        "over45": 0
+      },
+      "maxMovement": 0.00004638884294208021,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 332,
+      "time": 5.533333333333333,
+      "before": {
+        "maximum": 32.56935173354617,
+        "p95": 3.169676873688134,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 32.56935173354617,
+        "p95": 2.0297726583572775,
+        "over45": 0
+      },
+      "maxMovement": 0.00004433124756515861,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 333,
+      "time": 5.55,
+      "before": {
+        "maximum": 30.12300111090785,
+        "p95": 3.410058147414482,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 30.12300111090785,
+        "p95": 2.037746303770065,
+        "over45": 0
+      },
+      "maxMovement": 0.00004052792077361134,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 334,
+      "time": 5.566666666666666,
+      "before": {
+        "maximum": 36.25825797416419,
+        "p95": 3.282803271848587,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 29.107452037108647,
+        "p95": 2.097877196021184,
+        "over45": 0
+      },
+      "maxMovement": 0.00021402867638737957,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 335,
+      "time": 5.583333333333333,
+      "before": {
+        "maximum": 39.57092023534863,
+        "p95": 3.1250166836248634,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 20.986634157612787,
+        "p95": 2.029061749960604,
+        "over45": 0
+      },
+      "maxMovement": 0.00023947490225099575,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 336,
+      "time": 5.6,
+      "before": {
+        "maximum": 25.965785699046258,
+        "p95": 3.10242443454732,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 25.965785699046258,
+        "p95": 1.9375789178513545,
+        "over45": 0
+      },
+      "maxMovement": 0.00005071906661683757,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 337,
+      "time": 5.616666666666666,
+      "before": {
+        "maximum": 38.26784393501637,
+        "p95": 3.2698291831509647,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 14.65186303767176,
+        "p95": 1.949082004348363,
+        "over45": 0
+      },
+      "maxMovement": 0.0008382333720945222,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 338,
+      "time": 5.633333333333334,
+      "before": {
+        "maximum": 75.21774455098368,
+        "p95": 2.796416096274332,
+        "over45": 1
+      },
+      "after": {
+        "maximum": 26.311792901788962,
+        "p95": 1.8301589022724696,
+        "over45": 0
+      },
+      "maxMovement": 0.00012201565043006306,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 339,
+      "time": 5.65,
+      "before": {
+        "maximum": 9.25529952891414,
+        "p95": 2.696971318092238,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 2.608325898017126,
+        "p95": 1.6970663324051072,
+        "over45": 0
+      },
+      "maxMovement": 0.00004077313740969447,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 340,
+      "time": 5.666666666666667,
+      "before": {
+        "maximum": 11.939607894531887,
+        "p95": 2.638764952979016,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 2.6967891739524594,
+        "p95": 1.704401903071638,
+        "over45": 0
+      },
+      "maxMovement": 0.00005121719373656287,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 341,
+      "time": 5.683333333333334,
+      "before": {
+        "maximum": 8.541525627508513,
+        "p95": 2.5408169320759995,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 2.8195239571550523,
+        "p95": 1.7326210764619427,
+        "over45": 0
+      },
+      "maxMovement": 0.00004838558423801606,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 342,
+      "time": 5.7,
+      "before": {
+        "maximum": 8.150327447062518,
+        "p95": 2.7830759809325483,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 2.7219822251059385,
+        "p95": 1.6934683057663824,
+        "over45": 0
+      },
+      "maxMovement": 0.00004210017137075606,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 343,
+      "time": 5.716666666666667,
+      "before": {
+        "maximum": 7.246004629100428,
+        "p95": 2.6440260646655256,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 2.71020522104458,
+        "p95": 1.7359454616767007,
+        "over45": 0
+      },
+      "maxMovement": 0.00003633258668869636,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 344,
+      "time": 5.733333333333333,
+      "before": {
+        "maximum": 7.908338912833973,
+        "p95": 2.3908476716722338,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 2.6964623837038273,
+        "p95": 1.7205533291551642,
+        "over45": 0
+      },
+      "maxMovement": 0.00003968281554675589,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 345,
+      "time": 5.75,
+      "before": {
+        "maximum": 8.274291368706036,
+        "p95": 2.470780222453188,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 2.604006287841687,
+        "p95": 1.676497336167548,
+        "over45": 0
+      },
+      "maxMovement": 0.00003670500004306509,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 346,
+      "time": 5.766666666666667,
+      "before": {
+        "maximum": 7.079474887751342,
+        "p95": 2.498054411640178,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 2.563048980817265,
+        "p95": 1.7458213066464172,
+        "over45": 0
+      },
+      "maxMovement": 0.000039355423089726785,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 347,
+      "time": 5.783333333333333,
+      "before": {
+        "maximum": 7.354610886122481,
+        "p95": 2.5135673750345204,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 3.1121124070500135,
+        "p95": 1.7160417781961759,
+        "over45": 0
+      },
+      "maxMovement": 0.00004465051085354002,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 348,
+      "time": 5.8,
+      "before": {
+        "maximum": 9.172906812800596,
+        "p95": 2.61818791203101,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 4.55443682458977,
+        "p95": 1.8164995986337693,
+        "over45": 0
+      },
+      "maxMovement": 0.000054636661138825954,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 349,
+      "time": 5.816666666666666,
+      "before": {
+        "maximum": 37.125955836671444,
+        "p95": 2.367499514252088,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 11.555047729934445,
+        "p95": 1.8503656345112487,
+        "over45": 0
+      },
+      "maxMovement": 0.000054715502546627346,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 350,
+      "time": 5.833333333333333,
+      "before": {
+        "maximum": 171.51743172283764,
+        "p95": 2.5164530777587175,
+        "over45": 2
+      },
+      "after": {
+        "maximum": 9.85398892151824,
+        "p95": 2.0730445683559284,
+        "over45": 0
+      },
+      "maxMovement": 0.00026552089002810714,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 351,
+      "time": 5.85,
+      "before": {
+        "maximum": 43.67019837748399,
+        "p95": 3.3951309366601206,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 11.293006921400528,
+        "p95": 2.6537485574309003,
+        "over45": 0
+      },
+      "maxMovement": 0.00032589321941395966,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 352,
+      "time": 5.866666666666666,
+      "before": {
+        "maximum": 26.241089765541865,
+        "p95": 2.686714399651287,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 26.241089765541865,
+        "p95": 2.686714399651287,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 353,
+      "time": 5.883333333333334,
+      "before": {
+        "maximum": 29.33047528271756,
+        "p95": 2.447429565611622,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 29.33047528271756,
+        "p95": 2.447429565611622,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 354,
+      "time": 5.9,
+      "before": {
+        "maximum": 29.426808510813423,
+        "p95": 2.539529451936209,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 29.426808510813423,
+        "p95": 2.539529451936209,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 355,
+      "time": 5.916666666666667,
+      "before": {
+        "maximum": 23.137982654172102,
+        "p95": 3.037072001887889,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 23.137982654172102,
+        "p95": 3.037072001887889,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 356,
+      "time": 5.933333333333334,
+      "before": {
+        "maximum": 24.22223717447542,
+        "p95": 2.9695651024213516,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 24.22223717447542,
+        "p95": 2.9695651024213516,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 357,
+      "time": 5.95,
+      "before": {
+        "maximum": 35.86723760276204,
+        "p95": 0.02975825855759187,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 25.108115127595273,
+        "p95": 0.02975825855759187,
+        "over45": 0
+      },
+      "maxMovement": 0.000378655429441748,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 358,
+      "time": 5.966666666666667,
+      "before": {
+        "maximum": 34.88252228812692,
+        "p95": 0.012273570385935422,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 34.88252228812692,
+        "p95": 0.012273570385935422,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 359,
+      "time": 5.983333333333333,
+      "before": {
+        "maximum": 75.67215481812119,
+        "p95": 0.009267527318239837,
+        "over45": 5
+      },
+      "after": {
+        "maximum": 5.571994577517772,
+        "p95": 0.011498606212473833,
+        "over45": 0
+      },
+      "maxMovement": 0.0005991199402380297,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 360,
+      "time": 6,
+      "before": {
+        "maximum": 0.008438625563538298,
+        "p95": 0.0032403701886214212,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0.008438625563538298,
+        "p95": 0.0032403701886214212,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 361,
+      "time": 6.016666666666667,
+      "before": {
+        "maximum": 0.008687634859724557,
+        "p95": 0.0033051875968290157,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0.008687634859724557,
+        "p95": 0.0033051875968290157,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 362,
+      "time": 6.033333333333333,
+      "before": {
+        "maximum": 0.006452354837566012,
+        "p95": 0.00570386237505721,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0.006452354837566012,
+        "p95": 0.00570386237505721,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 363,
+      "time": 6.05,
+      "before": {
+        "maximum": 0.006867480683271558,
+        "p95": 0.005794032619803045,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0.006867480683271558,
+        "p95": 0.005794032619803045,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 364,
+      "time": 6.066666666666666,
+      "before": {
+        "maximum": 0.00867465562371397,
+        "p95": 0.005781838217088538,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0.00867465562371397,
+        "p95": 0.005781838217088538,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 365,
+      "time": 6.083333333333333,
+      "before": {
+        "maximum": 0.009321104165000711,
+        "p95": 0.005886046915803815,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0.009321104165000711,
+        "p95": 0.005886046915803815,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    },
+    {
+      "frame": 366,
+      "time": 6.1,
+      "before": {
+        "maximum": 0.009070974917627173,
+        "p95": 0.005851330446211182,
+        "over45": 0
+      },
+      "after": {
+        "maximum": 0.009070974917627173,
+        "p95": 0.005851330446211182,
+        "over45": 0
+      },
+      "maxMovement": 0,
+      "axleError": 0,
+      "ownersUnchanged": true
+    }
+  ]
+}

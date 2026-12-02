@@ -8,9 +8,11 @@ from mathutils import Matrix,Vector
 from bpy_extras import anim_utils
 ROOT='C:/Users/CFT 02/OneDrive/Documents/ChatGPT/Divya';folder=ROOT+'/qa/star-loading-v2'
 scene=bpy.data.scenes['Star_Loading_Working'];bpy.context.window.scene=scene
-assert not json.load(open(folder+'/full-motion-audit.json'))['failures']
+if '--contact-v4' in sys.argv:
+ assert not json.load(open(ROOT+'/qa/string-contact-v4/desktop-final-radius.json'))['belowActualRadius'],'Rendered cord clearance has unresolved defects'
+else:assert not json.load(open(folder+'/full-motion-audit.json'))['failures']
 rows=[r for name in sorted(os.listdir(folder+'/contact-bake')) if name.endswith('.json') for r in json.load(open(folder+'/contact-bake/'+name))]
-track=json.load(open(folder+'/framing-1920.json'));count=640
+track=json.load(open(folder+'/framing-1920.json'));count=1280 if '--contact-v4' in sys.argv else 640
 def sample(points):
  ds=[0.]
  for a,b in zip(points,points[1:]):ds.append(ds[-1]+(b-a).length)
@@ -24,6 +26,7 @@ cord=bpy.data.curves['Star_Static_Route'];cord.animation_data_clear();cord.splin
 poses=[]
 for row in rows:
  points=[Vector(p) for section in row['sections'].values() for p in section]+[Vector(row['axle'])];poses.append(sample(points))
+if '--contact-v4' in sys.argv:poses=[[Vector(p) for p in row['points']] for row in json.load(open(ROOT+'/qa/string-contact-v4/native-render-samples.json'))]
 for point,position in zip(spline.points,poses[0]):point.co=(*position,1.)
 action=bpy.data.actions.new('V2_Preview_Continuous_Cord');action.use_fake_user=True;slot=action.slots.new(id_type='CURVE',name=cord.name);cord.animation_data_create();cord.animation_data.action=action;cord.animation_data.action_slot=slot;bag=anim_utils.action_ensure_channelbag_for_slot(action,slot)
 for point in range(count+1):
@@ -44,6 +47,6 @@ for frame,row in enumerate(rows):
  wrapper=Matrix.Translation((track['xTrack'][frame],track['offsetY']-track['downTrack'][frame],track['offsetZ']))@Matrix.Rotation(track['pitch'],4,'X')@Matrix.Scale(track['fit'],4)@S
  matrix=wrapper.inverted()@Matrix.Translation((0,0,60));location,rotation,scale=matrix.decompose();camera.location=location;camera.rotation_quaternion=rotation;camera.keyframe_insert('location',frame=frame+1);camera.keyframe_insert('rotation_quaternion',frame=frame+1)
 scene.frame_start=1;scene.frame_end=367;scene.render.fps=60;scene.render.resolution_x=1920;scene.render.resolution_y=1080;scene.frame_set(247)
-target=ROOT+'/blender/star-loading-v2/star-loading-v2-contact-validated.blend';bpy.ops.wm.save_as_mainfile(filepath=target,compress=True)
+target=ROOT+'/blender/star-loading-v2/'+('string-contact-v4.blend' if '--contact-v4' in sys.argv else 'star-loading-v2-contact-validated.blend');bpy.ops.wm.save_as_mainfile(filepath=target,compress=True)
 report={'file':target,'bytes':os.path.getsize(target),'frames':367,'fps':60,'cordSamples':count+1,'cordAnimationCurves':len(bag.fcurves),'note':'Self-contained source choreography through 6.1 seconds. The final 6.1–8.0 second homepage handoff remains authored in the existing website.'}
 json.dump(report,open(folder+'/blender-preview-bake.json','w'),indent=2);print('BLENDER_PREVIEW',json.dumps(report),flush=True)

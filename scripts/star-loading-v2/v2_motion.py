@@ -7,8 +7,12 @@ from mathutils import Vector,Quaternion
 ROOT='C:/Users/CFT 02/OneDrive/Documents/ChatGPT/Divya'
 sys.path.insert(0,ROOT+'/scripts/star-loading')
 import v2_route as anatomy_route, block_arrival
-from cord_clearance import resolve_sections
+anatomy_route.COLLAR_SAMPLES={'P':81,'other':49}
+from cord_clearance import resolve_sections,resolve_free_collar
 from contact_schedule import ACQUIRE as EVENTS,RELEASE,ORDER
+# Keep the existing acquisition/slip moments, but give each freed loop time to
+# peel over the fingertip before it collapses into the next continuous span.
+RELEASE={name:(start,slip,slip+.16) for name,(start,slip,end) in RELEASE.items()}
 with open(ROOT+'/qa/star-loading-v2/v2-blocking.json') as f:SPEC=json.load(f)
 ROWS=SPEC['poses']
 CONTACT_ANGLES=SPEC.get('contactAngles',{})
@@ -27,7 +31,7 @@ def throwing_loop(t):
     rig=bpy.data.objects['ARM_Right_Hand']
     middle=rig.pose.bones['Middle_Middle.R'];distal=rig.pose.bones['Middle_Distal.R']
     u=max(0,min(1,(t-5.64)/.20));q=1-u
-    center=middle.head.lerp(middle.tail,.95)*q**3+middle.tail*(3*q*q*u)+distal.head*(3*q*u*u)+distal.head.lerp(distal.tail,1.08)*u**3
+    center=middle.head.lerp(middle.tail,.95)*q**3+middle.tail*(3*q*q*u)+distal.head*(3*q*u*u)+distal.head.lerp(distal.tail,.70)*u**3
     axis=(middle.tail-middle.head).normalized().lerp((distal.tail-distal.head).normalized(),u*u*(3-2*u)).normalized()
     return rig.matrix_world@center,(rig.matrix_world.to_3x3()@axis).normalized()
 
@@ -54,16 +58,16 @@ def calibrate():
         NORMALS[name]=bone_matrix(name).to_3x3().inverted()@normal
     for name,(_,slip,_) in RELEASE.items():
         seek(slip)
-        _,contacts=anatomy_route.refresh(route=[name],touch=name,fractions={name:1.08},write=False)
+        _,contacts=anatomy_route.refresh(route=[name],touch=name,write=False)
         center,front,across,side,finger=contacts[name]
         normal=bone_matrix(name).to_3x3()@NORMALS[name]
-        SLIPS[name]={'center':center.copy(),'front':front.copy(),'across':across.copy(),'normal':normal.copy(),'radius':.0059}
+        SLIPS[name]={'center':center.copy(),'front':front.copy(),'across':across.copy(),'normal':normal.copy(),'radius':.0059,'axis':front.cross(across).normalized()}
         captured=evaluate(slip-1e-6)
         SLIPS[name]['points']=captured['collars'][name]
         SLIPS[name]['sourceCenter']=center.copy()
     seek(5.84)
     center,axis=throwing_loop(5.84);front=Vector((0,-1,0));front=(front-axis*front.dot(axis)).normalized()
-    SLIPS['P']={'center':center.copy(),'front':front,'across':axis.cross(front).normalized(),'radius':.0059}
+    SLIPS['P']={'center':center.copy(),'front':front,'across':axis.cross(front).normalized(),'radius':.0059,'axis':axis}
     points,_=anatomy_route.refresh(axle=anchor(5.84),route=['P'],write=False,contact_positions={'P':(center,axis)})
     SLIPS['P']['points']=points[:-1];SLIPS['P']['sourceCenter']=center.copy()
     seek((saved-1)/60)
@@ -85,7 +89,7 @@ def anchor(t):
     return Vector([(2*u**3-3*u*u+1)*POSITIONS[i][a]+(u**3-2*u*u+u)*h*slope(i,a)
                    +(-2*u**3+3*u*u)*POSITIONS[i+1][a]+(u**3-u*u)*h*slope(i+1,a) for a in range(3)])
 
-def evaluate(t,fractions=None,offsets=None,joint_offsets=None):
+def evaluate(t,fractions=None,offsets=None,joint_offsets=None,contact_offsets=None):
     if not NORMALS:calibrate()
     seek(t)
     if joint_offsets:
@@ -107,7 +111,7 @@ def evaluate(t,fractions=None,offsets=None,joint_offsets=None):
     wraps={}
     for n in route:
         if n=='P':continue
-        duration={'C':.10,'E':.08,'B':.16,'A':.10,'D':.08}[n]
+        duration={'C':.18,'E':.22,'B':.16,'A':.20,'D':.20}[n]
         u=max(0,min(1,(t-EVENTS[n])/duration));u=u*u*(3-2*u)
         normal=bone_matrix(n).to_3x3()@NORMALS[n]
         wraps[n]={'worldNormal':list(normal),'blend':u}
@@ -117,7 +121,7 @@ def evaluate(t,fractions=None,offsets=None,joint_offsets=None):
     if fractions is None:
         # The ring loop rolls towards the joint during pronation, then settles
         # distally as the finger opens. The route stays on the same finger.
-        slide=[(2.,.64),(2.10,.30),(2.16,.30),(2.25,.64)]
+        slide=[(2.,.64),(2.10,.64),(2.16,.64),(2.25,.64)]
         fraction=.64
         for (ta,fa),(tb,fb) in zip(slide,slide[1:]):
             if ta<=t<=tb:
@@ -128,7 +132,7 @@ def evaluate(t,fractions=None,offsets=None,joint_offsets=None):
         if name not in route or t<start:continue
         base=next(d[4] for d in anatomy_route.DEFINITIONS if d[0]==name)
         u=max(0,min(1,(t-start)/(slip-start)));u=u*u*(3-2*u)
-        fractions[name]=base+(1.08-base)*u
+        fractions[name]=base
         if t<slip:continue
         s=max(0,min(1,(t-slip)/(end-slip)));blend=s*s*(3-2*s)
         reduced=[n for n in route if n!=name];sections={}
@@ -140,7 +144,7 @@ def evaluate(t,fractions=None,offsets=None,joint_offsets=None):
         factor=max(0,min(1,(p-before).dot(v)/max(v.length_squared,1e-12)))
         target=before+v*factor
         clearance=Vector((-.010,-.014,.006)) if name=='E' else Vector((0,-.006,-.002))
-        center=p.lerp(target,blend)+clearance*math.sin(math.pi*s)
+        center=p.lerp(target,blend)+(clearance+SLIPS[name]['axis']*.012)*math.sin(math.pi*s)
         free[name]={**SLIPS[name],'center':center,'blend':blend}
         wraps[name]['worldNormal']=list(SLIPS[name]['normal'])
     contact_positions={'P':throwing_loop(t)} if t>=5.64 else None
@@ -148,18 +152,19 @@ def evaluate(t,fractions=None,offsets=None,joint_offsets=None):
         u=max(0,min(1,(t-5.84)/.16));u=u*u*(3-2*u)
         # The throwing loop slips off before the hand exits. Its now-free end
         # continues with the outgoing momentum while the small loop opens.
-        free['P']={**SLIPS['P'],'center':SLIPS['P']['center']+Vector((-.045,-.012,-.06))*u,'blend':u}
+        free['P']={**SLIPS['P'],'center':SLIPS['P']['center']+Vector((-.045,-.012,-.06))*u+SLIPS['P']['axis']*.020*math.sin(math.pi*u),'blend':u}
     sections={}
     exit_angles={}
     for hint in SPEC.get('exitHints',[]):
-        if hint['time']<=t<hint['end'] and hint['contact'] in route:
-            preliminary,cs=anatomy_route.refresh(axle,route,wraps=wraps,fractions=fractions,free=free,write=False,contact_positions=contact_positions,sections_out={})
-            center,front,across,_,_=cs[hint['contact']]
-            idx=route.index(hint['contact']);nxt=cs[route[idx+1]][0] if idx+1<len(route) else Vector(axle)
-            v=nxt-center;default=max(-1.25,min(1.25,math.atan2(v.dot(across),v.dot(front))))
-            u=(t-hint['time'])/(hint['end']-hint['time']);u=u*u*(3-2*u)
-            exit_angles[hint['contact']]=default+((hint['angle']-default+math.pi)%math.tau-math.pi)*(1-u)
-    points,contacts=anatomy_route.refresh(axle,route,wraps=wraps,fractions=fractions,free=free,sections_out=sections,contact_positions=contact_positions,exit_angles=exit_angles,write=False)
+        lead=hint['time']-.12
+        if lead<=t<hint['end'] and hint['contact'] in route:
+            u=(t-lead)/.12 if t<hint['time'] else 1-(t-hint['time'])/(hint['end']-hint['time'])
+            u=max(0,min(1,u));weight=u*u*(3-2*u)
+            exit_angles[hint['contact']]={'angle':hint['angle'],'weight':weight}
+    solved_angles={}
+    points,contacts=anatomy_route.refresh(axle,route,wraps=wraps,fractions=fractions,free=free,sections_out=sections,contact_positions=contact_positions,exit_angles=exit_angles,angle_offsets=contact_offsets,angles_out=solved_angles,write=False)
+    for name in free:
+        if name in sections:sections[name]=resolve_free_collar(sections[name],anatomy_route.LAST_TREES)
     collars=sections
     sections,guides=resolve_sections(collars,axle,anatomy_route.LAST_TREES)
     points=[p for section in sections.values() for p in section]+[axle]
@@ -175,7 +180,7 @@ def evaluate(t,fractions=None,offsets=None,joint_offsets=None):
     root.location+=axle-attachment.matrix_world.translation
     bpy.context.view_layer.update()
     return {'time':t,'route':route+['axle'],'visibleLength':length,'woundReserve':1.-length,'spin':spin.rotation_euler.y,
-            'points':points,'sections':sections,'collars':collars,'temporaryContacts':guides,'free':list(free),'axle':list(axle)}
+            'points':points,'sections':sections,'collars':collars,'temporaryContacts':guides,'free':list(free),'axle':list(axle),'solvedAngles':solved_angles}
 
 def render_batch(start,end):
     import os
