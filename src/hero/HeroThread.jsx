@@ -2,7 +2,7 @@ import {useEffect,useMemo,useRef} from 'react';
 import {useThree} from '@react-three/fiber';
 import {BufferGeometry,BufferAttribute,Vector3,Quaternion,Euler,DynamicDrawUsage} from 'three';
 import gsap from 'gsap';
-import {HeroPhysics,heroLayout,TOY,restingRope} from './HeroPhysics.js';
+import {HeroPhysics,heroLayout,TOY} from './HeroPhysics.js';
 import {stringState} from '../StringRig.js';
 const SAMPLES=84,SIDES=6,AXLE=new Vector3(.0039,.0003,0),REST_Q=new Quaternion().setFromEuler(new Euler(.03,Math.PI+.62,.03));
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
@@ -18,7 +18,15 @@ export function HeroThread({controller,score,reduced,active}){
   const control=controller.current;control.invalidate=invalidate;
   control.frame=({root,spin,camera,size,viewport,delta})=>{
    if(!control.active){mesh.current.visible=false;return;}
-   const w=size.width,h=size.height,layout=heroLayout(w,h),worldH=viewport.height;
+   const continuation=control.portal;
+   if(continuation?.progress>0&&continuation.frame&&control.initialized){
+    control.hit?.setAttribute('d','');control.hoverPath?.setAttribute('d','');
+    continuation.frame({root,spin,camera,size,viewport,delta,threadMesh:mesh.current});return;
+   }
+   continuation?.restore?.();
+   // Read the restored camera's frustum immediately, including the first frame
+   // after a resize during the continuation. R3F's cached viewport updates next.
+   const w=size.width,h=size.height,layout=heroLayout(w,h),worldH=2*Math.tan(camera.fov*Math.PI/360)*camera.position.z/camera.zoom;
    const restOffset=runtime.temp.copy(AXLE).multiplyScalar(layout.diameter/.06).applyQuaternion(REST_Q),restAxle=[layout.x+restOffset.x,layout.y+restOffset.y];
    if(!control.initialized){
     const actual=runtime.anchor.copy(AXLE);root.localToWorld(actual);
@@ -88,6 +96,7 @@ export function HeroThread({controller,score,reduced,active}){
     point.addScaledVector(runtime.axis,-runtime.direction.dot(runtime.axis)*blend*blend);
    }
    runtime.centres[SAMPLES].copy(runtime.anchor);
+   control.ropeCentres=runtime.centres;
    const positions=geometry.attributes.position.array,normals=geometry.attributes.normal.array,radius=worldH/h*(control.hover?1.3:1.1);
    runtime.normal.set(0,0,1);let path='',connected=false;
    runtime.project.copy(runtime.centre).project(camera);const bodyX=(runtime.project.x*.5+.5)*w,bodyY=(.5-runtime.project.y*.5)*h;

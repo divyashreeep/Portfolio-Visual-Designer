@@ -9,6 +9,8 @@ import {HeroThread,createHeroController} from './hero/HeroThread.jsx';
 import {ToyLab} from './hero/ToyLab.jsx';
 import {RiggedLoading} from './RiggedLoading.jsx';
 import {ReviewRecorder} from './dev/ReviewRecorder.jsx';
+import {usePortalScroll} from './portal/usePortalScroll.js';
+import './portal/portal.css';
 class RenderBoundary extends Component {
   state={failed:false};static getDerivedStateFromError(){return {failed:true};}
   render(){return this.state.failed?<div className="render-error" role="status">The 3D introduction could not load.<button onClick={()=>location.reload()}>Try again</button><button onClick={this.props.onSkip}>Continue to portfolio</button></div>:this.props.children;}
@@ -36,7 +38,10 @@ function RigFrame({meter,score}){
 }
 export default function PortfolioIntro(){
   const hero=useRef(null);if(!hero.current)hero.current=createHeroController();
-  const stage=useRef(),meter=useRef();
+  const stage=useRef(),meter=useRef(),flow=useRef();
+  if(!hero.current.portal)hero.current.portal={progress:0,frame:null,restore:null};
+  const [portalReady,setPortalReady]=useState(false);
+  const onPortalReady=useCallback(()=>setPortalReady(true),[]);
   const recordReview=import.meta.env.DEV&&new URLSearchParams(location.search).has('record');
   const [reviewMovie,setReviewMovie]=useState(null);
   const score=useRef({time:0,playing:false,riggedLoading:true,stage1Review:import.meta.env.DEV&&new URLSearchParams(location.search).has('stage1')&&!new URLSearchParams(location.search).has('v2'),frames:[],capture:new URLSearchParams(location.search).has('capture')}),skipped=useRef(false),completed=useRef(false),timeline=useRef(),[ready,setReady]=useState(false),[finished,setFinished]=useState(false);
@@ -68,12 +73,15 @@ export default function PortfolioIntro(){
     },stage);
     return()=>{score.current.playing=false;ctx.revert();delete window.yoyoIntro;};
   },[ready,handsReady,reduced]);
+  hero.current.portal.reduced=reduced;
+  usePortalScroll({flow,stage,hero,enabled:finished&&portalReady,reduced});
   const skip=()=>{skipped.current=true;score.current.playing=false;timeline.current?.progress(1);score.current.time=CONFIG.duration;setFinished(true);score.current.invalidate?.();};
   const replay=()=>{if(reduced)return;skipped.current=false;completed.current=false;score.current.frames=[];score.current.projection=null;delete score.current.introThreadState;delete score.current.riggedPose;timeline.current?.pause().time(0);score.current.time=0;stage.current.style.backgroundColor=CONFIG.paper;stage.current.style.setProperty('--home','0');stage.current.style.setProperty('--intro-reveal','0');setFinished(false);score.current.playing=true;score.current.invalidate?.();};
-  return <main ref={stage} className={`stage ${finished?'arrived':''} ${new URLSearchParams(location.search).has('prototype')?'toy-prototype':''}`}>
+  return <div ref={flow} className={'portal-flow'+(reduced?' portal-flow--reduced':'')}><main ref={stage} className={`stage ${finished?'arrived':''} ${new URLSearchParams(location.search).has('prototype')?'toy-prototype':''}`}>
     <div aria-hidden="true" style={{position:'absolute',inset:0,zIndex:0,pointerEvents:'none',background:CONFIG.blue,transform:'scaleX(var(--intro-reveal, 0))',transformOrigin:'left center'}}/>
-    <RenderBoundary onSkip={skip}><Canvas style={{zIndex:2,pointerEvents:'none',touchAction:'auto'}} frameloop={finished?'demand':'always'} camera={CONFIG.camera} dpr={[1,CONFIG.dpr]} gl={{alpha:true,antialias:true,powerPreference:'high-performance'}} onCreated={({gl})=>{gl.setClearAlpha(0);}}>
-      <Playhead score={score} timeline={timeline}/><Suspense fallback={null}><YoyoModel score={score} onReady={onReady} hero={hero}/></Suspense><Suspense fallback={null}>{!bypassIntro&&<RiggedLoading score={score} stage={stage} onReady={onHandsReady} onError={onHandsError} active={finished}/>}</Suspense><RigFrame meter={meter} score={score}/><HeroThread controller={hero} score={score} reduced={reduced} active={finished}/>
+    <RenderBoundary onSkip={skip}><Canvas style={{zIndex:2,pointerEvents:'none',touchAction:'auto'}} frameloop={finished?'demand':'always'} camera={CONFIG.camera} dpr={[1,CONFIG.dpr]} gl={{alpha:true,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:import.meta.env.DEV&&new URLSearchParams(location.search).has('portalCapture')}} onCreated={({gl})=>{gl.setClearAlpha(0);}}>
+      <Playhead score={score} timeline={timeline}/><Suspense fallback={null}><YoyoModel score={score} onReady={onReady} hero={hero} onPortalReady={onPortalReady}/></Suspense><Suspense fallback={null}>{!bypassIntro&&<RiggedLoading score={score} stage={stage} onReady={onHandsReady} onError={onHandsError} active={finished}/>}</Suspense><RigFrame meter={meter} score={score}/><HeroThread controller={hero} score={score} reduced={reduced} active={finished}/>
+
       {recordReview&&<ReviewRecorder score={score} onCapture={setReviewMovie}/>}
     </Canvas></RenderBoundary>
     <HomeHero controller={hero} active={finished} reduced={reduced}/>
@@ -84,7 +92,9 @@ export default function PortfolioIntro(){
     {!finished&&<div className="intro-controls"><span role="status">{assetError||((ready&&handsReady)?'A little play, before the work.':'Preparing a little play…')}</span><button onClick={skip}>Skip intro</button><i/></div>}
     {new URLSearchParams(location.search).has('debug')&&<output ref={meter} style={{position:'absolute',top:100,left:20,color:'#888',fontSize:12}}>Measuring frame intervals…</output>}
     {new URLSearchParams(location.search).has('inspect')&&<aside style={{position:'absolute',top:10,left:10,zIndex:20,background:'#F8F7F3',color:'#0000CC',padding:10,fontSize:14}}><label>Animation time <input aria-label="Animation time" type="number" defaultValue="0" min="0" max={CONFIG.duration} step="0.05" onChange={event=>{const t=Math.min(CONFIG.duration,Math.max(0,Number(event.target.value)));score.current.playing=false;timeline.current?.time(t);setFinished(t>=CONFIG.duration);score.current.invalidate?.();}}/></label><button onClick={replay}>Play from start</button><label> Playback speed <select aria-label="Playback speed" onChange={event=>{score.current.rate=Number(event.target.value);}}><option value="1">Normal</option><option value="0.5">Half speed</option></select></label></aside>}
-  </main>;
+    <section className="thinking-section" aria-label="How I think" aria-hidden="true"/>
+    {import.meta.env.DEV&&finished&&new URLSearchParams(location.search).has('portalLab')&&<label className="portal-inspector">Portal progress <input aria-label="Portal progress" type="number" min="0" max="1" step=".001" defaultValue="0" onChange={e=>hero.current.portal.seek?.(Number(e.target.value))}/></label>}
+  </main></div>;
 }
 
 

@@ -15,31 +15,36 @@ export class YoyoDisplay{
   this.pointer={x:0,y:0,active:false,age:Infinity};this.project=new Vector3();this.world=new Vector3();this.local=new Vector3();this.look=[0,0];
   this.fallback=new DataTexture(new Uint8Array([255,255,255,255]),1,1,RGBAFormat);this.fallback.needsUpdate=true;
   this.uniforms={yoyoVideo:{value:this.fallback},yoyoVideoMix:{value:0},yoyoVideoScale:{value:new Vector2(1,1)},yoyoVideoCenter:{value:new Vector2(...(config.videoCenter||[0,0]))},yoyoVideoBackground:{value:new Color(config.videoBackground||'#ffffff')},yoyoVideoEdge:{value:new Vector2(0,0)}};
+  Object.assign(this.uniforms,{yoyoPortalScreenMix:{value:0},yoyoPortalLinear:{value:0},yoyoPortalScale:{value:new Vector2(1,1)},yoyoPortalResolution:{value:new Vector2(1,1)}});
   this.screens=['Front','Rear'].map(side=>{const face=model.getObjectByName('RY8_'+side+'_Face_Glass');const original=face.material,material=original.clone();face.material=material;return{side,face,original,material}});
   this.originalMaterial=this.screens[0].original;this.material=this.screens[0].material;
   for(const screen of this.screens){const material=screen.material;
-  material.customProgramCacheKey=()=> 'yoyo-shared-display-video-v5';
+  material.customProgramCacheKey=()=> 'yoyo-shared-display-video-v6-portal';
   material.onBeforeCompile=shader=>{
    Object.assign(shader.uniforms,this.uniforms);
    shader.vertexShader='varying vec2 vYoyoDisplayUv;\n'+shader.vertexShader;
    // Both exported display assemblies use the same local -Z / inverted-Y basis.
    // The rear assembly already supplies its half-turn in the source GLB.
    shader.vertexShader=shader.vertexShader.replace('#include <uv_vertex>','#include <uv_vertex>\nvYoyoDisplayUv=vec2(1.0-uv.x,1.0-uv.y);');
-   shader.fragmentShader='uniform sampler2D yoyoVideo;\nuniform float yoyoVideoMix;\nuniform vec2 yoyoVideoScale;\nuniform vec2 yoyoVideoCenter;\nuniform vec3 yoyoVideoBackground;\nuniform vec2 yoyoVideoEdge;\nvarying vec2 vYoyoDisplayUv;\n'+shader.fragmentShader;
+   shader.fragmentShader='uniform float yoyoPortalScreenMix;\nuniform float yoyoPortalLinear;\nuniform vec2 yoyoPortalScale;\nuniform vec2 yoyoPortalResolution;\nvec3 yoyoPortalColor;\nuniform sampler2D yoyoVideo;\nuniform float yoyoVideoMix;\nuniform vec2 yoyoVideoScale;\nuniform vec2 yoyoVideoCenter;\nuniform vec3 yoyoVideoBackground;\nuniform vec2 yoyoVideoEdge;\nvarying vec2 vYoyoDisplayUv;\n'+shader.fragmentShader;
    shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>',`
     if(yoyoVideoMix>0.0001){
      vec2 videoUv=(vYoyoDisplayUv-0.5)*yoyoVideoScale+0.5+yoyoVideoCenter;
+     vec2 portalUv=(gl_FragCoord.xy/yoyoPortalResolution-.5)*yoyoPortalScale+.5+yoyoVideoCenter;
+     videoUv=mix(videoUv,portalUv,yoyoPortalScreenMix);
      // Feather only three source pixels of empty background. Foreground starts
      // at least twelve pixels from the source edge in the full-frame audit.
      vec2 edgeDistance=min(videoUv,1.0-videoUv);
      vec2 edgeBlend=smoothstep(vec2(0.0),yoyoVideoEdge,edgeDistance);
      vec3 videoColor=sRGBTransferEOTF(texture2D(yoyoVideo,clamp(videoUv,0.0,1.0))).rgb;
      vec3 displayColor=mix(yoyoVideoBackground,videoColor,edgeBlend.x*edgeBlend.y);
+     yoyoPortalColor=displayColor;
      // Fill the whole original substrate with the same decoded background.
      // Optical cover glass and metallic rim continue to render independently.
      outgoingLight=mix(outgoingLight,displayColor,yoyoVideoMix);
     }
     #include <opaque_fragment>`);
+   shader.fragmentShader=shader.fragmentShader.replace('#include <tonemapping_fragment>','#include <tonemapping_fragment>\nif(yoyoVideoMix>0.0001&&yoyoPortalLinear>0.0)gl_FragColor.rgb=mix(gl_FragColor.rgb,yoyoPortalColor,yoyoPortalLinear*yoyoVideoMix);');
   };
   }
   // The source artwork is conformed to a curved pearl substrate. Simply

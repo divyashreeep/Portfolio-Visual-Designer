@@ -1,0 +1,7 @@
+.portal-flow{position:relative;background:#0000CC}
+.portal-flow>.stage{height:100svh;min-height:0}
+.thinking-section{position:absolute;inset:0;height:100svh;pointer-events:none;z-index:0}
+.portal-inspector{position:absolute;right:12px;top:12px;z-index:30;padding:10px;background:#F8F7F3;color:#0000CC;font:12px 'Clash Display',sans-serif}
+.portal-inspector input{width:180px}
+html:has(.portal-flow){scrollbar-width:none}
+html:has(.portal-flow)::-webkit-scrollbar{display:none}

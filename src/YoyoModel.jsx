@@ -2,9 +2,10 @@ import { useMemo, useRef, useEffect } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import { useGLTF, Environment, Lightformer } from '@react-three/drei';
 import { Vector3, Box3, ACESFilmicToneMapping, NeutralToneMapping, AgXToneMapping, SRGBColorSpace } from 'three';
-import { CONFIG, pose } from './choreography.js';
+import { pose } from './choreography.js';
 import {YoyoDisplay} from './display/YoyoDisplay.js';
-export function YoyoModel({score,onReady,hero}) {
+import {LedPortal} from './portal/LedPortal.jsx';
+export function YoyoModel({score,onReady,hero,onPortalReady}) {
   const {scene}=useGLTF('/assets/yoyo.glb');
   const model=useMemo(()=>{const clone=scene.clone(true);clone.getObjectByName('RY8_String_Assembly').visible=false;
     const mode=new URLSearchParams(location.search).get('material');
@@ -72,6 +73,7 @@ export function YoyoModel({score,onReady,hero}) {
     display.current?.frame({delta,camera,size,hero:toy,active:!!toy?.active});
   },-2);
   return <><group ref={root}><primitive object={model} dispose={null}/></group>
+    <LedPortal model={model} display={display} hero={hero} onReady={onPortalReady}/>
     <ambientLight intensity={.12}/><directionalLight position={[-3,5,6]} intensity={2.0}/>
     <directionalLight color="#c0f2ff" position={[-3,-3,5]} intensity={1.25}/>
     <directionalLight color="#dfd4ff" position={[4,3,5]} intensity={.7}/>

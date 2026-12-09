@@ -15,14 +15,14 @@ export function HomeHero({controller,active,reduced}){
  useEffect(()=>{
   const c=controller.current;
   if(!active){c.used=false;c.demoDone=false;setCueVisible(true);return}
-  const demonstrate=()=>{if(c.used||c.demoDone||reduced||document.hidden)return;const s=c.sim;if(!s||s.mode!=='rest'){demoTimer.current=setTimeout(demonstrate,200);return}if(dialog.current?.open)return;c.demoDone=true;const start=[s.p[0],s.p[1]];s.grab(0,...start,'demo');c.gesture={kind:'Demo',age:0,duration:.75,start,index:0};c.wake=true;c.invalidate?.();};
+  const demonstrate=()=>{if(c.used||c.demoDone||reduced||document.hidden||c.portal?.progress>0)return;const s=c.sim;if(!s||s.mode!=='rest'){demoTimer.current=setTimeout(demonstrate,200);return}if(dialog.current?.open)return;c.demoDone=true;const start=[s.p[0],s.p[1]];s.grab(0,...start,'demo');c.gesture={kind:'Demo',age:0,duration:.75,start,index:0};c.wake=true;c.invalidate?.();};
   demoTimer.current=setTimeout(demonstrate,3000);
   return()=>{clearTimeout(demoTimer.current)};
  },[active,reduced,controller]);
- useEffect(()=>{const cancel=()=>release(true),visible=()=>{if(document.hidden)cancel()};window.addEventListener('blur',cancel);document.addEventListener('visibilitychange',visible);return()=>{window.removeEventListener('blur',cancel);document.removeEventListener('visibilitychange',visible)};},[controller]);
+ useEffect(()=>{const c=controller.current,cancel=()=>release(true),visible=()=>{if(document.hidden)cancel()};c.cancel=cancel;window.addEventListener('blur',cancel);document.addEventListener('visibilitychange',visible);return()=>{if(c.cancel===cancel)c.cancel=null;window.removeEventListener('blur',cancel);document.removeEventListener('visibilitychange',visible)};},[controller]);
  useEffect(()=>{if(view&&!dialog.current.open){controller.current.gesture=null;controller.current.sim?.release(true);controller.current.invalidate?.();dialog.current.showModal();}},[view]);
  const down=(e,endpoint=false)=>{
-  const c=controller.current;if(!active||!c.sim||e.button!==0||pointer.current!==null)return;e.preventDefault();bounds.current=svg.current.getBoundingClientRect();const r=bounds.current,x=e.clientX-r.left,y=e.clientY-r.top,p=c.projected;let best=Infinity,uBest=0;
+  const c=controller.current;if(!active||!c.sim||c.portal?.progress>0||e.button!==0||pointer.current!==null)return;e.preventDefault();bounds.current=svg.current.getBoundingClientRect();const r=bounds.current,x=e.clientX-r.left,y=e.clientY-r.top,p=c.projected;let best=Infinity,uBest=0;
   if(!endpoint)for(let i=0;i<SAMPLES-4;i++){if(!c.pickable[i]||!c.pickable[i+1])continue;const ax=p[i*2],ay=p[i*2+1],dx=p[i*2+2]-ax,dy=p[i*2+3]-ay,u=Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/(dx*dx+dy*dy||1))),d=(x-ax-u*dx)**2+(y-ay-u*dy)**2;if(d<best){best=d;uBest=i+u}}
   if(!endpoint&&!Number.isFinite(best))return;c.gesture=null;
   const [px,py]=local(e.clientX,e.clientY);c.sim.grab(uBest/SAMPLES*c.sim.n,px,py,e.pointerType);pointer.current=e.pointerId;e.currentTarget.setPointerCapture(e.pointerId);first();c.invalidate?.();
@@ -30,7 +30,7 @@ export function HomeHero({controller,active,reduced}){
  const move=e=>{const c=controller.current;if(pointer.current!==e.pointerId||!c.sim?.drag)return;const [x,y]=local(e.clientX,e.clientY);c.sim.move(x,y);c.invalidate?.();};
  const up=e=>{if(pointer.current!==e.pointerId)return;release(e.type==='pointercancel');if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId)};
  const key=e=>{
-  const c=controller.current,s=c.sim;if(!s||!active)return;c.gesture=null;
+  const c=controller.current,s=c.sim;if(!s||!active||c.portal?.progress>0)return;c.gesture=null;
   if(e.key==='Escape'||e.key==='Home'){e.preventDefault();s.recover();c.invalidate?.();return;}
   if(e.code==='Space'){e.preventDefault();if(s.drag)release();else{s.grab(0,s.p[0],s.p[1],'keyboard');first();}c.invalidate?.();return;}
   const d={ArrowLeft:[-.06,0],ArrowRight:[.06,0],ArrowUp:[0,.06],ArrowDown:[0,-.06]}[e.key];if(!d)return;e.preventDefault();if(!s.drag){const k=Math.round(s.n*.53);s.grab(k,s.p[k*2],s.p[k*2+1],'keyboard');first();}s.move(s.drag.target[0]+d[0],s.drag.target[1]+d[1]);c.invalidate?.();
