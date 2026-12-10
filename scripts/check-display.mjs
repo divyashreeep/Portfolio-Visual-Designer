@@ -2,8 +2,17 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';import crypto from 'node:crypto';
 import {Group,Mesh,PlaneGeometry,MeshPhysicalMaterial,PerspectiveCamera,Texture} from 'three';
 import {FaceExpression,videoUvScale} from '../src/display/FaceExpression.js';
+import {HEADLINE_TIMING,displayReveal} from '../src/hero/heroReveal.js';
 import {DISPLAY_CONFIG} from '../src/display/displayConfig.js';
 import {YoyoDisplay} from '../src/display/YoyoDisplay.js';
+import {chooseAlphaSource} from '../src/display/alphaVideo.js';
+
+assert.equal(chooseAlphaSource(DISPLAY_CONFIG,'Mozilla Safari/605.1').layout,2);
+assert.equal(chooseAlphaSource(DISPLAY_CONFIG,'Mozilla iPhone CriOS/125 Safari/605.1').layout,2);
+assert.equal(chooseAlphaSource(DISPLAY_CONFIG,'Mozilla Chrome/125 Safari/537.36').layout,1);
+assert.equal(chooseAlphaSource(DISPLAY_CONFIG,'Mozilla Firefox/125').layout,1);
+assert.equal(chooseAlphaSource(DISPLAY_CONFIG,'Mozilla Chrome/125','packed').layout,2);
+assert.equal(chooseAlphaSource({videoSource:'/ordinary.mp4'}).layout,0);
 
 const expression=new FaceExpression(DISPLAY_CONFIG);let minimum=1;const intervals=[];let lastBlink=0,lastCount=0;
 for(let i=0;i<60*90;i++){expression.step(1/60);minimum=Math.min(minimum,expression.open);if(expression.blinks!==lastCount){intervals.push(expression.time-lastBlink);lastBlink=expression.time;lastCount=expression.blinks;}assert(expression.gaze.every(v=>Math.abs(v)<=1));}
@@ -35,10 +44,17 @@ let disposed=false;display.texture.addEventListener('dispose',()=>disposed=true)
 const timed=new YoyoDisplay(model,()=>invalidations++);assert.equal(timed.loadedSource,DISPLAY_CONFIG.videoSource,'Production source must preload in constructor');
 timed.video.dispatchEvent(new Event('loadeddata'));assert(timed.ready);assert(timed.video.paused);assert.equal(timed.heroStartedAt,null);
 const tick=active=>{model.updateMatrixWorld(true);timed.frame({delta:1/60,camera,size:{width:1280,height:720},hero,active})};
-now=20000;tick(false);assert.equal(timed.heroStartedAt,null,'Intro time must not count');tick(true);assert.equal(timed.heroStartedAt,20000);
-now=24999;tick(true);assert(timed.eyes.filter(e=>e.rear).every(e=>e.mesh.position.equals(e.position)&&e.mesh.scale.equals(e.scale)),'Original rear eyes must be preserved before the transition');assert.equal(timed.wantedMode,'eyes');assert.equal(timed.mix,0);assert(timed.video.paused);
-now=25000;tick(true);await Promise.resolve();tick(true);assert.equal(timed.wantedMode,'video');assert.equal(timed.transitionStartedAt,25000);assert(!timed.video.paused);
-for(let i=0;i<45;i++)tick(true);assert.equal(timed.mix,1);assert(timed.eyes.every(e=>!e.mesh.visible));assert(timed.video.loop&&timed.video.muted&&timed.video.playsInline);
+now=20000;tick(false);assert.equal(timed.heroStartedAt,null,'Intro time must not count');
+hero.reveal={active:true,startedAt:now,time:0,progress:0};
+await timed.playVideo();tick(true);assert.equal(timed.heroStartedAt,20000);assert.equal(timed.mix,0,'Prewarming must not reveal the video');
+now=22999;hero.reveal.time=2.999;tick(true);assert(timed.eyes.filter(e=>e.rear).every(e=>e.mesh.position.equals(e.position)&&e.mesh.scale.equals(e.scale)),'Original rear eyes must be preserved during the hold');assert.equal(timed.mix,0);
+now=23000;hero.reveal.time=3;tick(true);assert.equal(timed.mix,0);
+hero.reveal.time=3.001;hero.reveal.progress=.001/1.25;tick(true);assert.equal(timed.transitionStartedAt,23000);assert(timed.eyes.filter(e=>e.rear).every(e=>e.mesh.scale.y<e.scale.y),'Closing eyes must start with the headline turn');
+for(let frame=0;frame<=75;frame++){const p=frame/75;hero.reveal.progress=p;hero.reveal.time=HEADLINE_TIMING.flip+p*(HEADLINE_TIMING.end-HEADLINE_TIMING.flip);tick(true);assert.equal(timed.mix,displayReveal(p).mix,'Every rendered frame must use the master progress');}
+hero.reveal.progress=.22;tick(true);assert(timed.eyes.every(e=>e.mesh.scale.y<=e.scale.y*.011),'Both sides must close before the video reveal');
+hero.reveal.progress=.5;tick(true);const heldMix=timed.mix;for(let i=0;i<20;i++)tick(true);assert.equal(timed.mix,heldMix,'Independent delta/timers must not advance the reveal');
+for(const surface of timed.eyeSurfaces){const shader={uniforms:{},vertexShader:'#include <begin_vertex>',fragmentShader:'#include <opaque_fragment>'};surface.material.onBeforeCompile(shader);assert.equal(shader.uniforms.yoyoVideoMix,timed.uniforms.yoyoVideoMix);assert.equal(shader.uniforms.yoyoVideo,timed.uniforms.yoyoVideo);assert.equal(surface.material.transparent,surface.original.transparent,'Optical cover must see artwork in the original opaque pass');}
+hero.reveal.progress=1;hero.reveal.time=HEADLINE_TIMING.end;tick(true);assert.equal(timed.mix,1);assert(timed.eyes.every(e=>!e.mesh.visible));assert(timed.video.loop&&timed.video.muted&&timed.video.playsInline);
 const shaders=timed.screens.map(screen=>{const shader={uniforms:{},vertexShader:'#include <uv_vertex>',fragmentShader:'#include <opaque_fragment>'};screen.material.onBeforeCompile(shader);return shader});
 assert.equal(shaders[0].uniforms.yoyoVideo,shaders[1].uniforms.yoyoVideo);assert.equal(shaders[0].uniforms.yoyoVideoMix,shaders[1].uniforms.yoyoVideoMix);assert.equal(shaders[0].vertexShader,shaders[1].vertexShader,'Both assemblies use the same local UV basis');
 assert.equal(timed.loopStartTexture,undefined,'Only the shared video texture should be allocated');
@@ -49,7 +65,9 @@ observerCallback([{isIntersecting:false}]);tick(true);assert(timed.video.paused)
 observerCallback([{isIntersecting:true}]);tick(true);await Promise.resolve();assert(!timed.video.paused);assert.equal(timed.video.currentTime,2,'Visibility resume must not reset playback');
 now=50000;tick(true);assert.equal(timed.mix,1,'Sequence must not return to eyes');
 timed.pauseVideo();tick(true);assert.equal(timed.mix,1,'Paused frame must remain displayed');timed.dispose();assert(observerDisconnected);assert.equal(rear.material,pearl);
-console.log('Timed transition passed: preload, hero-only 5s delay, shared texture/blend, aspect preservation, looping flags and teardown.');
+const packed=new YoyoDisplay(model,()=>{});packed.setVideoSource(DISPLAY_CONFIG.alphaSources.packed);packed.setDisplayMode('video');packed.video.videoWidth=3528;packed.video.videoHeight=1176;packed.video.dispatchEvent(new Event('loadeddata'));
+assert.equal(packed.logicalVideoWidth,1764);assert.equal(packed.logicalVideoHeight,1176);assert.equal(packed.uniforms.yoyoVideoLayout.value,2);assert.equal(packed.uniforms.yoyoVideoScale.value.y/packed.uniforms.yoyoVideoScale.value.x,1.5,'Packed alpha must preserve native logical aspect');packed.dispose();
+console.log('Timed transition passed: preload, hero-only 3s master hold, shared headline/blink/reveal progress, aspect preservation, looping flags and teardown.');
 
 const hash=crypto.createHash('sha256').update(fs.readFileSync('public/assets/yoyo.glb')).digest('hex');assert.equal(hash,'4569cd13f2c304340d3fb79322411a87c54f457bd2a0200e9764c5bdd31d62a8');
-fs.mkdirSync('qa/display',{recursive:true});fs.writeFileSync('qa/display/checks.json',JSON.stringify({blinks:expression.blinks,minimumOpenness:minimum,intervals,sourceHash:hash,bothScreens:true,preloadDuringIntro:true,heroDelaySeconds:5,sharedVideoTexture:true,resourceCleanup:true,autoplayRejectionHandled:true,invalidations},null,2));console.log('Display checks passed: both screen bindings, preserved blink pacing, aspect fitting, preload, error/autoplay handling, cleanup and source GLB integrity.');
+fs.mkdirSync('qa/display',{recursive:true});fs.writeFileSync('qa/display/checks.json',JSON.stringify({blinks:expression.blinks,minimumOpenness:minimum,intervals,sourceHash:hash,bothScreens:true,preloadDuringIntro:true,heroDelaySeconds:DISPLAY_CONFIG.heroDelaySeconds,transitionSeconds:HEADLINE_TIMING.end-HEADLINE_TIMING.flip,sharedVideoTexture:true,resourceCleanup:true,autoplayRejectionHandled:true,invalidations},null,2));console.log('Display checks passed: both screen bindings, preserved blink pacing, aspect fitting, preload, error/autoplay handling, cleanup and source GLB integrity.');

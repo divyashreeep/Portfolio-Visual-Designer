@@ -92,7 +92,12 @@ export default function PortfolioIntro(){
     {!finished&&<div className="intro-controls"><span role="status">{assetError||((ready&&handsReady)?'A little play, before the work.':'Preparing a little play…')}</span><button onClick={skip}>Skip intro</button><i/></div>}
     {new URLSearchParams(location.search).has('debug')&&<output ref={meter} style={{position:'absolute',top:100,left:20,color:'#888',fontSize:12}}>Measuring frame intervals…</output>}
     {new URLSearchParams(location.search).has('inspect')&&<aside style={{position:'absolute',top:10,left:10,zIndex:20,background:'#F8F7F3',color:'#0000CC',padding:10,fontSize:14}}><label>Animation time <input aria-label="Animation time" type="number" defaultValue="0" min="0" max={CONFIG.duration} step="0.05" onChange={event=>{const t=Math.min(CONFIG.duration,Math.max(0,Number(event.target.value)));score.current.playing=false;timeline.current?.time(t);setFinished(t>=CONFIG.duration);score.current.invalidate?.();}}/></label><button onClick={replay}>Play from start</button><label> Playback speed <select aria-label="Playback speed" onChange={event=>{score.current.rate=Number(event.target.value);}}><option value="1">Normal</option><option value="0.5">Half speed</option></select></label></aside>}
-    <section className="thinking-section" aria-label="How I think" aria-hidden="true"/>
+    <section className="thinking-section" aria-labelledby="thinking-heading" aria-hidden="true">
+      <h2 id="thinking-heading" className="thinking-heading"><span>But that's not</span>{' '}<span>where I started.</span></h2>
+     <div className="thinking-copy">
+      <p><em>Curiosity</em> has a funny way of taking me places. I started in <em>marketing</em>, wandered into <em>design</em>, and haven't quite stopped exploring since. The more I learn about <em>how people think</em>, what catches their attention and how things work, the more interesting <span className="thinking-ending">design becomes.</span></p>
+     </div>
+    </section>
     {import.meta.env.DEV&&finished&&new URLSearchParams(location.search).has('portalLab')&&<label className="portal-inspector">Portal progress <input aria-label="Portal progress" type="number" min="0" max="1" step=".001" defaultValue="0" onChange={e=>hero.current.portal.seek?.(Number(e.target.value))}/></label>}
   </main></div>;
 }

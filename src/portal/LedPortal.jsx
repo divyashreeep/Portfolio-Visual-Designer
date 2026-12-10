@@ -2,17 +2,19 @@ import {useEffect,useMemo,useRef} from 'react';
 import {useFrame,useThree} from '@react-three/fiber';
 import {PlaneGeometry,ShaderMaterial,Vector2,Vector3,Quaternion,Euler} from 'three';
 import {phase,portalTracks,screenVideoScale} from './portalMath.js';
+import {VIDEO_ALPHA_GLSL} from '../display/alphaVideo.js';
 
 const RADIUS=.02439;
 const vertexShader='varying vec2 portalUv; void main(){portalUv=uv;gl_Position=vec4(position.xy,0.0,1.0);}';
-const fragmentShader=`uniform sampler2D portalVideo;uniform vec2 portalScale;uniform vec2 portalCenter;uniform vec2 portalEdge;varying vec2 portalUv;
-void main(){vec2 uv=(portalUv-.5)*portalScale+.5+portalCenter;vec2 d=min(uv,1.0-uv);vec2 feather=smoothstep(vec2(0.0),portalEdge,d);vec3 color=texture2D(portalVideo,clamp(uv,0.0,1.0)).rgb;gl_FragColor=vec4(mix(vec3(1.0),color,feather.x*feather.y),1.0);}`;
+const fragmentShader=`uniform sampler2D portalVideo;uniform float portalLayout;uniform vec2 portalScale;uniform vec2 portalCenter;uniform vec2 portalEdge;uniform vec2 portalOffset;varying vec2 portalUv;
+${VIDEO_ALPHA_GLSL}
+void main(){vec2 uv=(portalUv+portalOffset-.5)*portalScale+.5+portalCenter;vec2 d=min(uv,1.0-uv);vec2 feather=smoothstep(vec2(0.0),portalEdge,d);vec4 color=sampleDisplayVideo(portalVideo,uv,portalLayout);gl_FragColor=vec4(color.rgb,color.a*feather.x*feather.y);}`;
 
 export function LedPortal({model,display,hero,onReady}){
  const {camera,gl,invalidate,get}=useThree(),ready=useRef(false),quad=useRef();
  const runtime=useMemo(()=>({start:null,active:false,point:new Vector3(),q:new Quaternion().setFromEuler(new Euler(0,Math.PI,0)),resolution:new Vector2(),screen:new Vector2(),baseFit:new Vector2(),root:null,frameSamples:[],debug:import.meta.env.DEV&&new URLSearchParams(location.search).has('portalLab')}),[]);
  const geometry=useMemo(()=>new PlaneGeometry(2,2),[]);
- const material=useMemo(()=>new ShaderMaterial({vertexShader,fragmentShader,toneMapped:false,depthTest:false,depthWrite:false,uniforms:{portalVideo:{value:null},portalScale:{value:new Vector2(1,1)},portalCenter:{value:new Vector2()},portalEdge:{value:new Vector2()}}}),[]);
+ const material=useMemo(()=>new ShaderMaterial({vertexShader,fragmentShader,transparent:true,toneMapped:false,depthTest:false,depthWrite:false,uniforms:{portalVideo:{value:null},portalLayout:{value:0},portalScale:{value:new Vector2(1,1)},portalCenter:{value:new Vector2()},portalEdge:{value:new Vector2()},portalOffset:{value:new Vector2()}}}),[]);
  useEffect(()=>{
   const portal=hero.current.portal,face=model.getObjectByName('RY8_Front_Face_Glass');
   const cover=model.getObjectByName('RY8_Front_Optical_Cover'),coverOriginal=cover.material,coverMaterial=coverOriginal.clone();cover.material=coverMaterial;
@@ -25,7 +27,7 @@ export function LedPortal({model,display,hero,onReady}){
    camera.zoom=1;camera.updateProjectionMatrix();cover.visible=true;coverMaterial.opacity=coverOriginal.opacity;
    if(coverMaterial.transparent!==coverOriginal.transparent){coverMaterial.transparent=coverOriginal.transparent;coverMaterial.depthWrite=coverOriginal.depthWrite;coverMaterial.needsUpdate=true;}
    const d=display.current;if(d){d.updateFit();d.uniforms.yoyoPortalScreenMix.value=0;d.uniforms.yoyoPortalLinear.value=0;}
-   quad.current.visible=false;hero.current.wake=true;
+   if(quad.current)quad.current.visible=false;hero.current.wake=true;
    const state=get();state.setSize(state.size.width,state.size.height,state.size.top,state.size.left);invalidate();
   };
   portal.restore=restore;portal.invalidate=invalidate;
@@ -57,23 +59,26 @@ export function LedPortal({model,display,hero,onReady}){
    camera.zoom=t.reduced?1:Math.exp(Math.log(Math.max(1,zoomTarget))*t.zoom);camera.updateProjectionMatrix();
    const circleDiameter=faceDiameter*camera.zoom;
    const startDiameter=2*RADIUS*from.scale*size.height/(2*Math.tan(camera.fov*Math.PI/360)*(camera.position.z-from.scale*.01758));
-   const wantedDiameter=startDiameter+(Math.min(size.width,size.height)-startDiameter)*t.art;
-   runtime.baseFit.set(1,Math.max(1,d.video?.videoWidth||1764)/Math.max(1,d.video?.videoHeight||1176)).divideScalar(d.config.videoScale);
+   const creativeBoost=.15+.03*Math.max(0,Math.min(1,(size.height-720)/180));
+   const enlargement=1+creativeBoost*(t.reduced?1:phase(p,.84,1));
+   const wantedDiameter=(startDiameter+(Math.min(size.width,size.height)-startDiameter)*t.art)*Math.min(enlargement,size.width*.98/(Math.min(size.width,size.height)*d.config.videoScale));
+   runtime.baseFit.set(1,d.logicalVideoWidth/d.logicalVideoHeight).divideScalar(d.config.videoScale);
    d.uniforms.yoyoVideoScale.value.copy(runtime.baseFit).multiplyScalar(Math.max(1,circleDiameter/Math.max(1,wantedDiameter)));
-   const fit=screenVideoScale(size.width,size.height,t.reduced?Math.min(size.width,size.height):wantedDiameter,d.config.videoScale,(d.video?.videoWidth||1764)/(d.video?.videoHeight||1176));
+   const fit=screenVideoScale(size.width,size.height,wantedDiameter,d.config.videoScale,d.logicalVideoWidth/d.logicalVideoHeight);
    runtime.screen.fromArray(fit);gl.getDrawingBufferSize(runtime.resolution);
    d.uniforms.yoyoPortalScale.value.copy(runtime.screen);d.uniforms.yoyoPortalResolution.value.copy(runtime.resolution);
    d.uniforms.yoyoPortalScreenMix.value=t.reduced?0:t.screen;d.uniforms.yoyoPortalLinear.value=t.reduced?0:t.linear;
    if(!t.reduced&&p>.36&&!coverMaterial.transparent){coverMaterial.transparent=true;coverMaterial.depthWrite=false;coverMaterial.needsUpdate=true;}
    coverMaterial.opacity=coverOriginal.opacity*(t.reduced?1:1-phase(p,.36,.73));cover.visible=t.reduced||p<.73;
    const flat=t.reduced?p>=.5:t.flat;root.visible=!flat;quad.current.visible=flat;
+   portal.updateNavigation?.(circleDiameter,flat);
    portal.flat=flat;portal.circleDiameter=circleDiameter;portal.wantedDiameter=wantedDiameter;
    portal.modelUuid=model.uuid;portal.textureUuid=d.texture?.uuid;
    if(hero.current.surface){const e=hero.current.surface;e.dataset.portalCircle=circleDiameter.toFixed(2);e.dataset.portalFlat=String(flat);e.dataset.portalTexture=d.texture?.uuid||'';e.dataset.portalZoom=camera.zoom.toFixed(5);e.dataset.portalObjectDiameter=(wantedDiameter*.87).toFixed(2);}
   };
   return()=>{restore();portal.frame=null;delete portal.restore;cover.material=coverOriginal;coverMaterial.dispose();};
  },[model,display,hero,camera,gl,invalidate,get,runtime]);
- useFrame((_,delta)=>{
+ useFrame(({size},delta)=>{
   const d=display.current,p=hero.current.portal;
   if(d?.mix>=.999&&!ready.current){ready.current=true;onReady?.();}
   if(!d)return;
@@ -84,9 +89,11 @@ export function LedPortal({model,display,hero,onReady}){
    }
   }
   material.uniforms.portalVideo.value=d.texture||d.fallback;
+  material.uniforms.portalLayout.value=d.alphaLayout;
   material.uniforms.portalScale.value.copy(runtime.screen);
   material.uniforms.portalCenter.value.copy(d.uniforms.yoyoVideoCenter.value);
   material.uniforms.portalEdge.value.copy(d.uniforms.yoyoVideoEdge.value);
+  material.uniforms.portalOffset.value.set(0,18/Math.max(1,size.height)*(p.reduced?1:phase(p.progress,.84,1)));
   if(!p.progress)quad.current.visible=false;
  },-1);
  useEffect(()=>()=>{geometry.dispose();material.dispose()},[geometry,material]);

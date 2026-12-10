@@ -17,9 +17,9 @@ export function YoyoModel({score,onReady,hero,onPortalReady}) {
   const bodyBounds=useMemo(()=>{const box=new Box3();model.updateWorldMatrix(true,true);model.traverseVisible(n=>{if(n.isMesh){n.geometry.computeBoundingBox();box.union(n.geometry.boundingBox.clone().applyMatrix4(n.matrixWorld));}});return Array.from({length:8},(_,i)=>new Vector3(i&1?box.max.x:box.min.x,i&2?box.max.y:box.min.y,i&4?box.max.z:box.min.z));},[model]);
   const {viewport,size,camera,gl,invalidate,scene:world}=useThree();const display=useRef();
   useEffect(()=>{
-    const controller=new YoyoDisplay(model,invalidate);display.current=controller;window.yoyoDisplay=controller.api;
-    return()=>{if(window.yoyoDisplay===controller.api)delete window.yoyoDisplay;controller.dispose();display.current=null;};
-  },[model,invalidate]);
+    const controller=new YoyoDisplay(model,invalidate);display.current=controller;hero.current.display=controller;window.yoyoDisplay=controller.api;
+    return()=>{if(window.yoyoDisplay===controller.api)delete window.yoyoDisplay;if(hero.current.display===controller)delete hero.current.display;controller.dispose();display.current=null;};
+  },[model,invalidate,hero]);
   const projected=useMemo(()=>new Vector3(),[]);
   const worldAnchor=useMemo(()=>new Vector3(),[]),targetAnchor=useMemo(()=>new Vector3(),[]);
   useEffect(()=>{
@@ -34,6 +34,7 @@ export function YoyoModel({score,onReady,hero,onPortalReady}) {
   useEffect(()=>{const warm=()=>gl.compileAsync(model,camera,world);score.current.warmYoyo=warm;return()=>{if(score.current.warmYoyo===warm)delete score.current.warmYoyo;};},[model,camera,gl,world,score]);
   useFrame((_,delta)=>{
     const toy=hero?.current;
+    if(toy?.active)toy.reveal?.advance?.(delta);
     if(score.current.riggedLoading&&!score.current.riggedPose&&score.current.time<8){root.current.visible=false;return;}
     root.current.visible=true;
     if(toy?.active&&toy.initialized&&toy.frame){toy.frame({root:root.current,spin,camera,size,viewport,delta});display.current?.frame({delta,camera,size,hero:toy,active:true});return;}
