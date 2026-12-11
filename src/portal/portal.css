@@ -1,5 +1,8 @@
 .portal-flow{position:relative;background:#0000CC}
 .portal-flow>.stage{height:100svh;min-height:0}
+/* Keep keyboard/focus scrolling on the document during section navigation.
+   Clip has the same visual boundary as hidden, without an inner scrollport. */
+@media(min-width:1000px){.stage[data-about-destination]{overflow:clip}}
 .stage[data-thinking-visible='true']{background:#fff!important}
 .stage[data-thinking-visible='true']>div[aria-hidden='true']{visibility:hidden}
 @font-face{font-family:'Playfair Display';src:url('/fonts/PlayfairDisplay-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}

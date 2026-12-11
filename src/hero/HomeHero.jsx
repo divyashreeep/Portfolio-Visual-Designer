@@ -8,6 +8,7 @@ export function HomeHero({controller,active,reduced}){
  const local=(x,y)=>{const r=bounds.current||svg.current.getBoundingClientRect();return[(x-r.left-r.width/2)/r.height,.5-(y-r.top)/r.height]};
  const first=()=>{setCueVisible(false);controller.current.used=true;controller.current.demoDone=true;controller.current.wake=true;clearTimeout(demoTimer.current);};
  const release=(cancel=false)=>{const c=controller.current;c.gesture=null;c.sim?.release(cancel);pointer.current=null;c.invalidate?.();};
+ const about=()=>{const portal=controller.current.portal;portal.aboutRequested=true;portal.navigateToAbout?.();};
  useEffect(()=>{
   const c=controller.current,onIdle=idle=>setCueVisible(active&&idle);
   c.onIdleChange=onIdle;if(c.initialized)onIdle(!!c.idle);
@@ -21,7 +22,7 @@ export function HomeHero({controller,active,reduced}){
   return()=>{clearTimeout(demoTimer.current)};
  },[active,reduced,controller]);
  useEffect(()=>{const c=controller.current,cancel=()=>release(true),visible=()=>{if(document.hidden)cancel()};c.cancel=cancel;window.addEventListener('blur',cancel);document.addEventListener('visibilitychange',visible);return()=>{if(c.cancel===cancel)c.cancel=null;window.removeEventListener('blur',cancel);document.removeEventListener('visibilitychange',visible)};},[controller]);
- useEffect(()=>{if(view&&!dialog.current.open){controller.current.gesture=null;controller.current.sim?.release(true);controller.current.invalidate?.();dialog.current.showModal();}},[view]);
+ useEffect(()=>{if(view&&!dialog.current.open){controller.current.portal.aboutRequested=false;controller.current.portal.cancelAboutNavigation?.();controller.current.gesture=null;controller.current.sim?.release(true);controller.current.invalidate?.();dialog.current.showModal();}},[view]);
  const down=(e,endpoint=false)=>{
   const c=controller.current;if(!active||!c.sim||c.portal?.progress>0||e.button!==0||pointer.current!==null)return;e.preventDefault();bounds.current=svg.current.getBoundingClientRect();const r=bounds.current,x=e.clientX-r.left,y=e.clientY-r.top,p=c.projected;let best=Infinity,uBest=0;
   if(!endpoint)for(let i=0;i<SAMPLES-4;i++){if(!c.pickable[i]||!c.pickable[i+1])continue;const ax=p[i*2],ay=p[i*2+1],dx=p[i*2+2]-ax,dy=p[i*2+3]-ay,u=Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/(dx*dx+dy*dy||1))),d=(x-ax-u*dx)**2+(y-ay-u*dy)**2;if(d<best){best=d;uBest=i+u}}
@@ -39,7 +40,7 @@ export function HomeHero({controller,active,reduced}){
  return <>
   <div className="hero-ui" inert={!active} aria-hidden={!active}>
    <HeroHeadline active={active} reduced={reduced} controller={controller}/>
-   <nav className="hero-nav home-bit" aria-label="Portfolio"><button onClick={()=>setView('projects')}>PROJECTS</button><button onClick={()=>setView('about')}>ABOUT ME</button><button onClick={()=>setView('contact')}>CONTACT</button></nav>
+   <nav className="hero-nav home-bit" aria-label="Portfolio"><button onClick={()=>setView('projects')}>PROJECTS</button><button onClick={about} aria-controls="thinking-section">ABOUT ME</button><button onClick={()=>setView('contact')}>CONTACT</button></nav>
    <div ref={e=>{controller.current.cue=e}} className={'hero-cue home-bit '+(cueVisible?'':'has-played')} data-reduced={reduced}>
     <button className="hero-endpoint" aria-label="Pull to play." aria-describedby="string-keyboard-help" onPointerEnter={()=>{controller.current.endpointHover=true;controller.current.invalidate?.()}} onPointerLeave={()=>{controller.current.endpointHover=false;controller.current.invalidate?.()}} onPointerDown={e=>down(e,true)} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onLostPointerCapture={()=>{if(pointer.current!==null)release(true)}} onKeyDown={key} onBlur={()=>{if(controller.current.sim?.drag?.source==='keyboard')release()}} onClick={e=>{if(e.detail)return;const c=controller.current,s=c.sim;if(!s)return;if(s.drag){release();return}const start=[s.p[0],s.p[1]];s.grab(0,...start,'keyboard');c.gesture={kind:'Demo',age:0,duration:.45,start,index:0};first();c.invalidate?.()}}><span className="endpoint-ring"/><span className="endpoint-dot"/></button>
     <span className="hero-instruction">Pull to play.</span>
